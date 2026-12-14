@@ -122,6 +122,8 @@ export async function makePage(): Promise<Page> {
     settle,
     where: () => $('where')?.textContent ?? '',
     open: async (at: string) => {
+      // One root per box: a second open would otherwise leave the first one rendering after the test ends.
+      if (root) act(() => root!.unmount())
       root = createRoot(box)
       await act(async () =>
         root!.render(

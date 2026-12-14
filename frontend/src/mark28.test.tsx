@@ -211,6 +211,8 @@ describe('MARK-28 the own order', () => {
       expect(page.$('entries-order-ghost')).toBeNull()
     } finally {
       document.elementFromPoint = original
+      // The lift swallows the next click on the document for 400 ms; it must not eat a click of the next test.
+      await act(async () => await new Promise((done) => setTimeout(done, 450)))
     }
   })
 
