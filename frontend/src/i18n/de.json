@@ -1,0 +1,2570 @@
+{
+  "about": {
+    "project": "Projektseite",
+    "releases": "Veröffentlichungen",
+    "subtitle": "Links in Listen sammeln und im Auge behalten: nexmark sagt Bescheid, wenn sich eine Seite, ein Preis oder ein Wort darauf ändert, oder wenn eine Seite weg ist.",
+    "version": "Version"
+  },
+  "accounts": {
+    "removeNumbers": "{{name}} hat {{lists}} mit {{entries}} und {{watchers}}. {{shared}}, {{publicLinks}}.",
+    "withdrawn": "Einladung zurückgezogen.",
+    "privacy": "Als Betreiber siehst du Namen, Anmeldung, Rolle und den belegten Platz je Konto, aber nie die Listen und Einträge anderer, außer sie teilen sie mit dir.",
+    "countShared_one": "{{count}} Liste ist mit anderen geteilt",
+    "countShared_other": "{{count}} Listen sind mit anderen geteilt",
+    "countLists_one": "{{count}} Liste",
+    "countLists_other": "{{count}} Listen",
+    "countEntries_one": "{{count}} Eintrag",
+    "countEntries_other": "{{count}} Einträgen",
+    "countWatchers_one": "{{count}} Wächter",
+    "countWatchers_other": "{{count}} Wächtern",
+    "countPublicLinks_one": "{{count}} öffentlicher Link geht nicht mehr",
+    "countPublicLinks_other": "{{count}} öffentliche Links gehen nicht mehr"
+  },
+  "auth": {
+    "backToLogin": "Zur Anmeldung",
+    "code": {
+      "back": "Zurück zum Passwort",
+      "label": "Code",
+      "text": "Der Code aus deiner Authenticator-App, oder ein Wiederherstellungscode.",
+      "title": "Zweiter Faktor"
+    },
+    "invite": {
+      "expiredText": "Diese Einladung ist abgelaufen. Bitte um eine neue.",
+      "expiredTitle": "Einladung abgelaufen",
+      "haveAccount": "Du bist schon als {{name}} angemeldet.",
+      "invalidText": "Diese Einladung wurde schon benutzt oder zurückgezogen.",
+      "invalidTitle": "Einladung ungültig",
+      "noWay": "Gerade lässt sich hier kein Konto anlegen. Frag den Betreiber.",
+      "submit": "Konto anlegen",
+      "text": "Leg dein Konto an, dann kannst du loslegen.",
+      "textBy": "{{by}} lädt dich zu nexmark ein. Leg dein Konto an, dann kannst du loslegen.",
+      "title": "Einladung zu nexmark",
+      "toApp": "Zu nexmark"
+    },
+    "login": {
+      "ended": "Deine Sitzung ist beendet. Melde dich wieder an.",
+      "noAccount": "Kein Konto? Lass dich vom Betreiber einladen.",
+      "submit": "Anmelden",
+      "title": "Bei nexmark anmelden"
+    },
+    "reset": {
+      "doneText": "Melde dich jetzt mit dem neuen Passwort an.",
+      "doneTitle": "Passwort gesetzt",
+      "expiredText": "Dieser Link ist abgelaufen. Bitte den Betreiber um einen neuen.",
+      "expiredTitle": "Link abgelaufen",
+      "invalidText": "Dieser Link wurde schon benutzt oder durch einen neueren ersetzt.",
+      "invalidTitle": "Link nicht gültig",
+      "submit": "Passwort setzen",
+      "text": "Für {{name}}. Alle Anmeldungen im Browser enden; danach meldest du dich mit dem neuen Passwort an und siehst, welche Geräte noch Zugriff haben.",
+      "title": "Neues Passwort setzen"
+    }
+  },
+  "common": {
+    "cancel": "Abbrechen",
+    "close": "Schließen",
+    "copied": "Kopiert",
+    "copy": "Kopieren",
+    "done": "Fertig"
+  },
+  "errors": {
+    "account_blocked": "Dieses Konto ist gesperrt. Wende dich an den Betreiber.",
+    "account_locked": "Zu viele falsche Passwörter. Das Konto wartet eine Viertelstunde.",
+    "already_set_up": "nexmark ist schon eingerichtet.",
+    "avatar_not_a_picture": "Das ist kein Bild, das nexmark annimmt (JPEG, PNG, WebP, GIF, HEIC oder AVIF).",
+    "avatar_too_large": "Das Bild ist zu groß (höchstens {{max_mb}} MB).",
+    "backup_damaged": "Die Sicherung ist beschädigt. Nichts wurde geändert.",
+    "backup_invalid": "Das ist keine nexmark-Sicherung.",
+    "backup_too_new": "Dieses Backup stammt aus einer neueren Version von nexmark. Aktualisiere zuerst nexmark.",
+    "browser_only": "Das geht nur im Browser.",
+    "busy": "nexmark ist gerade beschäftigt. Versuch es gleich noch einmal.",
+    "cannot_block_self": "Dich selbst kannst du nicht sperren.",
+    "cannot_delete_self": "Das eigene Konto kannst du nicht löschen.",
+    "cannot_demote_self": "Die Betreiberrolle kannst du dir nicht selbst nehmen.",
+    "client_required": "Die Anfrage sagte nicht, aus welchem Tab sie kam. Lade die Seite neu.",
+    "current_password_missing": "Gib dein jetziges Passwort ein.",
+    "display_name_empty": "Gib einen Namen ein.",
+    "duration_not_allowed": "Diese Dauer gibt es hier nicht.",
+    "email_missing": "Gib deine E-Mail-Adresse ein.",
+    "email_taken": "Diese E-Mail-Adresse hat schon ein anderes Konto.",
+    "empty": "Die Datei ist leer.",
+    "fresh_sign_in_required": "Melde dich dafür zuerst noch einmal bei deinem Anbieter an: Das braucht eine Anmeldung aus den letzten {{minutes}} Minuten. Danach kommst du hierher zurück.",
+    "internal_error": "Das hat nicht geklappt.",
+    "invalid_account_name": "Ein Anmeldename hat 2 bis 64 Zeichen: Buchstaben ohne Umlaute, Ziffern, Punkt, Bindestrich oder Unterstrich, keine Leerzeichen.",
+    "invalid_days": "Bitte eine der angebotenen Laufzeiten wählen.",
+    "invalid_email": "Das ist keine E-Mail-Adresse.",
+    "invalid_input": "Die Eingabe ist nicht gültig.",
+    "invalid_role": "Unbekanntes Recht.",
+    "invalid_url": "Gib eine Adresse an, die mit http:// oder https:// beginnt.",
+    "invite_expired": "Diese Einladung ist abgelaufen. Frag nach einer neuen.",
+    "invite_invalid": "Die Einladung ist abgelaufen oder schon benutzt.",
+    "last_operator": "nexmark braucht mindestens einen Betreiber.",
+    "log_level_from_environment": "Die Stufe des Logs ist mit NEXMARK_LOG_LEVEL fest eingestellt.",
+    "mail_failed": "Der Mailserver hat die Mail nicht angenommen.",
+    "mail_off": "Es ist kein Mailserver eingetragen.",
+    "name_taken": "Dieser Name ist vergeben.",
+    "network": "Der Server ist nicht erreichbar.",
+    "not_found": "Nicht gefunden, oder für dich nicht offen.",
+    "not_starter": "Das darf nur, wer den Auftrag gestartet hat.",
+    "oidc_account": "Dieses Konto meldet sich über den Anbieter an.",
+    "operator_network": "Die Einstellungen des Betreibers sind nur aus dem Heimnetz erreichbar.",
+    "operator_only": "Das darf nur der Betreiber.",
+    "own_second_factor_first": "Richte zuerst deinen eigenen zweiten Faktor ein, auf deiner Kontoseite.",
+    "password_login_off": "Die Anmeldung mit Passwort ist abgeschaltet.",
+    "password_mismatch": "Die Passwörter stimmen nicht überein.",
+    "password_missing": "Gib das Passwort ein.",
+    "password_too_short": "Das Passwort braucht mindestens {{minimum}} Zeichen.",
+    "password_unchanged": "Das neue Passwort ist dasselbe wie das bisherige. Nimm ein anderes.",
+    "provider_first": "Richte zuerst einen Anmeldeanbieter ein, sonst kommt außer dir niemand mehr herein.",
+    "public_url_change": "Mit dieser Adresse ändert sich, was authentik kennt. Bestätige das zuerst.",
+    "public_url_invalid": "Diese Adresse lässt sich in nexmark nicht verwenden. Prüf, wie sie geschrieben ist.",
+    "public_url_missing": "Für Mails braucht nexmark seine öffentliche Adresse; der Betreiber trägt sie unter Einstellungen › Server › Anmeldung ein.",
+    "public_url_needed": "nexmark hat noch keine öffentliche Adresse. Trag sie zuerst ein.",
+    "reset_expired": "Dieser Link ist abgelaufen. Bitte den Betreiber um einen neuen.",
+    "reset_invalid": "Dieser Link wurde schon benutzt oder durch einen neueren ersetzt.",
+    "second_factor_expired": "Zu viele falsche Codes oder zu lange gewartet. Fang mit dem Passwort neu an.",
+    "second_factor_required": "Richte zuerst im Browser deinen zweiten Faktor ein, dann verbinde das Gerät neu.",
+    "use_logout": "Diesen Browser meldest du mit „Abmelden“ ab.",
+    "second_factor_setup_required": "Richte zuerst deinen zweiten Faktor ein.",
+    "second_factor_unavailable": "Der zweite Faktor lässt sich auf dieser Installation nicht prüfen. Bitte den Betreiber, ihn zurückzusetzen.",
+    "setup_code_wrong": "Der Einrichtungscode stimmt nicht. Er steht im Log des Servers.",
+    "sign_in_required": "Bitte erst anmelden.",
+    "storage_full": "Der Datenordner ist voll. Nichts wurde gespeichert; schaff Platz und versuch es noch einmal.",
+    "too_large": "Die Datei ist größer als erlaubt ({{max_mb}} MB).",
+    "too_many_attempts": "Zu viele Versuche. Warte einen Moment und versuch es dann noch einmal.",
+    "totp_code_wrong": "Der Code stimmt nicht. Ein Code aus der App: Uhrzeit auf dem Handy prüfen. Ein Wiederherstellungscode gilt nur einmal.",
+    "totp_enabled": "Der zweite Faktor ist schon an.",
+    "totp_enrolment_expired": "Das Einrichten hat zu lange gedauert. Fang neu an.",
+    "totp_not_enabled": "Der zweite Faktor ist nicht an.",
+    "unknown_language": "Diese Sprache hat nexmark nicht.",
+    "use_disable": "Schalte deinen eigenen zweiten Faktor auf deiner Kontoseite aus.",
+    "wrong_credentials": "E-Mail oder Passwort stimmen nicht.",
+    "wrong_password": "Das Passwort stimmt nicht.",
+    "archive_password_needed": "Diese Sicherung ist verschlüsselt. Gib ihr Passwort ein.",
+    "archive_password_short": "Das Passwort der Datei braucht mindestens 8 Zeichen.",
+    "archive_password_wrong": "Das Passwort der Sicherung stimmt nicht.",
+    "backup_disk_full": "Der Datenträger ist voll. Die älteren Sicherungen bleiben.",
+    "backup_running": "Es läuft schon eine Sicherung.",
+    "backup_too_large": "Die Datei ist größer als erlaubt.",
+    "backup_write_failed": "Die Sicherung ließ sich nicht schreiben. Die älteren Sicherungen bleiben.",
+    "keep_invalid": "Zwischen 1 und 365.",
+    "schedule_invalid": "Aus, jede Nacht, jede Woche oder jeden Monat.",
+    "time_invalid": "Bitte eine Uhrzeit wie 03:00.",
+    "restore_options_invalid": "Die Angaben zum Wiederherstellen passen nicht zu dieser Sicherung.",
+    "no_offer": "Es gibt keine Adresse zum Übernehmen.",
+    "name_required": "Gib der Liste einen Namen.",
+    "name_too_long": "Der Name ist zu lang (höchstens {{most}} Zeichen).",
+    "invalid_watcher": "Ein Wächter ist nicht vollständig. Prüfe Art, Takt und Wörter.",
+    "list_gone": "Diese Liste ist nicht mehr da. Der Besitzer hat sie gelöscht.",
+    "read_only": "Du darfst diese Liste nur lesen.",
+    "not_own_list": "Eine Kopie landet in einer deiner eigenen Listen.",
+    "owner_only": "Das darf nur der Besitzer der Liste.",
+    "extension_scope": "Der Schlüssel der Browser-Erweiterung reicht dafür nicht.",
+    "inbox_fixed": "Der Eingang steht fest: Du kannst ihn weder umbenennen, löschen noch verschieben, und er hat keine Unterlisten.",
+    "not_web_address": "Das ist keine Web-Adresse. Sie beginnt mit https:// oder http://.",
+    "duplicate": "Diese Seite liegt schon in der Liste.",
+    "entry_gone": "Dieser Eintrag ist nicht mehr da.",
+    "tag_too_long": "Ein Tag hat höchstens {{most}} Zeichen.",
+    "too_many_tags": "Ein Eintrag hat höchstens {{most}} Tags.",
+    "title_too_long": "Der Titel hat höchstens {{most}} Zeichen.",
+    "note_too_long": "Die Notiz hat höchstens {{most}} Zeichen.",
+    "invalid_setting": "Dieser Wert geht hier nicht.",
+    "keep_less": "Die niedrigeren Grenzen löschen Fassungen. Bestätige das, um weiterzumachen.",
+    "home_network": "Adressen im Heimnetz werden nicht abgerufen.",
+    "file_only": "Bei einer Datei geht nur „Jede Änderung“.",
+    "too_many_watchers": "Mehr Wächter gehen für diesen Eintrag nicht.",
+    "version_gone": "Diese Fassung ist nicht mehr aufbewahrt, der Vergleich geht nicht mehr.",
+    "mail_not_ready": "Mail ist erst wählbar, wenn der Versand eingerichtet und deine Mailadresse bestätigt ist.",
+    "code_invalid": "Dieser Code gilt nicht mehr. Starte das Verbinden in der Erweiterung neu.",
+    "connection_ended": "Die Verbindung dieser Erweiterung wurde getrennt. Verbinde sie neu.",
+    "entry_changed": "Jemand hat den Eintrag gerade geändert. Du siehst jetzt den neuen Stand.",
+    "comment_empty": "Der Kommentar ist leer.",
+    "comment_too_long": "Der Kommentar ist zu lang.",
+    "comment_not_yours": "Das darf nur, wer den Kommentar geschrieben hat, oder der Besitzer der Liste.",
+    "list_not_shared": "Bewerten und Kommentieren gibt es nur in geteilten Listen.",
+    "guest_link_gone": "Dieser Link gilt nicht mehr.",
+    "guest_password_wrong": "Das Passwort stimmt nicht.",
+    "guest_locked": "Zu viele Versuche. Versuch es später noch einmal.",
+    "import_running": "Es läuft schon ein Import. Warte, bis er fertig ist.",
+    "parent_loop": "Eine Liste kann nicht in sich selbst liegen.",
+    "too_deep": "Höchstens {{most}} Ebenen.",
+    "too_many": "Höchstens {{most}} Einträge auf einmal.",
+    "tag_empty": "Ein Tag braucht einen Namen.",
+    "tag_exists": "Den Tag „{{name}}“ gibt es schon.",
+    "tag_elsewhere": "Die Schreibweise gilt auch in Listen anderer und bleibt.",
+    "highlight_overlap": "Markierungen dürfen sich nicht überschneiden.",
+    "highlight_too_long": "Eine Markierung fasst höchstens 20.000 Zeichen.",
+    "file_kind": "Diese Dateiart nimmt nexmark nicht an. Erlaubt sind PDF, PNG, JPEG, WebP, GIF und HTML.",
+    "file_too_big": "Die Datei ist zu groß (höchstens {{most}} MB).",
+    "no_room": "Kein Platz mehr auf dem Server.",
+    "preview_kind": "Als Vorschaubild nimmt nexmark nur PNG, JPEG, WebP und GIF.",
+    "preview_broken": "Dieses Bild lässt sich nicht lesen.",
+    "upload_stopped": "Das Hochladen wurde abgebrochen. Es ist nichts gespeichert.",
+    "no_address": "Ohne Adresse gibt es nichts zu beobachten.",
+    "feed_no_answer": "Der Feed antwortet nicht.",
+    "feed_not_feed": "Unter dieser Adresse ist kein gültiger Feed, und die Seite nennt keinen.",
+    "feed_home": "Die Adresse liegt im Heimnetz, und der Betreiber erlaubt das nicht.",
+    "feed_too_big": "Der Feed ist zu groß (über 5 MB).",
+    "feed_exists": "Diesen Feed hast du schon abonniert.",
+    "feeds_full": "Du hast schon {{most}} Feeds abonniert.",
+    "still_running": "Der Auftrag läuft noch.",
+    "html_too_big": "Seite zu groß zum Mitschicken (höchstens {{most}} MB).",
+    "shot_too_big": "Bildschirmfoto zu groß (höchstens {{most}} MB).",
+    "too_many_captures": "Gerade zu viele Seiten mitgeschickt, gleich wieder."
+  },
+  "me": {
+    "emailDeclined": "nexmark fragt nicht mehr nach dieser Adresse.",
+    "emailTaken": "Adresse übernommen.",
+    "linked": "Dein Konto ist mit {{name}} verknüpft.",
+    "password": {
+      "done": "Passwort geändert. Andere Browser und verbundene Geräte müssen sich neu anmelden.",
+      "submit": "Passwort ändern"
+    },
+    "profile": {
+      "saved": "Profil gespeichert."
+    },
+    "sessions": {
+      "done": "Alle anderen Browser und verbundenen Geräte sind abgemeldet."
+    },
+    "setupFirst": "Der Betreiber verlangt einen zweiten Faktor. Richte ihn hier ein, dann geht es weiter.",
+    "unlinked": "Nicht mehr mit {{name}} verknüpft.",
+    "picture": {
+      "remove": "Bild entfernen",
+      "saved": "Profilbild gespeichert.",
+      "removed": "Profilbild entfernt."
+    }
+  },
+  "nav": {
+    "settings": "Einstellungen"
+  },
+  "notFound": {
+    "home": "Zur Startseite",
+    "page": "Diese Seite gibt es nicht."
+  },
+  "resetNotice": {
+    "button": "Verstanden",
+    "hint": "Warst du das nicht, sag es dem Betreiber und ändere dein Passwort unter Mein Konto › Sicherheit.",
+    "text": "Dein Passwort wurde über einen Link des Betreibers zurückgesetzt.",
+    "title": "Passwort zurückgesetzt"
+  },
+  "roles": {
+    "member": "Mitglied",
+    "operator": "Betreiber"
+  },
+  "server": {
+    "mail": "Mail",
+    "mailHint": "Für Einladungen, Links zum Zurücksetzen und Bestätigen der Adresse und den Bescheid bei einer neuen Anmeldung. Ohne Mailserver reicht der Link zum Kopieren.",
+    "backupHolds": "Alles: Konten, Listen, Einträge, Wächter, jede Fassung einer Seite mit Text und Bildschirmfoto, Bewertungen, Kommentare und alle Einstellungen.",
+    "countAccounts_one": "{{count}} Konto",
+    "countAccounts_other": "{{count}} Konten",
+    "countFiles_one": "{{count}} Datei im Seitenarchiv",
+    "countFiles_other": "{{count}} Dateien im Seitenarchiv",
+    "partArchive": "Seitenarchiv"
+  },
+  "session": {
+    "blockedText": "Der Betreiber hat dein Konto gesperrt. Es wird nichts mehr gespeichert. Wende dich an den Betreiber.",
+    "blockedTitle": "Dein Konto ist gesperrt",
+    "leave": "Zur Anmeldung",
+    "signOutAnyway": "Trotzdem abmelden",
+    "wait": "Warten",
+    "waitingText_one": "{{count}} Änderung ist noch nicht gespeichert. Meldest du dich jetzt ab, geht sie verloren.",
+    "waitingText_other": "{{count}} Änderungen sind noch nicht gespeichert. Meldest du dich jetzt ab, gehen sie verloren."
+  },
+  "settings": {
+    "saved": "Gespeichert.",
+    "title": "Einstellungen",
+    "things": "Listen",
+    "thingsDative": "Listen",
+    "back": "Zurück zu nexmark",
+    "areas": {
+      "extension": {
+        "title": "Erweiterung und Lesezeichen",
+        "text": "Die Browser-Erweiterung, das Lesezeichen-Skript und Teilen vom Handy."
+      },
+      "import-export": {
+        "title": "Import und Export",
+        "text": "Lesezeichen übernehmen und deine Listen als Datei mitnehmen."
+      },
+      "check-keep": {
+        "title": "Prüfen und Aufbewahren",
+        "text": "Wie oft und wie behutsam nexmark Seiten abruft und wie lange es Fassungen behält. Gilt für alle Konten auf diesem Server."
+      }
+    },
+    "coming": {
+      "title": "Kommt bald",
+      "extension": "Hier holst du die Browser-Erweiterung für Chrome, Edge und Firefox und das Lesezeichen-Skript für jeden anderen Browser. Das kommt mit einer der nächsten Versionen von nexmark.",
+      "import-export": "Hier übernimmst du Lesezeichen aus deinem Browser oder aus Linkwarden und nimmst deine Listen als Datei mit. Das kommt mit einer der nächsten Versionen von nexmark.",
+      "notifications": "Hier legst du fest, auf welchem Weg dich nexmark erreicht: in der App, per Mail, über ntfy oder nexsift. Das kommt mit einer der nächsten Versionen von nexmark."
+    }
+  },
+  "setup": {
+    "folder": "Datenordner {{path}}",
+    "free": "{{size}} frei",
+    "passwordHint_one": "Mindestens {{count}} Zeichen.",
+    "passwordHint_other": "Mindestens {{count}} Zeichen.",
+    "share": "Der Datenordner liegt auf einer Netzfreigabe (NFS oder SMB). Das kann die Datenbank beschädigen. Besser ein lokaler Datenträger.",
+    "submit": "Konto anlegen",
+    "version": "Version {{version}}"
+  },
+  "theme": {
+    "dark": "Dunkel",
+    "group": "Darstellung",
+    "light": "Hell",
+    "system": "Wie das System"
+  },
+  "emailLink": {
+    "title": "Neue Adresse bestätigen",
+    "submit": "Bestätigen"
+  },
+  "app": {
+    "home": "Zur Startseite",
+    "mainMenu": "Hauptmenü",
+    "openMenu": "Menü öffnen"
+  },
+  "lists": {
+    "new": "Neue Liste",
+    "own": "Meine Listen",
+    "shared": "Mit mir geteilt",
+    "noneYet": "Noch keine eigenen Listen",
+    "title": "Meine Listen",
+    "emptyTitle": "Sammle Links, die du im Auge behältst",
+    "emptyText": "Lege eine Liste an, etwa „Urlaub“ oder „Wunschliste“, und speichere Links hinein. Auf Wunsch sagt dir nexmark Bescheid, wenn sich eine Seite, ein Preis oder ein Wort darauf ändert.",
+    "first": "Erste Liste anlegen",
+    "extensionTitle": "Browser-Erweiterung",
+    "extensionText": "Speichert die offene Seite mit einem Klick, für Chrome, Edge und Firefox.",
+    "extensionGo": "Erweiterung holen",
+    "importTitle": "Lesezeichen übernehmen",
+    "importText": "Aus der Lesezeichen-Datei deines Browsers oder aus Linkwarden. Ordner werden zu Listen.",
+    "importGo": "Importieren",
+    "inbox": "Eingang",
+    "sidebar": {
+      "all": "Alle Einträge",
+      "noLists": "Noch keine eigenen Listen",
+      "moveHint": "mit Alt und den Pfeiltasten verschieben",
+      "guestLink": "Öffentlicher Link",
+      "treeHint": "ziehen zum Umhängen, Alt und Pfeiltasten zum Verschieben"
+    },
+    "newLink": "Neuer Link",
+    "firstLink": "Ersten Link speichern",
+    "menu": {
+      "label": "Menü von {{name}}",
+      "rename": "Umbenennen",
+      "look": "Symbol und Farbe …",
+      "watchers": "Wächter-Vorgabe …",
+      "trash": "In den Papierkorb",
+      "sublist": "Neue Unterliste …",
+      "move": "Verschieben nach …"
+    },
+    "rename": {
+      "title": "Liste umbenennen"
+    },
+    "look": {
+      "title": "Symbol und Farbe"
+    },
+    "dialog": {
+      "title": "Neue Liste",
+      "name": "Name",
+      "defaults": "Vorgaben für neue Einträge",
+      "defaultsLead": "Jeder Eintrag kann sie später für sich ändern.",
+      "later": "Ab Werk ohne Wächter. Weitere Wächter fügst du später unter „Liste bearbeiten › Wächter“ hinzu.",
+      "dead": "Ob eine Seite tot ist, prüft nexmark für jeden Link einmal am Tag, auch ohne Wächter.",
+      "create": "Anlegen",
+      "titleBelow": "Neue Unterliste",
+      "in": "In:"
+    },
+    "colors": {
+      "honey": "Honig",
+      "orange": "Orange",
+      "red": "Rot",
+      "berry": "Beere",
+      "violet": "Violett",
+      "blue": "Blau",
+      "sky": "Himmel",
+      "teal": "Türkis",
+      "green": "Grün",
+      "lime": "Limette",
+      "gray": "Grau",
+      "silver": "Hellgrau"
+    },
+    "level": {
+      "owner": "Besitzer",
+      "edit": "Bearbeiten",
+      "read": "Lesen"
+    },
+    "head": {
+      "more": "Weitere Befehle",
+      "edit": "Liste bearbeiten",
+      "delete": "Liste löschen",
+      "sharedLine": "{{name}}: {{level}}",
+      "watchDefault": "Wächter-Vorgabe: {{what}}",
+      "watchNone": "Wächter-Vorgabe: keine",
+      "phoneWith": "mit {{names}}",
+      "fromOwner": "Von {{name}} · du: {{level}}"
+    },
+    "view": {
+      "label": "Ansicht",
+      "rows": "Zeilen",
+      "tiles": "Kacheln",
+      "masonry": "Mauerwerk"
+    },
+    "edit": {
+      "title": "Liste bearbeiten",
+      "tabs": {
+        "general": "Allgemein",
+        "watchers": "Wächter",
+        "notify": "Meine Meldungen",
+        "share": "Teilen"
+      },
+      "discard": "Verwerfen",
+      "save": "Speichern",
+      "defaultView": "Ausgangsansicht",
+      "defaultViewHint": "So sieht die Liste aus, solange jemand nicht selbst zwischen Zeilen und Kacheln gewählt hat.",
+      "ownerOnly": "Name, Farbe, Symbol und Ausgangsansicht ändert nur der Besitzer der Liste.",
+      "inboxFixed": "Den Eingang kannst du nicht umbenennen.",
+      "watchersTitle": "Vorgaben für Einträge dieser Liste",
+      "watchersLead": "Gelten für jeden neuen Link. Ein Eintrag mit eigenen Einstellungen behält sie.",
+      "watchersCount_one": "Wächter ({{count}})",
+      "watchersCount_other": "Wächter ({{count}})",
+      "readOnly": "Mit „Lesen“ siehst du die Vorgaben, ändern kannst du sie nicht.",
+      "addWatcher": "Wächter hinzufügen",
+      "removeWatcher": "Wächter entfernen",
+      "later": "Das kommt mit einer späteren Version von nexmark."
+    },
+    "delete": {
+      "title": "Liste löschen?",
+      "titleBelow": "Liste „{{name}}“ mit {{lists}} und {{entries}} in den Papierkorb legen?",
+      "text_one": "„{{name}}“ mit {{count}} Eintrag kommt für 30 Tage in den Papierkorb. Bis dahin kannst du sie zurückholen, danach ist sie endgültig weg.",
+      "text_other": "„{{name}}“ mit {{count}} Einträgen kommt für 30 Tage in den Papierkorb. Bis dahin kannst du sie zurückholen, danach ist sie endgültig weg.",
+      "shared": "Alle, mit denen du sie geteilt hast, sehen sie dann nicht mehr.",
+      "confirm": "Löschen",
+      "textBelow": "Sie bleiben 30 Tage im Papierkorb, „Wiederherstellen“ holt alle zusammen zurück. Danach sind sie endgültig weg.",
+      "sublists_one": "{{count}} Unterliste",
+      "sublists_other": "{{count}} Unterlisten",
+      "entries_one": "{{count}} Eintrag",
+      "entries_other": "{{count}} Einträgen"
+    },
+    "trash": {
+      "title": "Papierkorb",
+      "lead": "Gelöschtes bleibt 30 Tage hier, dann ist es endgültig weg.",
+      "lists": "Listen",
+      "noLists": "Keine gelöschten Listen.",
+      "entries_one": "{{count}} Eintrag",
+      "entries_other": "{{count}} Einträge",
+      "until": "bis {{day}}",
+      "restore": "Wiederherstellen",
+      "sublists_one": "mit {{count}} Unterliste",
+      "sublists_other": "mit {{count}} Unterlisten"
+    },
+    "gone": {
+      "title": "Diese Liste ist nicht mehr da",
+      "text": "Der Besitzer hat sie gelöscht. Was du gerade getan hast, wurde nicht gespeichert.",
+      "missingTitle": "Diese Liste gibt es nicht",
+      "missingText": "Vielleicht wurde sie gelöscht oder nicht mit dir geteilt.",
+      "toAll": "Zu allen Einträgen"
+    },
+    "all": {
+      "count_one": "{{count}} Eintrag",
+      "count_other": "{{count}} Einträge"
+    },
+    "toTop": "Hierher ziehen: oberste Ebene",
+    "tree": {
+      "expand": "„{{name}}“ aufklappen",
+      "collapse": "„{{name}}“ zuklappen",
+      "path": "Obere Listen",
+      "sublists": "Unterlisten"
+    },
+    "move": {
+      "title": "„{{name}}“ verschieben",
+      "top": "Oberste Ebene",
+      "here": "liegt hier",
+      "deep": "zu tief",
+      "search": "Liste suchen",
+      "targets": "Ziele",
+      "none": "Keine Liste gefunden.",
+      "confirm": "Verschieben"
+    }
+  },
+  "watch": {
+    "label": "Wächter",
+    "kindLabel": "Art",
+    "check": "Prüfen",
+    "words": "Wörter",
+    "wordsHint": "Mehrere Wörter mit Komma trennen; eines genügt.",
+    "kind": {
+      "none": "Keiner",
+      "any": "Jede Änderung",
+      "price": "Preis",
+      "word_appears": "Wort taucht auf",
+      "word_gone": "Wort verschwindet"
+    },
+    "every": {
+      "15m": "alle 15 Minuten",
+      "1h": "jede Stunde",
+      "6h": "alle 6 Stunden",
+      "1d": "täglich",
+      "7d": "wöchentlich"
+    },
+    "head": {
+      "15m": "alle 15 Min.",
+      "1h": "jede Std.",
+      "6h": "alle 6 Std.",
+      "1d": "täglich",
+      "7d": "wöchentlich"
+    },
+    "short": {
+      "15m": "15 Min.",
+      "1h": "1 Std.",
+      "6h": "6 Std.",
+      "1d": "täglich",
+      "7d": "wöchentlich"
+    },
+    "rowKind": {
+      "any": "Jede Änderung",
+      "price": "Preis",
+      "word_appears": "Wort",
+      "word_gone": "Wort"
+    }
+  },
+  "entries": {
+    "saveLink": "+ Link speichern",
+    "empty": "Noch keine Einträge. Mit „+ Link speichern“ kommt der erste dazu.",
+    "emptyRead": "Noch keine Einträge in dieser Liste.",
+    "noneFound": "Keine Einträge für diese Auswahl.",
+    "local": "Heimnetz, wird nicht abgerufen",
+    "search": "In der Liste suchen",
+    "more": "Mehr laden",
+    "filter": {
+      "label": "Filter",
+      "all": "Alle",
+      "pinned": "Angeheftet",
+      "changed": "Geändert",
+      "watched": "Mit Wächter",
+      "dead": "Seite tot",
+      "unvoted": "Noch nicht bewertet"
+    },
+    "sort": {
+      "label": "Sortieren",
+      "newest": "Neueste zuerst",
+      "changed": "Zuletzt geändert",
+      "title": "Titel",
+      "price": "Preis",
+      "votes": "Meiste Stimmen",
+      "ascending": "Aufsteigend, umkehren",
+      "descending": "Absteigend, umkehren",
+      "custom": "Eigene Reihenfolge"
+    },
+    "row": {
+      "changed": "Neu geändert",
+      "dead": "Seite tot",
+      "noWatcher": "kein Wächter",
+      "by": "von {{name}}",
+      "votes_one": "{{count}} dafür",
+      "votes_other": "{{count}} dafür",
+      "details": "Einzelheiten zu „{{title}}“",
+      "open": "Details",
+      "byFormer": "ehemaliges Konto",
+      "savedOn": "Gespeichert am {{day}}"
+    },
+    "tags": {
+      "remove": "Tag „{{tag}}“ entfernen",
+      "suggestions": "Vorschläge"
+    },
+    "save": {
+      "title": "Link speichern",
+      "url": "Adresse",
+      "fetched": "Von der Seite geholt",
+      "checking": "Frage die Seite …",
+      "noAnswer": "Die Seite antwortet gerade nicht. Du kannst trotzdem speichern; Titel und Bild holt nexmark beim nächsten Versuch.",
+      "list": "Liste",
+      "sharedList": "{{list}} (von {{name}})",
+      "titleField": "Titel",
+      "note": "Notiz",
+      "tags": "Tags",
+      "addTag": "Tag hinzufügen",
+      "watchers_one": "Wächter: {{what}}",
+      "watchers_other": "Wächter ({{count}}): {{what}}",
+      "noWatcher": "Kein Wächter",
+      "listDefault": "Vorgabe der Liste „{{list}}“",
+      "ownWatchers": "Eigene Wächter für diesen Eintrag",
+      "go": "Speichern",
+      "duplicate": "Diese Seite liegt schon in „{{list}}“ als „{{title}}“, von {{name}} am {{day}} gespeichert.",
+      "someone": "jemandem",
+      "openExisting": "Eintrag öffnen",
+      "lost": "Die Verbindung ist abgebrochen. Deine Eingaben sind noch da; versuch es gleich noch einmal."
+    },
+    "page": {
+      "move": "Verschieben …",
+      "more": "Mehr zu diesem Eintrag",
+      "open": "Seite öffnen",
+      "copy": "In eigene Liste kopieren …",
+      "addTag": "+ Tag",
+      "added": "Hinzugefügt",
+      "addedBy": "von {{name}} · {{when}}",
+      "votes": "Stimmen",
+      "alsoIn": "Steht auch in {{lists}}, dort mit eigenem Archiv und Wächter.",
+      "goneTitle": "Dieser Eintrag ist nicht mehr da",
+      "goneText": "Jemand hat ihn gelöscht oder in eine Liste verschoben, die du nicht siehst.",
+      "addedByMe": "von dir · {{when}}",
+      "addedByFormer": "ehemaliges Konto · {{when}}"
+    },
+    "move": {
+      "title": "Eintrag verschieben",
+      "target": "In die Liste",
+      "go": "Verschieben",
+      "lead": "Archiv und eigene Wächter kommen mit. Folgt der Eintrag der Vorgabe, gilt danach die Vorgabe der neuen Liste.",
+      "none": "Es gibt keine andere Liste, in der du bearbeiten darfst."
+    },
+    "copy": {
+      "title": "In eigene Liste kopieren",
+      "go": "Kopieren",
+      "lead": "Es entsteht ein eigener Eintrag mit Titel, Notiz und Tags. Wächter kommen nicht mit, es gilt die Vorgabe der Ziel-Liste."
+    },
+    "rename": {
+      "title": "Titel ändern",
+      "go": "Speichern",
+      "hint": "Leer gelassen, zeigt der Eintrag den Titel der Seite."
+    },
+    "remove": {
+      "title": "Löschen",
+      "go": "Löschen",
+      "text": "„{{title}}“ kommt in den Papierkorb und lässt sich 30 Tage lang wiederherstellen."
+    },
+    "trash": {
+      "title": "Einträge",
+      "none": "Keine gelöschten Einträge.",
+      "by": "gelöscht von {{name}}"
+    },
+    "tagFilter": "Tag: {{tag}}",
+    "tagFilterClear": "Filter nach Tag „{{tag}}“ aufheben",
+    "select": {
+      "start": "Auswählen",
+      "pick": "Auswählen",
+      "bar": "Auswahl",
+      "count_one": "{{count}} ausgewählt",
+      "count_other": "{{count}} ausgewählt",
+      "all": "Alle auswählen",
+      "move": "Verschieben …",
+      "tags": "Tags …",
+      "archive": "Neu archivieren",
+      "trash": "In den Papierkorb",
+      "done": "Fertig",
+      "more": "Weitere Aktionen",
+      "readOnly": "In dieser Auswahl darfst du nichts ändern.",
+      "limit": "Höchstens {{most}} auf einmal",
+      "offline": "Keine Verbindung. Nichts geändert.",
+      "undo": "Rückgängig",
+      "moveTitle_one": "{{count}} Eintrag verschieben",
+      "moveTitle_other": "{{count}} Einträge verschieben",
+      "moveTo": "In die Liste",
+      "moveGo": "Verschieben",
+      "tagsTitle_one": "Tags für {{count}} Eintrag",
+      "tagsTitle_other": "Tags für {{count}} Einträge",
+      "tagsMode": "Was mit den Tags geschieht",
+      "add": "Hinzufügen",
+      "replace": "Ersetzen",
+      "clearAll": "Leer gelassen, entfernt „Ersetzen“ alle Tags.",
+      "apply": "Übernehmen",
+      "trashTitle_one": "{{count}} Eintrag in den Papierkorb legen?",
+      "trashTitle_other": "{{count}} Einträge in den Papierkorb legen?",
+      "trashText": "Sie bleiben 30 Tage im Papierkorb. Bis dahin kannst du sie zurückholen.",
+      "did": {
+        "move_one": "{{count}} Eintrag verschoben",
+        "move_other": "{{count}} Einträge verschoben",
+        "tags_one": "Tags von {{count}} Eintrag geändert",
+        "tags_other": "Tags von {{count}} Einträgen geändert",
+        "trash_one": "{{count}} Eintrag im Papierkorb",
+        "trash_other": "{{count}} Einträge im Papierkorb",
+        "restore_one": "{{count}} Eintrag zurückgeholt",
+        "restore_other": "{{count}} Einträge zurückgeholt",
+        "archive_one": "{{count}} Eintrag wird neu archiviert",
+        "archive_other": "{{count}} Einträge werden neu archiviert",
+        "look_one": "Symbol und Farbe von {{count}} Eintrag geändert",
+        "look_other": "Symbol und Farbe von {{count}} Einträgen geändert"
+      },
+      "skipped_one": "{{count}} übersprungen: {{reasons}}",
+      "skipped_other": "{{count}} übersprungen: {{reasons}}",
+      "reason": {
+        "read_only_one": "{{count}} nur Lesen",
+        "read_only_other": "{{count}} nur Lesen",
+        "not_own_one": "{{count}} nicht in deiner Liste",
+        "not_own_other": "{{count}} nicht in deiner Liste",
+        "in_target_one": "{{count}} liegt schon in der Ziel-Liste",
+        "in_target_other": "{{count}} liegen schon in der Ziel-Liste",
+        "too_many_tags_one": "{{count}} zu viele Tags",
+        "too_many_tags_other": "{{count}} zu viele Tags",
+        "gone_one": "{{count}} nicht mehr da",
+        "gone_other": "{{count}} nicht mehr da",
+        "home_network_one": "{{count}} im Heimnetz",
+        "home_network_other": "{{count}} im Heimnetz",
+        "duplicate_one": "{{count}} liegt wieder in der Liste",
+        "duplicate_other": "{{count}} liegen wieder in der Liste",
+        "no_address_one": "{{count}} ohne Adresse",
+        "no_address_other": "{{count}} ohne Adresse"
+      },
+      "look": "Symbol und Farbe …",
+      "lookName_one": "{{count}} Eintrag ausgewählt",
+      "lookName_other": "{{count}} Einträge ausgewählt"
+    },
+    "order": {
+      "grip": "Ziehen zum Verschieben; Alt und Pfeiltasten ändern die Stelle",
+      "count_one": "{{count}} Eintrag",
+      "count_other": "{{count}} Einträge",
+      "movedTo": "Verschoben nach {{name}}",
+      "hint": "Umordnen geht bei „Eigene Reihenfolge“.",
+      "position": "Stelle {{at}} von {{total}}"
+    },
+    "look": {
+      "menu": "Symbol und Farbe …",
+      "title": "Symbol und Farbe"
+    },
+    "display": {
+      "button": "Darstellung …",
+      "title": "Darstellung",
+      "columns": "Spalten",
+      "auto": "Automatisch",
+      "applies": {
+        "tiles": {
+          "phone": "Gilt für Kacheln auf dem Handy.",
+          "tablet": "Gilt für Kacheln auf dem Tablet.",
+          "desktop": "Gilt für Kacheln auf dem Rechner."
+        },
+        "masonry": {
+          "phone": "Gilt für Mauerwerk auf dem Handy.",
+          "tablet": "Gilt für Mauerwerk auf dem Tablet.",
+          "desktop": "Gilt für Mauerwerk auf dem Rechner."
+        }
+      },
+      "fits": "Passt gerade nur {{count}}.",
+      "fields": "Felder",
+      "fieldsHint": "Gilt für Zeilen, Kacheln und Mauerwerk in allen Listen.",
+      "field": {
+        "image": "Bild",
+        "symbol": "Symbol",
+        "title": "Titel",
+        "site": "Website",
+        "description": "Beschreibung",
+        "tags": "Tags",
+        "list": "Liste",
+        "date": "Datum",
+        "watch": "Wächter-Status"
+      }
+    }
+  },
+  "checkKeep": {
+    "numbers": {
+      "watchers": "Wächter aktiv",
+      "accounts_one": "in {{count}} Konto",
+      "accounts_other": "in {{count}} Konten",
+      "checks": "Prüfungen heute",
+      "next": "nächste um {{time}}",
+      "noNext": "keine geplant",
+      "errors": "Fehler heute",
+      "log": "Im Protokoll ansehen",
+      "browser": "Seiten-Browser"
+    },
+    "browser": {
+      "running": "läuft",
+      "stopped": "gestoppt",
+      "off": "aus",
+      "none": "fehlt"
+    },
+    "browserLine": {
+      "running": "für Seiten mit JavaScript",
+      "stopped": "Die Fehler stehen im Protokoll.",
+      "off": "unter Prüfen abgeschaltet",
+      "none": "kommt mit dem Seitenabruf"
+    },
+    "full": {
+      "title": "Speicher voll, keine neuen Fassungen",
+      "text": "nexmark prüft weiter und meldet Änderungen und tote Seiten wie gewohnt. Ist wieder Platz, archiviert es von selbst weiter."
+    },
+    "check": {
+      "title": "Prüfen",
+      "shortest": "Kürzester Takt",
+      "shortestHint": "Schneller kann niemand auf diesem Server prüfen lassen.",
+      "deadAfter": "Als tot melden nach",
+      "deadAfterUnit": "Fehlversuchen",
+      "deadAfterHint": "Bei 404 und 410 sofort, bei Zeitüberschreitung erst nach den Versuchen.",
+      "browser": "Seiten mit JavaScript im Seiten-Browser laden",
+      "browserHint": "Braucht mehr Speicher, findet aber Preise, die erst nachgeladen werden."
+    },
+    "every": {
+      "15m": "15 Minuten",
+      "30m": "30 Minuten",
+      "1h": "1 Stunde"
+    },
+    "polite": {
+      "title": "Höflich abrufen",
+      "text": "nexmark hält den Abstand je Website ein und prüft langsamer, sobald eine Website sperrt: nach 3 Sperren nur noch täglich. robots.txt beachtet nexmark nicht: Jeder Wächter ist ein gewollter Einzelbesuch, wie im Browser.",
+      "parallel": "Abrufe gleichzeitig",
+      "parallelUnit": "Seiten",
+      "gap": "Abstand je Website",
+      "gapUnit": "Sekunden",
+      "gapHint": "Mehrere Einträge derselben Website prüft nexmark nacheinander."
+    },
+    "home": {
+      "title": "Heimnetz",
+      "allow": "Adressen im Heimnetz erlauben",
+      "hint": "Ab Werk aus. Eingeschaltet kann jedes Konto über nexmark Geräte im Heimnetz abrufen, etwa den Router."
+    },
+    "keep": {
+      "title": "Aufbewahren",
+      "used": "{{size}} belegt",
+      "free": "frei auf dem Datenträger: {{size}}",
+      "archives": "Archive {{size}}",
+      "screenshots": "Bildschirmfotos {{size}}",
+      "database": "Datenbank {{size}}",
+      "versions": "Fassungen je Eintrag behalten",
+      "versionsHint": "Die erste Fassung bleibt immer.",
+      "text": "Textfassungen behalten",
+      "textHint": "Ältere Fassungen werden samt Bildschirmfoto gelöscht, die erste und die neueste bleiben immer.",
+      "shots": "Bildschirmfotos behalten",
+      "shotsHint": "Ältere Bildschirmfotos werden gelöscht. Die Textfassungen und das Bildschirmfoto der ersten Fassung bleiben.",
+      "dead": "Archivkopie toter Seiten immer behalten",
+      "deadHint": "Auch wenn die übrigen Fassungen schon gelöscht sind.",
+      "fullHint": "Ist der Speicher voll, legt nexmark keine neuen Fassungen an, prüft aber weiter und meldet Änderungen. Du bekommst dann eine Mail.",
+      "noLimits": "Grenzen je Konto gibt es nicht. Alle Konten teilen sich diese Einstellungen.",
+      "pdf": "PDF der Seite anlegen",
+      "html": "Seite als einzelne HTML-Datei anlegen",
+      "copyHint": "Für jede neue Fassung aus dem Seiten-Browser. Zählt wie ein Bildschirmfoto und wird mit ihm gelöscht."
+    },
+    "versions": {
+      "all": "Alle",
+      "100": "Die letzten 100",
+      "50": "Die letzten 50",
+      "20": "Die letzten 20"
+    },
+    "age": {
+      "always": "Immer",
+      "1y": "1 Jahr",
+      "90d": "90 Tage",
+      "30d": "30 Tage"
+    },
+    "invalid": {
+      "dead_after": "Eine ganze Zahl von 1 bis 20.",
+      "fetch_parallel": "Eine ganze Zahl von 1 bis 16.",
+      "site_gap": "Eine ganze Zahl von 1 bis 3600."
+    },
+    "confirm": {
+      "title": "Weniger aufbewahren?",
+      "text_one": "Damit löscht nexmark {{count}} Fassung ({{size}}). Die erste Fassung jedes Eintrags bleibt.",
+      "text_other": "Damit löscht nexmark {{count}} Fassungen ({{size}}). Die erste Fassung jedes Eintrags bleibt.",
+      "go": "Löschen und speichern"
+    },
+    "save": "Speichern",
+    "discard": "Verwerfen"
+  },
+  "archive": {
+    "box": "Archiv",
+    "newest": "Neueste Fassung · {{when}}",
+    "shot": "Bildschirmfoto",
+    "shotAlt": "Bildschirmfoto der Seite vom {{when}}",
+    "shotCut": "Bildschirmfoto gekürzt: Die Seite ist länger als {{most}} Pixel.",
+    "noShot": {
+      "browser_missing": "Ohne Bildschirmfoto: Der Seiten-Browser fehlt auf dem Server.",
+      "browser_off": "Ohne Bildschirmfoto: Der Seiten-Browser ist auf dem Server ausgeschaltet.",
+      "browser_failed": "Ohne Bildschirmfoto: Der Seiten-Browser ist nicht gestartet.",
+      "dropped": "Das Bildschirmfoto ist nach der Frist des Servers gelöscht.",
+      "local": "Ohne Bildschirmfoto: Im Browser führt die Seite ins Heimnetz, das wird nicht abgerufen.",
+      "uploaded": "Hochgeladene HTML-Datei, ohne Bildschirmfoto.",
+      "not_sent": "Ohne Bildschirmfoto: Aus dem Browser kam nur die Seite."
+    },
+    "file": {
+      "pdf": "Hinter der Adresse liegt ein PDF; die Datei selbst ist archiviert.",
+      "image": "Hinter der Adresse liegt ein Bild; die Datei selbst ist archiviert.",
+      "openPdf": "PDF öffnen",
+      "openImage": "Bild öffnen",
+      "uploaded": "Hochgeladen: {{name}}"
+    },
+    "versions": "Fassungen",
+    "now": "Jetzt archivieren",
+    "nowAsked": "Kommt gleich",
+    "showAll": "Ganzen Verlauf zeigen ({{count}})",
+    "showLess": "Weniger zeigen",
+    "none": "Noch keine Fassung.",
+    "pending": "Die erste Fassung entsteht gleich.",
+    "reason": {
+      "first": "Erste Fassung beim Speichern",
+      "manual": "Jetzt archiviert",
+      "copy": "Beim Kopieren übernommen",
+      "change": "Änderung erkannt",
+      "upload": "Hochgeladen",
+      "browser": "Aus dem Browser"
+    },
+    "viaBrowser": "im Browser geladen",
+    "cut": "gekürzt",
+    "running": "Seite wird geladen …",
+    "runningBrowser": "Seite wird im Browser geöffnet …",
+    "full": "Speicher voll, keine neue Fassung",
+    "failed": "Keine Fassung: {{reason}}",
+    "error": {
+      "no_answer": "Die Seite antwortet nicht oder zu langsam.",
+      "http": "Die Seite antwortet mit Fehler {{code}}.",
+      "too_big": "Die Antwort der Seite ist zu groß.",
+      "redirects": "Die Seite leitet endlos weiter.",
+      "no_text": "Die Seite liefert keinen Text.",
+      "unsupported": "Hinter der Adresse liegt weder eine Seite noch ein PDF oder Bild.",
+      "browser_missing": "Diese Seite braucht den Seiten-Browser, und der fehlt auf dem Server.",
+      "browser_off": "Diese Seite braucht den Seiten-Browser, und der ist auf dem Server ausgeschaltet.",
+      "browser_failed": "Diese Seite braucht den Seiten-Browser, und der ist nicht gestartet.",
+      "local": "Heimnetz, wird nicht abgerufen",
+      "not_saved": "Die Fassung ließ sich nicht speichern.",
+      "blocked": "Die Website lehnt Abrufe gerade ab."
+    },
+    "keep": {
+      "label": "Fassungen aufbewahren",
+      "listLabel": "Fassungen je Eintrag aufbewahren",
+      "fromList": "Wie die Liste ({{what}})",
+      "all": "alle",
+      "50": "die letzten 50",
+      "10": "die letzten 10",
+      "server": "Der Server behält höchstens {{most}} Fassungen je Eintrag.",
+      "first": "Die erste Fassung bleibt immer.",
+      "confirmTitle": "Ältere Fassungen löschen?",
+      "confirmText_one": "Damit fällt {{count}} ältere Fassung weg. Die erste Fassung bleibt.",
+      "confirmText_other": "Damit fallen {{count}} ältere Fassungen weg, die ältesten zuerst. Die erste Fassung bleibt.",
+      "go": "Löschen und speichern",
+      "saved": "Gespeichert"
+    },
+    "browser": {
+      "always": "Immer im Browser laden",
+      "alwaysHint": "Öffnet die Seite stets im eigenen Browser, auch wenn sie einfach geladen Text liefert.",
+      "hint": "Diese Seite baut ihren Inhalt erst im Browser auf. nexmark öffnet sie deshalb in einem eigenen Browser; das braucht etwas länger.",
+      "off": "Der Betreiber hat den Seiten-Browser abgeschaltet. Die Seite wird deshalb einfach geladen."
+    },
+    "copy": {
+      "pdf": "PDF",
+      "html": "HTML",
+      "open": "{{kind}} · {{size}}",
+      "openLabel": "{{kind}} in einem neuen Tab öffnen ({{size}})",
+      "download": "Herunterladen",
+      "downloadLabel": "{{kind}} herunterladen",
+      "missing": {
+        "too_large": "{{kind}} zu groß",
+        "failed": "{{kind}} ließ sich nicht anlegen",
+        "not_sent": "{{kind}} nicht mitgeschickt"
+      }
+    },
+    "fromBrowser": {
+      "mark": "aus dem Browser",
+      "visible": "nur sichtbarer Teil",
+      "takenOn": "Aufgenommen auf {{url}}"
+    }
+  },
+  "watchers": {
+    "percent": "{{sign}}{{value}} %",
+    "loading": "Lade die Wächter …",
+    "none": "Kein Wächter",
+    "noneHint": "Nur die tägliche Prüfung, ob die Seite noch da ist.",
+    "fileOnly": "Hinter der Adresse liegt eine Datei. Sie kann nur auf jede Änderung geprüft werden.",
+    "dialog": {
+      "title": "Wächter",
+      "what": "Worauf soll nexmark achten?",
+      "add": "Wächter hinzufügen",
+      "remove": "Wächter entfernen",
+      "save": "Speichern",
+      "numbered": "Wächter {{n}}"
+    },
+    "kind": {
+      "any": "Jede Änderung",
+      "price": "Preis",
+      "word_appears": "Wort taucht auf",
+      "word_gone": "Wort verschwindet",
+      "dead": "Nur Seite tot"
+    },
+    "hint": {
+      "any": "Meldet, wenn sich der Text ändert. Datum, Uhrzeit und Zähler zählen nicht.",
+      "price": "Meldet, wenn der Preis sich ändert, fällt oder unter deinen Zielpreis fällt.",
+      "word_appears": "Meldet, sobald eines der Wörter auf der Seite steht.",
+      "word_gone": "Meldet, sobald eines der Wörter von der Seite verschwindet.",
+      "dead": "Kein Wächter, nur die tägliche Prüfung, ob die Seite noch da ist."
+    },
+    "priceWhen": "Melden, wenn der Preis",
+    "when": {
+      "changes": "sich ändert",
+      "falls": "fällt",
+      "below": "unter Zielpreis fällt"
+    },
+    "target": "Zielpreis",
+    "targetBad": "Gib eine Zahl ein, etwa 1090 oder 1.090,50.",
+    "wordsHint": "Mehrere Wörter mit Komma trennen; eines genügt. Groß- und Kleinschreibung und ä/ae zählen gleich.",
+    "wordsEmpty": "Gib mindestens ein Wort ein.",
+    "defaultMark": "{{every}} (Vorgabe)",
+    "area": {
+      "label": "Bereich",
+      "whole": "Ganze Seite",
+      "choose": "Bereich wählen",
+      "change": "Neu wählen",
+      "pickLead": "Klicke auf den Teil der Seite, den nexmark beobachten soll.",
+      "shotAlt": "Bildschirmfoto der Seite zum Wählen eines Bereichs",
+      "list": "Oder aus der Liste wählen",
+      "listNone": "Kein Teil gewählt",
+      "name": "Name des Bereichs",
+      "take": "Bereich übernehmen",
+      "noShot": "Noch kein Bildschirmfoto. Sobald die erste Fassung da ist, kannst du hier einen Bereich wählen.",
+      "picked": "Gewählt: „{{text}}“",
+      "nameNeeded": "Gib dem Bereich einen Namen.",
+      "later": "Den Bereich wählst du nach dem Speichern im Wächter des Eintrags, sobald das erste Bildschirmfoto da ist."
+    },
+    "exclusions": {
+      "label": "Nicht beachten",
+      "add": "Teil ausschließen",
+      "lead": "Klicke auf den Teil, den nexmark nicht beachten soll, etwa Werbung.",
+      "name": "Name (frei)",
+      "take": "Ausschließen",
+      "remove": "Ausschluss entfernen",
+      "unnamed": "Teil der Seite"
+    },
+    "threshold": {
+      "label": "Erst melden ab",
+      "suffix": "% geändertem Text",
+      "hint": "Leer lassen: jede Änderung zählt.",
+      "bad": "Eine ganze Zahl von 1 bis 99."
+    },
+    "pricePage": {
+      "found": "Preis erkannt: {{price}}",
+      "area": "Gefunden: {{price}}. Rest der Seite wird nicht beachtet.",
+      "none": "Kein eindeutiger Preis auf der Seite. Wähle den Bereich mit dem Preis.",
+      "areaNone": "Im gewählten Bereich steht kein Preis."
+    },
+    "box": {
+      "title": "Wächter",
+      "kind": "Art",
+      "every": "Takt",
+      "last": "Zuletzt",
+      "next": "Nächste",
+      "keep": "Aufbewahren",
+      "keepList": "wie die Liste",
+      "ofList": "(Vorgabe der Liste)",
+      "never": "noch nicht",
+      "daily": "täglich (Seite sperrt)",
+      "inArea": "{{kind}}, Bereich „{{area}}“",
+      "nothingNew": "nichts Neues",
+      "price": "unverändert {{price}}",
+      "priceNow": "jetzt {{price}}"
+    },
+    "actions": {
+      "edit": "Bearbeiten",
+      "check": "Jetzt prüfen",
+      "checking": "Prüft …",
+      "pause": "Pausieren",
+      "resume": "Fortsetzen",
+      "view": "Ansehen",
+      "rechoose": "Neu wählen",
+      "details": "Details",
+      "follow": "Vorgabe der Liste übernehmen",
+      "set": "Wächter einstellen"
+    },
+    "mark": {
+      "default": "Vorgabe",
+      "own": "Eigene"
+    },
+    "state": {
+      "watching": "wacht, nichts Neues",
+      "changed": "Neu geändert",
+      "target": "Ziel erreicht",
+      "running": "läuft",
+      "paused": "Pausiert",
+      "area_missing": "Bereich fehlt",
+      "blocked": "Gesperrt",
+      "no_price": "Preis nicht gefunden",
+      "browser_only": "Nur aus dem Browser erreichbar"
+    },
+    "line": {
+      "unchangedPrice": "Unverändert {{price}}, zuletzt geprüft {{when}}.",
+      "unchanged": "Nichts Neues, zuletzt geprüft {{when}}.",
+      "pending": "Wird gleich zum ersten Mal geprüft.",
+      "running": "Prüft gerade …",
+      "paused": "Pausiert von {{name}} am {{day}}. Seite tot wird weiter täglich geprüft.",
+      "pausedNobody": "Pausiert seit {{day}}. Seite tot wird weiter täglich geprüft.",
+      "areaMissing": "Den Bereich „{{area}}“ gibt es so nicht mehr. Die Seite wurde umgebaut.",
+      "blocked": "Die Seite weist nexmark ab ({{status}}). Dreimal versucht, Takt auf täglich gesenkt.",
+      "blockedSome_one": "Die Seite weist nexmark ab ({{status}}). {{count}}-mal versucht.",
+      "blockedSome_other": "Die Seite weist nexmark ab ({{status}}). {{count}}-mal versucht.",
+      "failed": "letzte Prüfung fehlgeschlagen; verglichen wird mit der letzten gelungenen",
+      "noPrice": "Kein eindeutiger Preis gefunden. Wähle den Bereich mit dem Preis.",
+      "noPriceArea": "Im gewählten Bereich „{{area}}“ steht kein Preis. Wähle den Bereich neu.",
+      "nowPrice": "Jetzt {{price}}, zuletzt geprüft {{when}}.",
+      "checked": "Zuletzt geprüft {{when}}."
+    },
+    "sentence": {
+      "changed_one": "{{count}} Absatz geändert",
+      "changed_other": "{{count}} Absätze geändert",
+      "added_one": "{{count}} neu",
+      "added_other": "{{count}} neu",
+      "removed_one": "{{count}} weg",
+      "removed_other": "{{count}} weg",
+      "areaPrefix": "Bereich „{{area}}“: {{text}}",
+      "inArea": "{{text}}, im Bereich „{{area}}“",
+      "file_changed": "Datei geändert",
+      "price_down": "Preis von {{old}} auf {{new}} gefallen ({{percent}})",
+      "price_up": "Preis von {{old}} auf {{new}} gestiegen ({{percent}})",
+      "price_below": "Preis unter {{target}} gefallen: jetzt {{new}}",
+      "word_appears": "„{{word}}“ steht jetzt auf der Seite",
+      "word_gone": "„{{word}}“ steht nicht mehr auf der Seite",
+      "area_missing": "Den Bereich „{{area}}“ gibt es so nicht mehr."
+    },
+    "adjust": {
+      "button": "Anpassen",
+      "title": "Wächter für diesen Link",
+      "take": "Übernehmen",
+      "default": "Vorgabe der Liste"
+    },
+    "list": {
+      "none": "Diese Liste hat keine Vorgabe: neue Einträge bekommen keinen Wächter.",
+      "apply": "Vorgaben auch auf bestehende Einträge anwenden",
+      "following_one": "{{count}} von {{total}} Einträgen folgt der Vorgabe.",
+      "following_other": "{{count}} von {{total}} Einträgen folgen der Vorgabe.",
+      "own_one": "{{count}} hat eigene Einstellungen und bleibt, wie er ist.",
+      "own_other": "{{count}} haben eigene Einstellungen und bleiben, wie sie sind.",
+      "entries": "Einträge dieser Liste"
+    }
+  },
+  "alive": {
+    "daily": "täglich geprüft",
+    "open": "Archiv öffnen",
+    "since": {
+      "status_one": "Antwortet seit {{count}} Tag mit {{status}}",
+      "status_other": "Antwortet seit {{count}} Tagen mit {{status}}",
+      "statusToday": "Antwortet seit heute mit {{status}}",
+      "silent_one": "Antwortet seit {{count}} Tag nicht",
+      "silent_other": "Antwortet seit {{count}} Tagen nicht",
+      "silentToday": "Antwortet seit heute nicht"
+    },
+    "archived": "Archiv vom {{day}}",
+    "deadKeeps": "{{since}}. Das {{archived}} bleibt.",
+    "state": {
+      "back": "Wieder erreichbar"
+    },
+    "back": {
+      "after_one": "Nach {{count}} Tag Ausfall antwortet die Seite wieder.",
+      "after_other": "Nach {{count}} Tagen Ausfall antwortet die Seite wieder.",
+      "short": "Nach kurzem Ausfall antwortet die Seite wieder.",
+      "same": "Inhalt unverändert.",
+      "changed": "Inhalt geändert."
+    },
+    "redirectTitle": "Weiterleitung",
+    "redirect": "Die Adresse leitet jetzt auf {{url}} weiter. Vielleicht gibt es die Seite so nicht mehr.",
+    "blocked": "Die Seite weist nexmark ab ({{status}}). Ob sie noch da ist, lässt sich so nicht prüfen.",
+    "browserOnly": {
+      "title": "Nur aus dem Browser erreichbar",
+      "text": "Der Server erreicht die Seite nicht; die letzte Fassung kam aus deinem Browser."
+    }
+  },
+  "changes": {
+    "title": "Letzte Änderungen",
+    "lead": "Aus allen deinen Listen, neueste zuerst.",
+    "leadNew_one": "Aus allen deinen Listen, neueste zuerst. {{count}} neu für dich.",
+    "leadNew_other": "Aus allen deinen Listen, neueste zuerst. {{count}} neu für dich.",
+    "seenAll": "Alles als gesehen markieren",
+    "filter": {
+      "kind": "Art",
+      "list": "Liste"
+    },
+    "topic": {
+      "all": "Alle Arten",
+      "price": "Preis",
+      "word": "Wort",
+      "any": "Jede Änderung",
+      "dead": "Seite tot"
+    },
+    "allLists": "Alle Listen",
+    "onlyNew": "Nur neue",
+    "empty": "Noch keine Änderungen. Hier erscheinen die Änderungen deiner Wächter und Seiten, die nicht mehr erreichbar sind.",
+    "noMatch": "Zu diesen Filtern passt keine Änderung.",
+    "reset": "Filter zurücksetzen",
+    "more": "Ältere Änderungen laden",
+    "others_one": "„Gesehen“ gilt nur für dich. {{names}} sieht dieselben Änderungen in „{{list}}“ weiter als neu, bis sie geöffnet werden.",
+    "others_other": "„Gesehen“ gilt nur für dich. {{names}} sehen dieselben Änderungen in „{{list}}“ weiter als neu, bis sie geöffnet werden.",
+    "new": "Neu",
+    "rechoose": "Bitte Bereich neu wählen",
+    "listOf": "Liste von {{name}}",
+    "watcher": "Wächter: {{kind}}",
+    "priceTarget": "Preis mit Ziel",
+    "archiveKept": "Archiv vom {{day}} bleibt erreichbar",
+    "areaMissing": "Bereich nicht gefunden, keine Änderung gemeldet",
+    "areaSet": "Bereich „{{area}}“ gewählt",
+    "areaWhole": "Ganze Seite gewählt",
+    "dead": {
+      "status_one": "Seite tot: antwortet seit {{count}} Tag mit {{status}}",
+      "status_other": "Seite tot: antwortet seit {{count}} Tagen mit {{status}}",
+      "statusToday": "Seite tot: antwortet mit {{status}}",
+      "silent_one": "Seite tot: antwortet seit {{count}} Tag nicht",
+      "silent_other": "Seite tot: antwortet seit {{count}} Tagen nicht",
+      "silentToday": "Seite tot: antwortet nicht"
+    },
+    "day": {
+      "today": "Heute, {{day}}",
+      "yesterday": "Gestern, {{day}}",
+      "other": "{{weekday}}, {{day}}"
+    },
+    "oldPrice": "Alter Preis {{price}}",
+    "newPrice": "Neuer Preis {{price}}",
+    "history": {
+      "title": "Verlauf",
+      "choose": "Fassung vom {{when}} zum Vergleichen wählen",
+      "count_one": "{{count}} Fassung",
+      "count_other": "{{count}} Fassungen",
+      "open": "Seite öffnen",
+      "versions": "Fassungen",
+      "versionsPick": "Fassungen · zwei wählen zum Vergleichen",
+      "more": "Ältere Fassungen laden",
+      "keep": "Aufbewahrung: {{what}} Fassungen",
+      "keepFromList": "(von der Liste geerbt)",
+      "single": "Es gibt erst eine Fassung; zum Vergleichen braucht es zwei.",
+      "pickTwo": "Zwei Fassungen wählen, um sie zu vergleichen.",
+      "view": "Verlauf ansehen ›"
+    },
+    "compare": {
+      "action": "Vergleichen",
+      "mode": "Vergleich",
+      "text": "Text vergleichen",
+      "image": "Bild vergleichen",
+      "scope": "Umfang",
+      "area": "Nur Bereich",
+      "page": "Ganze Seite",
+      "whichArea": "Bereich",
+      "between": "{{before}} → {{after}}",
+      "sameLines_one": "… {{count}} gleiche Zeile zeigen",
+      "sameLines_other": "… {{count}} gleiche Zeilen zeigen",
+      "fileSame": "Datei unverändert",
+      "dropped": "Der Text dieser Fassungen ist nach der Frist des Servers gelöscht.",
+      "split": "Am {{day}} wurde der Bereich von „{{from}}“ auf „{{area}}“ umgestellt. Vergleiche über diese Grenze zeigen beide Stände getrennt.",
+      "wholePage": "ganze Seite",
+      "splitBefore": "Vorher: {{area}}",
+      "splitAfter": "Nachher: Bereich „{{area}}“",
+      "same": "Kein Unterschied im Text.",
+      "fallback": "Den Bereich gibt es in diesen Fassungen nicht, der Vergleich zeigt die ganze Seite.",
+      "all_one": "Alles zeigen ({{count}} Zeile)",
+      "all_other": "Alles zeigen ({{count}} Zeilen)",
+      "noShot": "Für diese Fassung gibt es kein Bildschirmfoto.",
+      "areaName": "Bereich „{{area}}“",
+      "before": "Vorher · {{when}}",
+      "after": "Nachher · {{when}}",
+      "layout": "Darstellung",
+      "side": "Nebeneinander",
+      "over": "Übereinander mit Schieber",
+      "showArea": "Beobachteten Bereich zeigen",
+      "slider": "Schieber zwischen Vorher und Nachher",
+      "sliderHint": "Schieber ziehen oder mit den Pfeiltasten bewegen. Auf dem Handy liegen die Bilder untereinander."
+    }
+  },
+  "notify": {
+    "beat": {
+      "now": "sofort",
+      "daily": "täglich",
+      "weekly": "wöchentlich",
+      "off": "aus"
+    },
+    "kind": {
+      "price": "Preis",
+      "word": "Wort",
+      "dead": "Seite tot",
+      "any": "Jede Änderung"
+    },
+    "kindShort": {
+      "price": "Preis",
+      "word": "Wort",
+      "dead": "tot",
+      "any": "Jede Änderung"
+    },
+    "way": {
+      "mail": "Mail",
+      "ntfy": "ntfy",
+      "nexsift": "nexsift"
+    },
+    "mixed": "gemischt",
+    "inApp": "nur in der App",
+    "defaults": "Ab Werk: Preis, Wort und Seite tot sofort, jede Änderung täglich.",
+    "reason": {
+      "unreachable": "{{host}} antwortet nicht",
+      "status": "{{host}} lehnt ab (HTTP {{detail}})",
+      "home": "{{host}} liegt im Heimnetz, und das erlaubt der Betreiber nicht",
+      "mail": "Der Mailserver nimmt die Mail nicht an ({{detail}})"
+    },
+    "settings": {
+      "title": "Wohin Meldungen gehen",
+      "lead": "nexmark zeigt jede Meldung immer unter „Letzte Änderungen“. Hier wählst du, wohin sie außerdem gehen.",
+      "mailTo": "An {{address}}",
+      "mailOff": "Mail ist erst wählbar, wenn der Betreiber den Versand unter Server › Mail einrichtet.",
+      "mailUnconfirmed": "Mail ist erst wählbar, wenn deine Mailadresse unter Profil bestätigt ist.",
+      "ntfyServer": "Server",
+      "ntfyTopic": "Thema",
+      "nexsiftUrl": "Adresse zum Einliefern",
+      "nexsiftHint": "Steht in nexsift beim Eingang „Webhook“, etwa https://nexsift.example.net/api/v1/hook/…",
+      "probe": "Probe senden",
+      "probeOk": "✓ Probe am {{day}} um {{time}} verschickt",
+      "probeFailed": "Probe am {{day}} um {{time}} fehlgeschlagen: {{reason}}",
+      "probeSaveFirst": "Erst speichern, dann eine Probe senden.",
+      "trouble_one": "{{reason}} (seit {{time}}, {{count}} Meldung offen)",
+      "trouble_other": "{{reason}} (seit {{time}}, {{count}} Meldungen offen)",
+      "quietTitle": "Ruhezeiten",
+      "quiet": "Ruhezeiten",
+      "quietHint": "Sofort-Meldungen aus dieser Zeit kommen am Ende gesammelt.",
+      "from": "von",
+      "to": "bis",
+      "timesTitle": "Zeiten",
+      "daily": "Tägliche Sammlung um",
+      "weekly": "Wochenbrief am",
+      "weeklyTime": "Wochenbrief um",
+      "zone": "Alle Zeiten in deiner Zeitzone: {{zone}}",
+      "dailyMail": "Tägliche Sammlung auch per Mail",
+      "weeklyMail": "Wochenbrief auch per Mail",
+      "days": {
+        "0": "Montag",
+        "1": "Dienstag",
+        "2": "Mittwoch",
+        "3": "Donnerstag",
+        "4": "Freitag",
+        "5": "Samstag",
+        "6": "Sonntag"
+      },
+      "listsTitle": "Je Liste",
+      "list": "Liste",
+      "change": "Ändern",
+      "changeOf": "Meldungen für „{{name}}“ ändern",
+      "sharedName": "{{name}} (von {{owner}})",
+      "save": "Speichern",
+      "discard": "Verwerfen",
+      "saved": "Gespeichert.",
+      "fieldServer": "Der Server braucht http:// oder https:// vorn.",
+      "fieldTopic": "Das Thema braucht Buchstaben, Ziffern, - oder _, ohne Leerzeichen.",
+      "fieldUrl": "Die Adresse braucht http:// oder https:// vorn.",
+      "fieldTime": "Bitte eine Uhrzeit wie 07:00."
+    },
+    "list": {
+      "title": "Meldungen für „{{name}}“",
+      "onlyYou": "Gilt nur für dich.",
+      "others_one": "Gilt nur für dich. {{names}} stellt die eigenen Meldungen selbst ein.",
+      "others_other": "Gilt nur für dich. {{names}} stellen ihre Meldungen selbst ein.",
+      "beats": "Takt",
+      "where": "Wohin",
+      "likeAccount": "Wie im Konto ({{ways}})",
+      "own": "Für diese Liste eigens wählen",
+      "noWay": "Im Konto ist noch kein Weg eingerichtet. Meldungen stehen dann nur in der App.",
+      "bundle": "Bündeln",
+      "bundleHint": "Ab 5 Änderungen in einer Stunde kommt eine Sammelmeldung statt einzelner.",
+      "entries_one": "{{count}} Eintrag hat einen eigenen Takt: {{titles}}",
+      "entries_other": "{{count}} Einträge haben einen eigenen Takt: {{titles}}",
+      "cancel": "Abbrechen",
+      "save": "Speichern",
+      "menu": "Meldungen",
+      "head": "Meldungen: {{beat}}",
+      "headShared": "Deine Meldungen: {{beat}}"
+    },
+    "entry": {
+      "likeList": "Meldungen {{beat}}, wie die Liste ›",
+      "own": "Meldungen {{beat}}, eigener Takt ›",
+      "title": "Meldungen für diesen Eintrag",
+      "followList": "Wie die Liste ({{beat}})",
+      "beat": "Takt",
+      "quietThrough": "Auch in den Ruhezeiten",
+      "mailOff": "Keine Mails zu diesem Eintrag",
+      "cancel": "Abbrechen",
+      "save": "Speichern"
+    },
+    "stop": {
+      "title": "Mails von nexmark",
+      "entry": "Du bekommst keine Mails mehr zu „{{title}}“.",
+      "all": "Du bekommst keine Mails mehr von nexmark.",
+      "weekly": "Du bekommst den Wochenbrief nicht mehr per Mail.",
+      "daily": "Du bekommst die tägliche Sammlung nicht mehr per Mail.",
+      "back": "Wieder an: diese Mails kommen wieder.",
+      "others": "ntfy und nexsift bleiben, wie sie sind.",
+      "undo": "Rückgängig",
+      "again": "Doch abbestellen",
+      "bad": "Dieser Link stimmt nicht oder gilt nicht mehr.",
+      "settings": "Meldungen einstellen"
+    }
+  },
+  "extension": {
+    "lang": "de",
+    "extName": "nexmark",
+    "extDescription": "Seiten in Listen speichern und erfahren, wenn sie sich ändern. Braucht deinen eigenen nexmark-Server. Ohne KI.",
+    "command": {
+      "list": "Liste wählen und speichern",
+      "area": "Bereich zum Beobachten wählen"
+    },
+    "icon": {
+      "none": "In nexmark speichern",
+      "saved": "Gespeichert in nexmark",
+      "changed": "Gespeichert in nexmark, geändert seit dem letzten Besuch"
+    },
+    "device": "{{browser}} auf {{platform}}",
+    "deviceOther": "diesem Gerät",
+    "key": {
+      "ctrl": "Strg",
+      "shift": "Umschalt",
+      "alt": "Alt"
+    },
+    "setup": {
+      "title": "Mit deinem nexmark verbinden",
+      "address": "Adresse deines Servers",
+      "placeholder": "nexmark.example.com",
+      "confirm": "Im Browser bestätigen",
+      "how": "Es öffnet sich ein Tab bei nexmark. Dort meldest du dich an und erlaubst der Erweiterung den Zugriff.",
+      "privacy": "Die Erweiterung schickt nur, was du speicherst. Welche Seiten du besuchst, erfährt dein Server nicht.",
+      "noAddress": "Trag die Adresse deines Servers ein.",
+      "notNexmark": "Unter dieser Adresse antwortet kein nexmark. Trag nur die Adresse des Servers ein, ohne Pfad dahinter.",
+      "permission": "Ohne deine Erlaubnis für {{server}} kann die Erweiterung dort nicht speichern."
+    },
+    "connected": {
+      "badge": "Verbunden",
+      "saveIn": "Speichert in",
+      "lastList": "zuletzt benutzte Liste",
+      "askAlways": "Immer fragen",
+      "pickKey": "Listenwahl",
+      "since": "Seit",
+      "shortcuts": "Tastenkürzel ändern",
+      "disconnect": "Trennen",
+      "noKey": "keine Taste"
+    },
+    "ended": {
+      "title": "Nicht mehr verbunden",
+      "text": "Die Verbindung zu {{server}} wurde in nexmark widerrufen. Verbinde dich neu, um wieder zu speichern.",
+      "queued": "Seiten, die du inzwischen speichern wolltest, sind vorgemerkt und werden danach nachgereicht.",
+      "reconnect": "Neu verbinden",
+      "other": "Anderen Server eintragen"
+    },
+    "saved": {
+      "in": "Gespeichert in",
+      "title": "Titel",
+      "note": "Notiz",
+      "tags": "Tags",
+      "addTag": "+ Tag",
+      "tagPlaceholder": "Neuer Tag",
+      "removeTag": "Tag {{tag}} entfernen",
+      "already": "Schon in {{list}} seit {{date}}",
+      "alsoIn": "steht auch in {{lists}}",
+      "fallback": "{{list}} ist nicht mehr beschreibbar, gespeichert in Eingang",
+      "fromList": "Von der Liste: {{watchers}}",
+      "setUp": "Wächter einrichten",
+      "open": "In nexmark öffnen ↗",
+      "remove": "Entfernen",
+      "done": "Fertig",
+      "saving": "Speichert …",
+      "connection": "Verbindung"
+    },
+    "watcher": {
+      "any": "Wächter auf jede Änderung",
+      "price": "Preis-Wächter",
+      "word": "Wort-Wächter",
+      "dead": "Wächter „Seite tot“"
+    },
+    "every": {
+      "15m": "alle 15 Min.",
+      "1h": "jede Stunde",
+      "6h": "alle 6 Std.",
+      "1d": "täglich",
+      "7d": "wöchentlich"
+    },
+    "pick": {
+      "title": "Speichern in …",
+      "search": "Liste suchen",
+      "recent": "Zuletzt benutzt",
+      "all": "Alle Listen",
+      "fixed": "fest",
+      "from": "von {{name}}",
+      "readOnly": "Listen, in denen du nur lesen darfst, fehlen.",
+      "noMatch": "„{{text}}“ passt nicht zur Suche.",
+      "newList": "Neue Liste „{{name}}“",
+      "keys": "↑ ↓ wählen · Enter speichern · Esc schließen",
+      "inbox": "Eingang"
+    },
+    "offline": {
+      "title": "nexmark ist gerade nicht erreichbar",
+      "text": "Die Seite ist vorgemerkt. Sobald {{server}} wieder antwortet, wird sie in {{list}} gespeichert.",
+      "queued": "Vorgemerkt ({{count}})",
+      "retry": "Erneut versuchen",
+      "discard": "Vormerkungen verwerfen",
+      "hint": "Zu Hause aus oder kein Tailscale? Vorgemerktes bleibt nur in diesem Browser.",
+      "defaultList": "der Vorgabe-Liste",
+      "still": "nexmark antwortet noch nicht."
+    },
+    "blocked": {
+      "title": "Diese Seite lässt sich nicht speichern",
+      "text": "Neue Tabs, Einstellungen und Erweiterungs-Seiten des Browsers sind für Erweiterungen gesperrt. Öffne eine Webseite und versuche es dort.",
+      "open": "nexmark öffnen"
+    },
+    "old": {
+      "server": "nexmark auf {{server}} ist zu alt für diese Erweiterung. Aktualisiere nexmark, dann klappt es wieder.",
+      "extension": "Diese Erweiterung ist zu alt für deinen nexmark. Aktualisiere sie im Store deines Browsers.",
+      "serverShort": "nexmark zu alt",
+      "extensionShort": "Erweiterung zu alt"
+    },
+    "problem": {
+      "generic": "Das hat nicht geklappt. Versuch es noch einmal.",
+      "fallback": "{{list}} ist nicht mehr beschreibbar, gespeichert in Eingang",
+      "notWeb": "Das ist keine Webadresse, sie lässt sich nicht speichern.",
+      "readOnly": "In dieser Liste darfst du nur lesen.",
+      "nameTaken": "Eine Liste mit diesem Namen gibt es schon.",
+      "listGone": "Diese Liste gibt es nicht mehr.",
+      "ownerOnly": "Diesen Eintrag verschiebt nur der Besitzer der Liste."
+    },
+    "menu": {
+      "save": "In nexmark speichern",
+      "inbox": "Eingang",
+      "choose": "Liste wählen …"
+    },
+    "area": {
+      "lead": "Klicke auf den Bereich, den nexmark beobachten soll. Esc bricht ab.",
+      "title": "Bereich beobachten",
+      "picked": "gewählt: {{name}} „{{text}}“",
+      "inList": "in Liste",
+      "again": "Anderen Bereich wählen",
+      "kind": "Art",
+      "kindAny": "Jede Änderung",
+      "kindPrice": "Preis",
+      "kindWord": "Wort",
+      "atMost": "Melden, wenn höchstens (optional)",
+      "currency": "€",
+      "word": "Wort",
+      "wordPlaceholder": "etwa: ausverkauft",
+      "wordNeeded": "Trag ein Wort ein.",
+      "targetBad": "Trag einen Betrag ein, etwa 300.",
+      "every": "Prüfen",
+      "cancel": "Abbrechen",
+      "watch": "Beobachten",
+      "priceBlock": "Preisblock",
+      "done": "Wird beobachtet."
+    },
+    "demo": {
+      "try": "Demo ausprobieren",
+      "offer": "Ohne eigenen Server? Probier die Erweiterung mit Beispiellisten aus, die nur in diesem Browser liegen.",
+      "badge": "Demo",
+      "banner": "Demo ohne Server: alles bleibt in diesem Browser.",
+      "end": "Demo beenden",
+      "account": "Demo",
+      "server": "Beispiel-Server",
+      "lists": "Beispiellisten",
+      "entries_one": "{{count}} Eintrag",
+      "entries_other": "{{count}} Einträge",
+      "down": "Server nicht erreichbar spielen",
+      "downHint": "Zeigt, wie Seiten vorgemerkt und später nachgereicht werden.",
+      "listTrip": "Urlaub 2027",
+      "listWishes": "Wunschliste",
+      "listKitchen": "Küche neu",
+      "owner": "Anna",
+      "feedTitle": "Beispiel-Blog",
+      "feedArticle": "Beispiel-Artikel {{n}}"
+    },
+    "tabs": {
+      "open": "Alle Tabs speichern …",
+      "title": "Alle Tabs speichern",
+      "count_other": "{{count}} Tabs in diesem Fenster",
+      "count_one": "1 Tab in diesem Fenster",
+      "none": "In diesem Fenster ist keine Webseite offen.",
+      "most": "Höchstens {{count}} auf einmal. Gespeichert werden die ersten {{count}}.",
+      "save_other": "{{count}} Tabs speichern",
+      "save_one": "1 Tab speichern",
+      "denied": "Ohne das Recht, die Tabs zu lesen, kann nexmark sie nicht speichern.",
+      "again": "Erneut fragen",
+      "doneIn": "Gespeichert in {{list}}",
+      "done": "{{saved}} gespeichert, {{already}} schon in der Liste",
+      "failed": "{{count}} nicht gespeichert",
+      "notSaved": "nexmark hat die Seite nicht angenommen."
+    },
+    "feed": {
+      "offer": "Feed dieser Seite abonnieren …",
+      "title": "Feed abonnieren",
+      "which": "Feed",
+      "checking": "Feed wird geprüft …",
+      "found_one": "„{{title}}“ mit 1 Artikel",
+      "found_other": "„{{title}}“ mit {{count}} Artikeln",
+      "name": "Name",
+      "list": "Liste",
+      "every": "Prüfen",
+      "every1": "Stündlich",
+      "every6": "Alle 6 Stunden",
+      "every24": "Täglich",
+      "first": "Beim ersten Abruf kommen die neuesten 20 Artikel, danach nur neue.",
+      "subscribe": "Abonnieren",
+      "cancel": "Abbrechen",
+      "done": "„{{name}}“ abonniert, neue Artikel kommen in {{list}}",
+      "doneHint": "Alle Feeds stehen in nexmark unter Einstellungen › Import und Export.",
+      "problem": {
+        "noAnswer": "Der Feed antwortet nicht.",
+        "notFeed": "Unter dieser Adresse ist kein gültiger Feed.",
+        "home": "Der Feed liegt im Heimnetz, und der Betreiber erlaubt das nicht.",
+        "tooBig": "Der Feed ist zu groß (über 5 MB).",
+        "exists": "Diesen Feed hast du schon abonniert.",
+        "full": "Du hast schon zu viele Feeds abonniert."
+      }
+    },
+    "capture": {
+      "send": "Bildschirmfoto und Seite mitschicken",
+      "sharedHint": "Alle mit Zugriff auf {{list}} sehen die Seite so, wie du sie siehst.",
+      "sending": "Bildschirmfoto und Seite werden mitgeschickt …",
+      "sent": "Mitgeschickt: {{parts}}",
+      "sentDemo": "Mitgeschickt (Demo): {{parts}}",
+      "shotSize": "Bildschirmfoto {{size}}",
+      "pageSize": "Seite {{size}}",
+      "megabytes": "{{n}} MB",
+      "again": "Nochmal senden",
+      "newVersion": "Neue Fassung aus dem Browser",
+      "thumb": "Vorschau des Bildschirmfotos",
+      "notQueued": "Bildschirmfoto und Seite werden nicht vorgemerkt.",
+      "problem": {
+        "not_capturable": "Diese Seite lässt sich nicht mitschicken.",
+        "html_too_big": "Seite zu groß zum Mitschicken.",
+        "shot_too_big": "Bildschirmfoto zu groß.",
+        "too_many": "Gerade zu viele Seiten mitgeschickt, gleich wieder.",
+        "no_room": "Auf dem Server ist kein Platz mehr.",
+        "unreachable": "nexmark hat nicht geantwortet.",
+        "read_only": "Hier darfst du nur lesen.",
+        "failed": "Mitschicken hat nicht geklappt.",
+        "no_shot": "Ohne Bildschirmfoto: Der Browser hat es nicht hergegeben.",
+        "no_page": "Ohne Seite: Der Browser hat sie nicht hergegeben."
+      }
+    }
+  },
+  "addon": {
+    "connections": {
+      "title": "Verbundene Browser",
+      "none": "Noch kein Browser verbunden.",
+      "line": "verbunden {{since}} · zuletzt aktiv {{last}}",
+      "lineNever": "verbunden {{since}} · noch nicht aktiv",
+      "disconnect": "Trennen",
+      "disconnectLabel": "{{name}} trennen"
+    },
+    "get": {
+      "title": "Erweiterung für {{browser}} holen",
+      "chromium": "Läuft in Chrome, Edge, Brave und anderen Chromium-Browsern.",
+      "firefox": "Läuft in Firefox."
+    },
+    "connect": {
+      "title": "Neuen Browser verbinden",
+      "text": "Öffne die Erweiterung und trag diese Adresse ein: {{server}}. Bestätigt wird danach hier in nexmark."
+    },
+    "keys": {
+      "title": "Tasten und Vorgaben",
+      "list": "Liste wählen und speichern",
+      "area": "Bereich zum Beobachten wählen",
+      "where": "Ändern kannst du die Tasten im Browser unter {{place}}.",
+      "firefoxPlace": "Add-ons und Themes › Zahnrad › Tastenkombinationen für Erweiterungen verwalten",
+      "ctrl": "Strg",
+      "shift": "Umschalt",
+      "cmd": "⌘"
+    },
+    "target": {
+      "label": "Klick aufs Symbol speichert in",
+      "hint": "Ein Klick, ohne Rückfrage.",
+      "aria": "Vorgabe-Liste",
+      "last": "Zuletzt benutzte Liste",
+      "ask": "Immer fragen",
+      "inbox": "Eingang"
+    },
+    "bell": "Glocke im Symbol zeigen, wenn eine gespeicherte Seite sich geändert hat",
+    "bookmarks": {
+      "title": "Browser-Lesezeichen",
+      "before": "Deine bisherigen Lesezeichen holst du einmalig über",
+      "link": "Import",
+      "after": "herein.",
+      "noRight": "Die Erweiterung legt keine Lesezeichen im Browser an und braucht deshalb kein Recht auf deine Lesezeichen."
+    },
+    "page": {
+      "title": "Erweiterung verbinden",
+      "text": "{{name}} möchte sich mit deinem nexmark verbinden. Die Erweiterung speichert Seiten in deine Listen und erfährt, welche Seiten du schon gespeichert hast.",
+      "account": "Angemeldet als {{name}}",
+      "allow": "Erlauben",
+      "deny": "Nicht erlauben",
+      "bad": "Dieser Link ist unvollständig. Starte das Verbinden in der Erweiterung neu.",
+      "doneTitle": "Verbunden",
+      "done": "Die Erweiterung ist verbunden. Du kannst diesen Tab schließen.",
+      "deniedTitle": "Nicht verbunden",
+      "denied": "Du hast die Verbindung nicht erlaubt. Die Erweiterung bleibt getrennt."
+    },
+    "pickOnPage": {
+      "button": "Bereich auf dieser Seite wählen",
+      "noTab": "Der Tab der Seite ist nicht mehr offen. Öffne die Seite und drücke dort Strg+Umschalt+B."
+    },
+    "capture": {
+      "title": "Seite aus dem Browser mitschicken",
+      "always": "Beim Speichern immer mitschicken (eigene, nicht geteilte Listen)",
+      "lists": "Außerdem in diesen Listen:",
+      "shared": "Geteilt: Alle mit Zugriff sehen die Seite so, wie du sie siehst.",
+      "note": "Mitgeschickt wird nur, wenn du die Erweiterung anklickst. Eingabefelder und Passwörter gehen nie mit."
+    }
+  },
+  "search": {
+    "title": "Suche",
+    "field": "In allen Listen suchen",
+    "shortcut": "Strg K",
+    "start": "Gesucht wird in allen Listen, die du siehst: Titel, Adresse, Notiz, Tags, Kommentare und der Text aller aufbewahrten Fassungen.",
+    "archiveHint": "Seitentext aus dem Archiv, auch von Seiten, die heute tot sind",
+    "building": "Der Suchbestand wird noch aufgebaut; ältere Fassungen kommen gleich dazu.",
+    "summary": "{{hits}} in {{lists}}",
+    "hits_one": "{{count}} Treffer",
+    "hits_other": "{{count}} Treffer",
+    "lists_one": "{{count}} Liste",
+    "lists_other": "{{count}} Listen",
+    "more_one": "{{count}} weiteren Treffer zeigen",
+    "more_other": "{{count}} weitere Treffer zeigen",
+    "nothing": "Nichts gefunden",
+    "nothingFor": "Kein Eintrag enthält „{{query}}“.",
+    "filtersSet": "Gesetzte Filter: {{filters}}",
+    "allLists": "Alle Listen",
+    "tag": "Tag: {{tag}}",
+    "tagClear": "Filter nach Tag „{{tag}}“ aufheben",
+    "filter": {
+      "list": "Liste",
+      "foundIn": "Gefunden in",
+      "state": "Zustand"
+    },
+    "foundIn": {
+      "all": "Überall",
+      "text": "Titel, Notiz und Seitentext",
+      "title": "Nur Titel und Notiz",
+      "comment": "Kommentar"
+    },
+    "state": {
+      "any": "Jeder Zustand",
+      "changed": "Geändert",
+      "dead": "Seite tot",
+      "unwatched": "Ohne Wächter"
+    },
+    "place": {
+      "title": "Im Titel",
+      "url": "In der Adresse",
+      "tag": "Im Tag „{{tag}}“",
+      "note": "In der Notiz von {{name}}",
+      "noteFormer": "In der Notiz eines ehemaligen Kontos",
+      "comment": "Im Kommentar von {{name}}",
+      "commentFormer": "Im Kommentar eines ehemaligen Kontos",
+      "text": "Im Seitentext, Fassung von {{when}}",
+      "dead": "Im Archiv vom {{day}}, die Seite antwortet nicht mehr",
+      "highlight": "In einer Markierung"
+    },
+    "when": {
+      "today": "heute {{time}}",
+      "yesterday": "gestern {{time}}",
+      "day": "{{day}} {{time}}"
+    },
+    "version": {
+      "title": "Gefunden in der Fassung von {{when}}",
+      "dead": "Gefunden im Archiv vom {{day}}, die Seite antwortet nicht mehr",
+      "count_one": "„{{query}}“ steht hier einmal.",
+      "count_other": "„{{query}}“ steht hier {{count}}-mal.",
+      "countMore": "„{{query}}“ steht hier mehr als {{count}}-mal.",
+      "none": "„{{query}}“ steht nicht mehr in dieser Fassung.",
+      "dropped": "Den Text dieser Fassung bewahrt der Server nicht mehr auf.",
+      "shot": "Bildschirmfoto dieser Fassung öffnen",
+      "close": "Hinweis schließen"
+    },
+    "ops": {
+      "help": "So suchst du",
+      "helpOpen": "Hilfe zur Suche öffnen",
+      "helpClose": "Hilfe schließen",
+      "helpIntro": "Alles gilt zugleich. Ein Klick auf ein Beispiel setzt es ins Feld.",
+      "also": "auch {{word}}",
+      "suggestions": "Vorschläge",
+      "marks": "Erkannte Angaben",
+      "remove": "„{{label}}“ aus der Suche nehmen",
+      "not": "nicht: {{label}}",
+      "problem": {
+        "value": "Unbekannter Wert",
+        "date": "Datum nicht erkannt"
+      },
+      "key": {
+        "tag": "Tag",
+        "list": "Liste",
+        "site": "Website",
+        "is": "Ist",
+        "has": "Hat",
+        "before": "Vor",
+        "after": "Nach"
+      },
+      "is": {
+        "dead": "tot",
+        "pinned": "angeheftet",
+        "unread": "ungelesen",
+        "watched": "beobachtet",
+        "changed": "geändert",
+        "file": "Datei"
+      },
+      "has": {
+        "price": "Preis",
+        "note": "Notiz",
+        "highlight": "Markierung",
+        "tag": "Tag"
+      },
+      "rows": {
+        "phrase": {
+          "example": "\"am See\"",
+          "text": "Diese Wörter in dieser Folge",
+          "other": ""
+        },
+        "not": {
+          "example": "-tag:alt",
+          "text": "Minus davor: lässt weg, was passt",
+          "other": ""
+        },
+        "tag": {
+          "example": "tag:reise",
+          "text": "Mit diesem Tag",
+          "other": "tag:"
+        },
+        "list": {
+          "example": "liste:\"Reise 2027\"",
+          "text": "In dieser Liste, samt Unterlisten",
+          "other": "list:"
+        },
+        "site": {
+          "example": "site:example.com",
+          "text": "Von dieser Website, samt Unterdomains",
+          "other": "site:"
+        },
+        "is": {
+          "example": "ist:tot",
+          "text": "tot, angeheftet, ungelesen, beobachtet, geändert, datei",
+          "other": "is:"
+        },
+        "has": {
+          "example": "hat:notiz",
+          "text": "preis, notiz, markierung, tag",
+          "other": "has:"
+        },
+        "before": {
+          "example": "vor:2026-12-13",
+          "text": "Gespeichert vor diesem Tag (auch 13.12.2026, 2026-12, 2026)",
+          "other": "before:"
+        },
+        "after": {
+          "example": "nach:2026-12",
+          "text": "Gespeichert ab diesem Tag, Monat oder Jahr",
+          "other": "after:"
+        }
+      }
+    }
+  },
+  "quicksave": {
+    "title": "In nexmark speichern",
+    "loading": "Listen werden geladen …",
+    "list": "Liste",
+    "sharedList": "{{list}} (von {{name}})",
+    "newList": "+ Neue",
+    "newListName": "Name der neuen Liste",
+    "newListMake": "Anlegen",
+    "note": "Notiz",
+    "links_one": "{{count}} Link im Text",
+    "links_other": "{{count}} Links im Text, gesichert wird der gewählte",
+    "noLink": "Im geteilten Text ist kein Link. Es wurde nichts angelegt.",
+    "offline": "nexmark ist gerade nicht erreichbar.",
+    "retry": "Nochmal",
+    "go": "Sichern",
+    "done": "Gesichert in {{list}}.",
+    "alsoIn": "Steht auch in {{lists}}.",
+    "open": "Eintrag öffnen",
+    "finish": "Fertig",
+    "watch": {
+      "title": "Wächter",
+      "none": "Keiner",
+      "list": "Wie die Liste: {{what}}",
+      "any": "Jede Änderung",
+      "areaHint": "Einen Bereich der Seite wählst du später am Rechner oder in der Eintragsansicht."
+    },
+    "bookmarklet": {
+      "title": "Lesezeichen-Skript",
+      "intro": "Speichern ohne Erweiterung, in jedem Browser: ein Klick auf das Lesezeichen öffnet ein kleines nexmark-Fenster mit der Seite.",
+      "name": "In nexmark speichern",
+      "dragHint": "In die Lesezeichenleiste ziehen",
+      "drag": "Chrome, Edge, Firefox: Zieh den Knopf in die Lesezeichenleiste.",
+      "copy": "Code kopieren",
+      "copied": "Code kopiert.",
+      "copyFailed": "Kopieren ging nicht. Zieh den Knopf in die Lesezeichen oder kopiere die Adresse des Knopfs.",
+      "iphoneTitle": "Safari auf dem iPhone",
+      "iphone1": "Tippe oben auf „Code kopieren“.",
+      "iphone2": "Lege in Safari ein Lesezeichen für irgendeine Seite an (Teilen › Lesezeichen hinzufügen) und nenne es „In nexmark speichern“.",
+      "iphone3": "Öffne die Lesezeichen, tippe auf „Bearbeiten“, dann auf das neue Lesezeichen, und ersetze die Adresse durch den kopierten Code.",
+      "iphone4": "Zum Speichern einer Seite öffnest du die Lesezeichen und tippst auf „In nexmark speichern“.",
+      "macTitle": "Safari auf dem Mac",
+      "mac": "Blende die Favoritenleiste ein (Darstellung › Favoritenleiste einblenden) und zieh den Knopf hinein."
+    },
+    "bar": {
+      "label": "Hauptziele",
+      "lists": "Listen",
+      "changes": "Änderungen",
+      "search": "Suche",
+      "me": "Ich"
+    }
+  },
+  "sharing": {
+    "mailNew": "Neuen Personen eine Mail schicken",
+    "since_one": "seit {{day}} · hat {{count}} Eintrag hinzugefügt",
+    "since_other": "seit {{day}} · hat {{count}} Einträge hinzugefügt",
+    "hint": "„Lesen“ darf außerdem bewerten und kommentieren.",
+    "guestText": "Gäste sehen deinen Namen, Titel, Link, Vorschaubild, bei Preis-Wächtern den aktuellen Preis und ob eine Seite nicht mehr antwortet. Wächter, Verlauf, Änderungen, Stimmen, Kommentare und Namen anderer bleiben verborgen.",
+    "leaveMenu": "Liste verlassen",
+    "lost": "Du hast keinen Zugriff mehr auf „{{name}}“.",
+    "former": "ehemaliges Konto",
+    "inbox": "Den Eingang teilst du nicht. Leg eine Liste an, um Links gemeinsam zu sammeln.",
+    "guestOn": "Link für Gäste an",
+    "expires": "Läuft ab",
+    "expiresIn": {
+      "never": "nie",
+      "1": "in 1 Tag",
+      "7": "in 7 Tagen",
+      "30": "in 30 Tagen",
+      "day": "an einem Tag …"
+    },
+    "sublists": "Unterlisten teilst du jede für sich."
+  },
+  "talk": {
+    "up": "Dafür",
+    "down": "Dagegen",
+    "upCount": "Dafür · {{count}}",
+    "downCount": "Dagegen · {{count}}",
+    "upNames": "Dafür: {{names}}",
+    "downNames": "Dagegen: {{names}}",
+    "forCount": "{{count}} dafür",
+    "againstCount": "{{count}} dagegen",
+    "comments_one": "{{count}} Kommentar",
+    "comments_other": "{{count}} Kommentare",
+    "voteUp": "Dafür stimmen",
+    "voteDown": "Dagegen stimmen",
+    "votes": "Stimmen",
+    "history": "Kommentare und Änderungen",
+    "empty": "Noch keine Kommentare.",
+    "placeholder": "Kommentar schreiben … mit @ jemanden erwähnen",
+    "field": "Kommentar",
+    "send": "Senden",
+    "hint": "Erwähnte bekommen eine Meldung. Alle mit Zugriff sehen den Kommentar.",
+    "edit": "Bearbeiten",
+    "delete": "Löschen",
+    "save": "Speichern",
+    "cancel": "Abbrechen",
+    "edited": "bearbeitet",
+    "deleteTitle": "Kommentar löschen?",
+    "deleteText": "Der Kommentar verschwindet für alle, die die Liste sehen.",
+    "view": "Ansehen",
+    "former": "ehemaliges Konto",
+    "mentions": "Personen zum Erwähnen",
+    "shared": "Stimmen und Kommentare sehen alle, die die Liste sehen. Gäste über den Link sehen sie nicht."
+  },
+  "guest": {
+    "badge": "Ansicht für Gäste · ohne Anmeldung",
+    "heading": "{{list}} von {{owner}}",
+    "count_one": "{{count}} Eintrag",
+    "count_other": "{{count}} Einträge",
+    "changed": "zuletzt geändert am {{day}}",
+    "search": "In der Liste suchen",
+    "nothing": "Nichts gefunden.",
+    "open": "Öffnen",
+    "dead": "Seite antwortet nicht mehr",
+    "note": "Notiz: {{note}}",
+    "empty": "Noch keine Links in dieser Liste. Schau später noch einmal vorbei.",
+    "footer": "Diese Seite ändert sich mit der Liste. Preise sind der Stand der letzten Prüfung auf der Seite des Händlers.",
+    "gone": {
+      "title": "Dieser Link gilt nicht mehr",
+      "text": "Wer die Liste geteilt hat, hat den Link zurückgezogen oder die Liste gelöscht. Frag nach einem neuen Link."
+    },
+    "password": {
+      "title": "„{{list}}“ ist geschützt",
+      "text": "{{owner}} hat für diesen Link ein Passwort vergeben.",
+      "field": "Passwort",
+      "open": "Liste öffnen",
+      "wrong": "Das Passwort stimmt nicht."
+    },
+    "locked": {
+      "title": "Zu viele Versuche",
+      "text": "Fünfmal das falsche Passwort. Du kannst es in 10 Minuten wieder versuchen.",
+      "until": "Wieder möglich um {{time}}"
+    },
+    "again": "Noch einmal",
+    "problemTitle": "Die Liste lädt gerade nicht",
+    "problem": "Die Verbindung hat nicht geklappt. Versuch es gleich noch einmal.",
+    "highlights": "Markierungen",
+    "sort": {
+      "label": "Sortieren",
+      "newest": "Neueste zuerst",
+      "custom": "Eigene Reihenfolge"
+    },
+    "feeds": "Diese Liste als Feed:",
+    "entry": {
+      "password": "Für diesen Link wurde ein Passwort vergeben.",
+      "open": "Eintrag öffnen",
+      "archiveAt": "Archivkopie vom {{day}}",
+      "noArchive": "Noch keine Archivkopie.",
+      "shot": "Bildschirmfoto der Seite",
+      "openCopy": "Archivkopie öffnen",
+      "openFile": "Datei öffnen",
+      "read": "Lesen",
+      "readClose": "Schließen",
+      "noText": "Diese Fassung hat keinen Text zum Lesen.",
+      "footer": "Diese Seite ändert sich mit dem Eintrag. Preise sind der Stand der letzten Prüfung auf der Seite des Händlers."
+    }
+  },
+  "guestLinks": {
+    "title": "Links für Gäste",
+    "subtitle": "Listen und Einträge ohne Konto ansehen, über einen Link",
+    "allow": "Links für Gäste erlauben",
+    "allowHint": "Konten dürfen ihre Listen und Einträge über einen Link zeigen. Aus: Bestehende Links gelten nicht mehr, Teilen mit Personen geht weiter.",
+    "address": "Adresse für Gäste",
+    "addressHint": "Leer: die normale Adresse. Eine eigene Adresse zeigt nur die Seiten der Links für Gäste, nicht die App.",
+    "save": "Speichern",
+    "saved": "Gespeichert.",
+    "held": "Gültige Links: {{lists}} für Listen, {{entries}} für Einträge"
+  },
+  "transfer": {
+    "title": "Import und Export",
+    "lead": "Bring Lesezeichen aus dem Browser, aus Linkwarden, Pocket, Wallabag oder Omnivore mit, oder nimm alles aus nexmark mit.",
+    "tab": {
+      "import": "Import",
+      "export": "Export"
+    },
+    "import": {
+      "sourceTitle": "1 · Quelle",
+      "source": {
+        "bookmarks": "Browser-Lesezeichen",
+        "linkwarden": "Linkwarden",
+        "nexmark": "nexmark (ZIP)",
+        "pocket": "Pocket (CSV)",
+        "wallabag": "Wallabag (JSON)",
+        "omnivore": "Omnivore (ZIP)"
+      },
+      "sourceHint": {
+        "bookmarks": "HTML-Datei aus Chrome, Edge, Firefox oder Safari. Ordner werden zu Listen, Unterordner zu „Reisen / Italien“.",
+        "linkwarden": "Export-Datei oder direkt vom Linkwarden-Server mit Zugangsschlüssel. Sammlungen werden zu Listen.",
+        "nexmark": "Ein Export aus nexmark, mit Fassungen und Archiv. Listen kommen so zurück, wie sie waren.",
+        "pocket": "Die CSV-Datei aus Pockets Export (part_000000.csv). Ungelesenes und Archiviertes lassen sich getrennt zuordnen.",
+        "wallabag": "In Wallabag unter „Exportieren“ › „JSON“. Mit dem gespeicherten Text, markierte Artikel lassen sich anheften.",
+        "omnivore": "Das ZIP aus Omnivores Export, mit Labels und gespeichertem Text."
+      },
+      "lwMode": "Woher aus Linkwarden",
+      "lwFile": "Export-Datei",
+      "lwServer": "Direkt vom Linkwarden-Server",
+      "lwUrl": "Adresse des Linkwarden-Servers",
+      "lwKey": "Zugangsschlüssel",
+      "lwKeyHint": "Den Zugangsschlüssel legst du in Linkwarden unter Einstellungen › Zugangsschlüssel an. nexmark braucht ihn nur, bis der Import fertig ist.",
+      "lwRead": "Sammlungen lesen",
+      "chooseFile": "Datei wählen",
+      "limit": "Höchstens {{size}}",
+      "reading": "{{name}} wird gelesen …",
+      "readingServer": "Die Sammlungen von {{name}} werden gelesen …",
+      "read": {
+        "collections": "{{links}} in {{groups}} gelesen",
+        "folders": "{{links}} in {{groups}} gelesen",
+        "states": "{{links}} in {{groups}} gelesen"
+      },
+      "readLists": "{{links}} in {{groups}} gelesen",
+      "otherFile": "Andere Datei",
+      "mapTitle": {
+        "collections": "2 · Sammlungen zuordnen",
+        "folders": "2 · Ordner zuordnen",
+        "lists": "2 · Listen zuordnen",
+        "states": "2 · Ungelesenes und Archiviertes zuordnen"
+      },
+      "mapLead": {
+        "collections": "Jede Sammlung landet in einer Liste. Vorhandene Listen mit gleichem Namen sind schon gewählt.",
+        "folders": "Jeder Ordner landet in einer Liste. Vorhandene Listen mit gleichem Namen sind schon gewählt.",
+        "lists": "Jede Liste der Datei landet in einer Liste. Vorhandene Listen mit gleichem Namen sind schon gewählt.",
+        "states": "Ungelesenes kommt ab Werk in den Eingang, Archiviertes in eine neue Liste. Beides lässt sich ändern oder weglassen."
+      },
+      "column": {
+        "linkwarden": "Sammlung in Linkwarden",
+        "bookmarks": "Ordner im Browser",
+        "nexmark": "Liste in der Datei",
+        "links": "Links",
+        "target": "Liste in nexmark",
+        "pocket": "Zustand in Pocket",
+        "wallabag": "Zustand in Wallabag",
+        "omnivore": "Zustand in Omnivore"
+      },
+      "without": {
+        "collections": "Ohne Sammlung",
+        "folders": "Ohne Ordner",
+        "lists": "Ohne Liste",
+        "states": "Ohne Zustand"
+      },
+      "linksCount_one": "{{count}} Link",
+      "linksCount_other": "{{count}} Links",
+      "targetOf": "Liste in nexmark für „{{name}}“",
+      "newList": "Neue Liste „{{name}}“",
+      "skip": "Nicht übernehmen",
+      "alongTitle": "3 · Was mitkommt",
+      "tags": "Tags übernehmen",
+      "tagsHint_one": "{{count}} Tag, gleiche Namen werden zusammengelegt",
+      "tagsHint_other": "{{count}} Tags, gleiche Namen werden zusammengelegt",
+      "notes": "Notizen und Beschreibungen übernehmen",
+      "skipKnown": "Schon gespeicherte Links überspringen",
+      "skipKnownHint_one": "{{count}} Link gibt es schon in nexmark. Er bleibt, wie er ist.",
+      "skipKnownHint_other": "{{count}} Links gibt es schon in nexmark. Sie bleiben, wie sie sind.",
+      "archive": "Archivkopien aus Linkwarden übernehmen",
+      "archiveHint": "Rund {{size}}. Ohne sie legt nexmark beim ersten Prüfen eine eigene Kopie an.",
+      "archiveFileHint": "Die Export-Datei enthält keine Archivkopien; sie kommen nur direkt vom Linkwarden-Server mit. Ohne sie legt nexmark beim ersten Prüfen eine eigene Kopie an.",
+      "watchers": "Wächter für die neuen Einträge",
+      "watchersHint": "Tote Seiten findet nexmark in jedem Fall.",
+      "watcher": {
+        "file": "Wächter aus der Datei",
+        "list": "Vorgabe der Zielliste",
+        "none": "Keine Wächter",
+        "any_daily": "Jede Änderung, täglich"
+      },
+      "sum": "{{links}} in {{lists}}, davon {{fresh}}. Der Import läuft im Hintergrund weiter, wenn du die Seite verlässt.",
+      "start_one": "{{count}} Link importieren",
+      "start_other": "{{count}} Links importieren",
+      "runningTitle": "Import läuft",
+      "progress": "{{done}} von {{total}} Links bearbeitet",
+      "background": "Der Import läuft im Hintergrund weiter, wenn du die Seite verlässt.",
+      "doneTitle": "Import fertig",
+      "doneLine": "{{entries}} in {{lists}} übernommen, davon {{fresh}}.",
+      "n": {
+        "links_one": "{{count}} Link",
+        "links_other": "{{count}} Links",
+        "entries_one": "{{count}} Eintrag",
+        "entries_other": "{{count}} Einträge",
+        "collections_one": "{{count}} Sammlung",
+        "collections_other": "{{count}} Sammlungen",
+        "folders_one": "{{count}} Ordner",
+        "folders_other": "{{count}} Ordnern",
+        "lists_one": "{{count}} Liste",
+        "lists_other": "{{count}} Listen",
+        "fresh_one": "{{count}} neue Liste",
+        "fresh_other": "{{count}} neue Listen",
+        "states_one": "{{count}} Zeile",
+        "states_other": "{{count}} Zeilen"
+      },
+      "noneSkipped": "Nichts übersprungen.",
+      "skipped": {
+        "known_one": "{{count}} übersprungen: schon in nexmark gespeichert",
+        "known_other": "{{count}} übersprungen: schon in nexmark gespeichert",
+        "in_list_one": "{{count}} übersprungen: schon in der Zielliste",
+        "in_list_other": "{{count}} übersprungen: schon in der Zielliste",
+        "not_web_one": "{{count}} übersprungen: keine Webseite (javascript:, place:, file: oder leer)",
+        "not_web_other": "{{count}} übersprungen: keine Webseite (javascript:, place:, file: oder leer)",
+        "invalid_one": "{{count}} übersprungen: ungültige Adresse",
+        "invalid_other": "{{count}} übersprungen: ungültige Adresse",
+        "not_chosen_one": "{{count}} übersprungen: „Nicht übernehmen“ gewählt",
+        "not_chosen_other": "{{count}} übersprungen: „Nicht übernehmen“ gewählt"
+      },
+      "noAddress": "ohne Adresse",
+      "finish": "Fertig",
+      "error": {
+        "not_bookmarks": "Das ist keine Lesezeichen-Datei. Exportiere die Lesezeichen im Browser als HTML-Datei und wähle diese.",
+        "not_linkwarden": "Das ist keine Export-Datei aus Linkwarden. Exportiere deine Daten in Linkwarden und wähle die JSON-Datei.",
+        "not_nexmark": "Das ist kein ZIP aus nexmark. Es entsteht unter Export › „Alles (ZIP mit JSON)“.",
+        "zip_newer": "Dieses ZIP stammt aus einer neueren Version von nexmark. Aktualisiere nexmark, dann lässt es sich einspielen.",
+        "zip_broken": "Das ZIP ist beschädigt oder unvollständig. Es wurde nichts übernommen.",
+        "empty": "In der Datei ist nichts zu übernehmen. Es wurde nichts angelegt.",
+        "too_large": "Die Datei ist zu groß. Der Server nimmt höchstens {{max_mb}} MB an.",
+        "unreadable": "Die Datei ließ sich nicht lesen. Versuch es noch einmal.",
+        "lw_address": "Die Adresse stimmt nicht. Sie beginnt mit https:// oder http://.",
+        "lw_home": "Der Linkwarden-Server liegt im Heimnetz. Das kann der Betreiber unter Server › Prüfen und Aufbewahren erlauben. Die Export-Datei geht immer.",
+        "lw_unreachable": "Der Linkwarden-Server ist nicht erreichbar. Prüfe die Adresse und ob er läuft.",
+        "lw_key": "Linkwarden nimmt den Zugangsschlüssel nicht an. Er ist falsch, abgelaufen oder widerrufen.",
+        "lw_version": "Der Linkwarden-Server antwortet in einer Form, die nexmark nicht kennt. Nimm die Export-Datei.",
+        "import_running": "Es läuft schon ein Import. Warte, bis er fertig ist.",
+        "not_pocket": "Das ist keine Datei aus Pocket.",
+        "not_wallabag": "Das ist keine Datei aus Wallabag.",
+        "not_omnivore": "Das ist keine Datei aus Omnivore."
+      },
+      "state": {
+        "unread": "Ungelesen",
+        "archive": "Archiviert"
+      },
+      "text": "Gespeicherten Text übernehmen",
+      "textHint_one": "{{count}} Artikel hat einen. Dieser Text wird die erste Fassung des Eintrags; beim ersten Prüfen legt nexmark trotzdem eine eigene mit Bildschirmfoto an.",
+      "textHint_other": "{{count}} Artikel haben einen. Dieser Text wird die erste Fassung des Eintrags; beim ersten Prüfen legt nexmark trotzdem eine eigene mit Bildschirmfoto an.",
+      "pins": "Favoriten anheften",
+      "pinsHint_one": "{{count}} markierter Artikel wird für dich angeheftet.",
+      "pinsHint_other": "{{count}} markierte Artikel werden für dich angeheftet."
+    },
+    "export": {
+      "formatTitle": "Format",
+      "format": {
+        "html": "Lesezeichen-Datei (HTML)",
+        "zip": "Alles (ZIP mit JSON)",
+        "csv": "Tabelle (CSV)"
+      },
+      "formatHint": {
+        "html": "Für jeden Browser und für Linkwarden. Listen werden zu Ordnern, ohne Wächter.",
+        "zip": "Listen, Einträge, Tags, Notizen, Wächter und Fassungen als Text. Lässt sich in nexmark wieder einspielen.",
+        "csv": "Eine Zeile je Eintrag mit Liste, Titel, Link, Tags und letztem Preis."
+      },
+      "alongTitle": "Was mitkommt",
+      "lists": "Welche Listen",
+      "listsHint": "Deine eigenen Listen. Mit dir geteilte Listen wählst du unten dazu.",
+      "allOwn": "Alle eigenen Listen ({{count}})",
+      "only": "Nur {{name}}",
+      "shared": "Mit mir geteilte Listen mitnehmen",
+      "sharedOf": "{{name}} (von {{owner}})",
+      "sharedHint": "{{names}}. Ab Werk aus; die Listen bleiben danach trotzdem bei ihren Eigentümern.",
+      "shots": "Bildschirmfotos der Fassungen mitnehmen",
+      "copies": "Archivkopien der Seiten mitnehmen",
+      "about": "Etwa {{size}}",
+      "onlyZip": "Nur beim ZIP",
+      "create": "Export erstellen",
+      "doneTitle": "Fertige Exporte",
+      "none": "Noch keine Exporte.",
+      "kind": {
+        "html": "Lesezeichen (HTML)",
+        "zip": "Alles (ZIP)",
+        "csv": "Tabelle (CSV)"
+      },
+      "until": "Abholbar bis {{day}}",
+      "expired": "abgelaufen",
+      "making": "Wird erstellt …",
+      "failed": {
+        "interrupted": "Hat nicht geklappt: nexmark wurde dabei neu gestartet.",
+        "no_space": "Hat nicht geklappt: kein Platz mehr auf dem Datenträger.",
+        "other": "Hat nicht geklappt."
+      },
+      "download": "Herunterladen",
+      "foot": "Fertige Exporte liegen sieben Tage bereit, dann löscht nexmark sie. Du bekommst eine Mail, wenn ein großer Export fertig ist.",
+      "leftOut_one": "{{count}} Datei ohne Adresse fehlt darin",
+      "leftOut_other": "{{count}} Dateien ohne Adresse fehlen darin"
+    }
+  },
+  "mcp": {
+    "consentTitle": "Programm verbinden",
+    "requestTitle": "Rückfrage eines Programms",
+    "waiting": {
+      "label": "Programme warten auf dein Ja",
+      "title_one": "Ein Programm wartet auf dein Ja",
+      "title_other": "{{count}} Rückfragen warten auf dein Ja"
+    },
+    "tools": {
+      "list_lists": "Listen auflisten",
+      "list_entries": "Einträge auflisten",
+      "read_entry": "Eintrag lesen",
+      "list_changes": "Änderungen abfragen",
+      "search": "Suchen",
+      "save_entry": "Link speichern",
+      "update_entry": "Eintrag ändern",
+      "move_entry": "Eintrag verschieben",
+      "copy_entry": "Eintrag kopieren",
+      "set_watcher": "Wächter einstellen",
+      "create_list": "Liste anlegen",
+      "trash_entry": "Eintrag in den Papierkorb"
+    },
+    "via": "{{key}} (MCP)",
+    "viaAllowed": "{{key}} (MCP), erlaubt von {{name}}",
+    "changed": "Geändert"
+  },
+  "tags": {
+    "title": "Tags",
+    "lead": "Alle Tags deiner Einträge und der Listen, die mit dir geteilt sind.",
+    "empty": "Noch keine Tags. Tags gibst du einem Eintrag in seiner Ansicht.",
+    "search": "Tags durchsuchen",
+    "noneFound": "Kein Tag passt.",
+    "sort": {
+      "name": "Name",
+      "count": "Anzahl"
+    },
+    "entries_one": "{{count}} Eintrag",
+    "entries_other": "{{count}} Einträge",
+    "menu": "Menü von {{name}}",
+    "action": {
+      "rename": "Umbenennen …",
+      "merge": "Zusammenführen mit …",
+      "delete": "Löschen …",
+      "deleteGo": "Entfernen"
+    },
+    "renameTitle": "Tag umbenennen",
+    "name": "Name",
+    "save": "Speichern",
+    "existsTitle": "Den Tag „{{name}}“ gibt es schon. Zusammenführen?",
+    "join": "Zusammenführen",
+    "mergeTitle": "„{{name}}“ zusammenführen",
+    "mergeWith": "Mit dem Tag",
+    "mergeText": "Einträge mit „{{from}}“ tragen danach „{{to}}“.",
+    "deleteTitle_one": "Tag „{{name}}“ von {{count}} Eintrag entfernen?",
+    "deleteTitle_other": "Tag „{{name}}“ von {{count}} Einträgen entfernen?",
+    "deleteText": "Die Einträge bleiben.",
+    "kept_one": "{{count}} Eintrag in Listen, die du nur lesen kannst, behält den Tag.",
+    "kept_other": "{{count}} Einträge in Listen, die du nur lesen kannst, behalten den Tag.",
+    "changed_one": "{{count}} Eintrag geändert.",
+    "changed_other": "{{count}} Einträge geändert.",
+    "keptAfter_one": "{{count}} behält den alten Tag.",
+    "keptAfter_other": "{{count}} behalten den alten Tag."
+  },
+  "home": {
+    "title": "Start",
+    "adjust": "Startseite anpassen",
+    "none": "Keine Abschnitte gewählt.",
+    "all": "Alle ansehen",
+    "section": {
+      "pinned": "Angeheftet",
+      "changed": "Zuletzt geändert",
+      "recent": "Neueste"
+    },
+    "empty": {
+      "pinned": "Noch nichts angeheftet. Über „…“ › „Anheften“ holst du Einträge hierher.",
+      "changed": "Noch keine Änderungen.",
+      "entries": "Noch keine Einträge."
+    },
+    "pinned": "Angeheftet",
+    "pin": "Anheften",
+    "unpin": "Lösen",
+    "up": "{{name}} nach oben",
+    "down": "{{name}} nach unten",
+    "addList": "Liste hinzufügen",
+    "chooseList": "Liste wählen …",
+    "reset": "Zurücksetzen",
+    "save": "Speichern",
+    "goneList": "Liste nicht mehr da"
+  },
+  "reader": {
+    "action": "Lesen",
+    "actionFor": "Fassung vom {{when}} lesen",
+    "back": "Zurück",
+    "loading": "Wird geladen …",
+    "gone": "Diese Fassung gibt es nicht oder nicht mehr.",
+    "look": "Schrift und Breite",
+    "smaller": "Schrift kleiner",
+    "smallerShort": "A−",
+    "larger": "Schrift größer",
+    "largerShort": "A+",
+    "width": "Breite",
+    "version": "Fassung vom {{when}}",
+    "empty": "Für diese Fassung gibt es keinen Text zum Lesen.",
+    "readOnly": "Du kannst die Markierungen lesen. Markieren dürfen der Eigentümer und Personen mit „Bearbeiten“.",
+    "hint": "Text auswählen, um ihn zu markieren.",
+    "toolbar": "Markierung",
+    "colors": {
+      "yellow": "Gelb",
+      "green": "Grün",
+      "blue": "Blau",
+      "pink": "Rosa"
+    },
+    "mark": "{{color}} markieren",
+    "note": "Notiz",
+    "remove": "Entfernen",
+    "noteTitle": "Notiz zur Markierung",
+    "noteCount": "{{count}} von {{most}} Zeichen",
+    "save": "Speichern",
+    "box": "Markierungen ({{count}})",
+    "by": "{{name}} · Fassung vom {{when}}",
+    "former": "Ehemaliges Konto"
+  },
+  "files": {
+    "tabs": "Was speichern",
+    "tab": {
+      "link": "Link",
+      "file": "Datei"
+    },
+    "drop": "Datei hierher ziehen oder",
+    "choose": "Datei wählen",
+    "kinds": "PDF, Bild oder HTML-Datei, höchstens 25 MB",
+    "size": "{{size}} MB",
+    "remove": "{{name}} entfernen",
+    "progress": "Lade {{at}} von {{of}} hoch …",
+    "go_one": "Datei speichern",
+    "go_other": "{{count}} Dateien speichern",
+    "lost": "Keine Verbindung zum Server. Die Datei ist nicht gespeichert.",
+    "sending": "Wird hochgeladen …",
+    "addVersion": "Datei als Fassung hinzufügen …",
+    "ownPicture": "Eigenes Bild …",
+    "pagePicture": "Bild der Seite nehmen",
+    "dropOnList": "Loslassen, um die Datei in „{{list}}“ zu speichern",
+    "kind": {
+      "pdf": "PDF",
+      "image": "Bild",
+      "html": "HTML-Datei"
+    }
+  },
+  "feeds": {
+    "title": "Feeds (RSS und Atom)",
+    "subtitle": "Neue Artikel aus Blogs und Nachrichtenseiten landen von selbst in einer Liste.",
+    "empty": "Noch keine Feeds abonniert.",
+    "noList": "Keine Liste",
+    "checked": "zuletzt geprüft {{when}}",
+    "newLast_one": "Neu: {{count}}",
+    "newLast_other": "Neu: {{count}}",
+    "more": "Mehr zu „{{name}}“",
+    "via": "Aus dem Feed {{name}}",
+    "every": {
+      "1": "Stündlich",
+      "6": "Alle 6 Stunden",
+      "24": "Täglich"
+    },
+    "state": {
+      "ok": "Läuft",
+      "paused": "Pausiert",
+      "new": "Wartet auf den ersten Abruf"
+    },
+    "error": {
+      "no_answer": "Feed antwortet nicht",
+      "not_feed": "Kein gültiger Feed",
+      "home": "Seite im Heimnetz",
+      "list_gone": "Liste gibt es nicht mehr",
+      "no_right": "Kein Recht mehr auf die Liste",
+      "too_big": "Feed zu groß"
+    },
+    "menu": {
+      "pull": "Jetzt prüfen",
+      "edit": "Bearbeiten",
+      "pause": "Pausieren",
+      "resume": "Fortsetzen",
+      "drop": "Abbestellen"
+    },
+    "add": {
+      "open": "Feed abonnieren …",
+      "title": "Feed abonnieren",
+      "address": "Adresse des Feeds oder der Seite",
+      "addressHint": "Eine Seite, die einen Feed anbietet, geht auch.",
+      "check": "Prüfen",
+      "found_one": "„{{title}}“ mit {{count}} Artikel",
+      "found_other": "„{{title}}“ mit {{count}} Artikeln",
+      "name": "Name",
+      "list": "Liste",
+      "every": "Prüfen",
+      "firstHint": "Beim ersten Abruf kommen die neuesten 20 Artikel, danach nur neue.",
+      "save": "Abonnieren"
+    },
+    "edit": {
+      "title": "Feed bearbeiten",
+      "save": "Speichern"
+    },
+    "drop": {
+      "title": "„{{name}}“ abbestellen?",
+      "text": "Die Einträge, die der Feed angelegt hat, bleiben in der Liste.",
+      "confirm": "Abbestellen"
+    }
+  },
+  "entryGuest": {
+    "open": "Link für Gäste …",
+    "title": "Link für Gäste: „{{title}}“",
+    "text": "Gäste sehen Titel, Link, Vorschaubild, bei Preis-Wächtern den aktuellen Preis und ob die Seite noch antwortet; mit den Haken auch die Notiz samt Markierungen und die neueste Archivkopie. Die Liste, andere Einträge und Namen bleiben verborgen.",
+    "shared": "Öffentlich geteilt",
+    "off": "Links für Gäste sind auf diesem Server ausgeschaltet."
+  },
+  "click": {
+    "card": {
+      "title": "Klick auf einen Eintrag",
+      "fallback": "Fehlt der Lesemodus oder eine Archivkopie, öffnet der Klick die Originalseite; ein Eintrag ohne Adresse und ohne Datei öffnet seine Details. Jedes Ziel steht auch im Menü „…“ eines Eintrags."
+    },
+    "choice": {
+      "original": "Originalseite öffnen",
+      "detail": "Detailseite in nexmark",
+      "reader": "Lesemodus",
+      "copy": "Neueste Archivkopie"
+    },
+    "choiceHint": {
+      "original": "Die Seite in einem neuen Tab, bei einer Datei die Datei. So war es bisher.",
+      "detail": "Die Eintragsseite mit Fassungen, Wächtern und Notiz, im selben Tab.",
+      "reader": "Der ruhige Text der neuesten Fassung, die etwas zu lesen hat, im selben Tab.",
+      "copy": "Die neueste Kopie aus dem Archiv in einem neuen Tab: HTML, sonst PDF, Datei oder Bildschirmfoto."
+    },
+    "hint": {
+      "original": "Öffnet die Seite in einem neuen Tab",
+      "file": "Öffnet die Datei in einem neuen Tab",
+      "detail": "Öffnet die Details",
+      "reader": "Öffnet den Lesemodus",
+      "copy": "Öffnet die neueste Archivkopie in einem neuen Tab",
+      "fallback": {
+        "original": {
+          "detail": "Keine Adresse: öffnet die Details"
+        },
+        "reader": {
+          "original": "Kein lesbarer Text: öffnet die Seite",
+          "file": "Kein lesbarer Text: öffnet die Datei",
+          "detail": "Kein lesbarer Text: öffnet die Details"
+        },
+        "copy": {
+          "original": "Keine Archivkopie: öffnet die Seite",
+          "file": "Keine Archivkopie: öffnet die Datei",
+          "detail": "Keine Archivkopie: öffnet die Details"
+        }
+      }
+    },
+    "menu": {
+      "original": "Originalseite öffnen",
+      "file": "Datei öffnen",
+      "reader": "Lesemodus",
+      "copy": "Archivkopie öffnen"
+    }
+  },
+  "rearchive": {
+    "menu": "Archivkopien neu anlegen …",
+    "dialog": {
+      "title": "Archivkopien neu anlegen",
+      "titleAll": "Alle Einträge neu archivieren",
+      "question_one": "{{count}} Eintrag neu archivieren?",
+      "question_other": "{{count}} Einträge neu archivieren?",
+      "nothing": "Hier ist nichts neu zu archivieren.",
+      "sublists": "Unterlisten einschließen",
+      "skipped": "Übersprungen: {{list}}",
+      "size": "Braucht etwa {{size}}.",
+      "keep": "Jeder Eintrag bekommt eine neue Fassung, auch wenn sich die Seite nicht geändert hat. Ältere Fassungen gehen nach der Aufbewahrung der Liste.",
+      "loading": "Wird gezählt …",
+      "start": "Neu archivieren",
+      "offline": "Keine Verbindung. Nichts gestartet."
+    },
+    "reason": {
+      "no_address_one": "{{count}} ohne Adresse",
+      "no_address_other": "{{count}} ohne Adresse",
+      "home_network_one": "{{count}} im Heimnetz",
+      "home_network_other": "{{count}} im Heimnetz",
+      "browser_only_one": "{{count}} nur aus dem Browser",
+      "browser_only_other": "{{count}} nur aus dem Browser",
+      "waiting_one": "{{count}} wartet schon",
+      "waiting_other": "{{count}} warten schon",
+      "read_only_one": "{{count}} nur zum Lesen",
+      "read_only_other": "{{count}} nur zum Lesen",
+      "gone_one": "{{count}} nicht mehr da",
+      "gone_other": "{{count}} nicht mehr da",
+      "no_right_one": "{{count}} ohne Recht",
+      "no_right_other": "{{count}} ohne Recht"
+    },
+    "bar": {
+      "label": "Archivkopien neu anlegen",
+      "running": "Archivkopien werden neu angelegt: {{done}} von {{total}}",
+      "short": "Neu archivieren: {{done}} von {{total}}",
+      "paused": "Angehalten: Speicher voll ({{done}} von {{total}})",
+      "done": "Fertig: {{made}} neu, {{failed}} fehlgeschlagen",
+      "skippedPart_one": ", {{count}} übersprungen",
+      "skippedPart_other": ", {{count}} übersprungen",
+      "cancelled": "Abgebrochen: {{made}} neu",
+      "restored": "Unterbrochen durch Wiederherstellen: {{made}} neu",
+      "account": "Beendet: {{made}} neu",
+      "cancel": "Abbrechen",
+      "retry": "Fehlgeschlagene erneut versuchen",
+      "retryShort": "Erneut versuchen",
+      "close": "Schließen"
+    },
+    "manage": {
+      "title": "Archiv verwalten",
+      "subtitle": "Archivkopien neu anlegen, etwa nach dem Einschalten der PDF- und HTML-Kopie.",
+      "all": "Alle Einträge neu archivieren …",
+      "jobs": "Aufträge",
+      "none": "Gerade läuft kein Auftrag.",
+      "by": "von {{name}}",
+      "formerAccount": "ehemaligem Konto",
+      "progress": "{{done}} von {{total}}",
+      "paused": "Angehalten: Speicher voll",
+      "scope": {
+        "selection": "Auswahl",
+        "list": "Liste {{name}}",
+        "listHidden": "Liste eines Kontos",
+        "sublists": "mit Unterlisten",
+        "all": "Alle Einträge",
+        "retry": "Erneuter Versuch"
+      }
+    },
+    "queue": {
+      "title": "Warteschlange",
+      "subtitle": "Archivkopien, die gerade laufen, warten oder scheiterten.",
+      "running_one": "Läuft ({{count}})",
+      "running_other": "Läuft ({{count}})",
+      "waiting_one": "Wartend ({{count}})",
+      "waiting_other": "Wartend ({{count}})",
+      "failed_one": "Fehlgeschlagen ({{count}})",
+      "failed_other": "Fehlgeschlagen ({{count}})",
+      "empty": "Keine.",
+      "foreign": "Eintrag eines anderen Kontos",
+      "kind": {
+        "first": "Erste Archivkopie",
+        "manual": "Jetzt archivieren",
+        "job": "Auftrag"
+      },
+      "since": "seit {{time}}",
+      "retrying": "{{reason}} Nächster Versuch {{time}}",
+      "reason": "Grund: {{reason}}",
+      "retry": "Erneut versuchen",
+      "retryAll": "Alle erneut versuchen",
+      "more": "Mehr",
+      "checks_one": "Daneben läuft gerade {{count}} Prüfung für Wächter und Erreichbarkeit.",
+      "checks_other": "Daneben laufen gerade {{count}} Prüfungen für Wächter und Erreichbarkeit."
+    }
+  }
+}

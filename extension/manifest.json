@@ -1,0 +1,42 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_extName__",
+  "short_name": "nexmark",
+  "description": "__MSG_extDescription__",
+  "version": "0.1.0",
+  "homepage_url": "https://github.com/DerKezorm/nexmark",
+  "default_locale": "en",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "action": {
+    "default_title": "__MSG_icon_none__",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/state-none-16.png",
+      "32": "icons/state-none-32.png"
+    }
+  },
+  "permissions": ["storage", "contextMenus", "activeTab", "scripting", "alarms"],
+  "optional_permissions": ["tabs"],
+  "optional_host_permissions": ["http://*/*", "https://*/*"],
+  "web_accessible_resources": [
+    {
+      "resources": ["area.html", "area.js", "area.css"],
+      "matches": ["http://*/*", "https://*/*"]
+    }
+  ],
+  "commands": {
+    "pick-list": {
+      "suggested_key": { "default": "Ctrl+Shift+S", "mac": "Command+Shift+S" },
+      "description": "__MSG_command_list__"
+    },
+    "pick-area": {
+      "suggested_key": { "default": "Ctrl+Shift+B", "mac": "Command+Shift+B" },
+      "description": "__MSG_command_area__"
+    }
+  }
+}

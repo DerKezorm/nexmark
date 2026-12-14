@@ -1,0 +1,142 @@
+{
+  "units": [
+    "B",
+    "KB",
+    "MB",
+    "GB",
+    "TB"
+  ],
+  "full": {
+    "subject": "Der Speicher von nexmark ist voll",
+    "text": "Auf dem Datenträger von nexmark sind nur noch {free} frei. nexmark legt deshalb keine neuen Fassungen an, prüft aber weiter und meldet Änderungen und tote Seiten wie gewohnt.",
+    "hint": "Schaff Platz auf dem Datenträger oder senk die Aufbewahrung unter Einstellungen › Server › Prüfen und Aufbewahren. Ist wieder Platz, archiviert nexmark von selbst weiter.",
+    "action": "Einstellungen öffnen",
+    "footer": "Du bekommst diese Mail, weil du nexmark betreibst. Sie kommt einmal, bis wieder Platz ist."
+  },
+  "notify": {
+    "sentence": {
+      "changed_one": "{count} Absatz geändert",
+      "changed_other": "{count} Absätze geändert",
+      "added": "{count} neu",
+      "removed": "{count} weg",
+      "areaPrefix": "Bereich „{area}“: {text}",
+      "inArea": "{text}, im Bereich „{area}“",
+      "file_changed": "Datei geändert",
+      "price_down": "Preis von {old} auf {new} gefallen ({percent})",
+      "price_up": "Preis von {old} auf {new} gestiegen ({percent})",
+      "price_below": "Preis unter {target} gefallen: jetzt {new}",
+      "word_appears": "„{word}“ steht jetzt auf der Seite",
+      "word_gone": "„{word}“ steht nicht mehr auf der Seite",
+      "area_missing": "Bereich nicht gefunden, keine Änderung gemeldet",
+      "change": "Änderung erkannt",
+      "deadStatus_one": "Seite tot: antwortet seit {count} Tag mit {status}",
+      "deadStatus_other": "Seite tot: antwortet seit {count} Tagen mit {status}",
+      "deadStatusToday": "Seite tot: antwortet mit {status}",
+      "deadSilent_one": "Seite tot: antwortet seit {count} Tag nicht",
+      "deadSilent_other": "Seite tot: antwortet seit {count} Tagen nicht",
+      "deadSilentToday": "Seite tot: antwortet nicht",
+      "back_one": "Wieder erreichbar nach {count} Tag Ausfall",
+      "back_other": "Wieder erreichbar nach {count} Tagen Ausfall",
+      "backShort": "Wieder erreichbar nach kurzem Ausfall"
+    },
+    "one": {
+      "subject": "{title}: {sentence}",
+      "where": "Liste „{list}“ · {time}",
+      "view": "Änderung ansehen",
+      "open": "Seite öffnen",
+      "reasonList": "Du bekommst diese Mail, weil „{list}“ {what} sofort meldet.",
+      "reasonEntry": "Du bekommst diese Mail, weil du für „{title}“ eigene Meldungen sofort gewählt hast.",
+      "what": {
+        "price": "Preisänderungen",
+        "word": "gefundene Wörter",
+        "dead": "tote Seiten",
+        "any": "jede Änderung"
+      }
+    },
+    "bundle": {
+      "title_one": "{count} Änderung",
+      "title_other": "{count} Änderungen",
+      "overnight_one": "{count} Änderung über Nacht",
+      "overnight_other": "{count} Änderungen über Nacht",
+      "dead": "{title} (Seite tot)",
+      "lead": "Mehrere Änderungen auf einmal, deshalb in einer Meldung:",
+      "reason": "Du bekommst diese Mail, weil deine Listen Änderungen sofort melden. Ab 5 in einer Stunde und nach den Ruhezeiten kommen sie gesammelt.",
+      "more": "und {count} weitere"
+    },
+    "digest": {
+      "weeklySubject": "Deine Woche bei nexmark: {changes}, {dead}",
+      "dailySubject": "Dein Tag bei nexmark: {changes}, {dead}",
+      "changes_one": "{count} Änderung",
+      "changes_other": "{count} Änderungen",
+      "dead_one": "{count} tote Seite",
+      "dead_other": "{count} tote Seiten",
+      "newEntries_one": "{count} neuer Eintrag",
+      "newEntries_other": "{count} neue Einträge",
+      "list": "{list} ({count})",
+      "row": "{title} · {sentence} · {day}",
+      "fromOthers_one": "{count} neuer Eintrag von {name}",
+      "fromOthers_other": "{count} neue Einträge von {name}",
+      "all": "Alle Änderungen in nexmark",
+      "weeklyNoRepeat": "Was diese Woche schon sofort gemeldet wurde, steht hier nicht noch einmal.",
+      "dailyNoRepeat": "Was heute schon sofort gemeldet wurde, steht hier nicht noch einmal.",
+      "days": [
+        "Montag",
+        "Dienstag",
+        "Mittwoch",
+        "Donnerstag",
+        "Freitag",
+        "Samstag",
+        "Sonntag"
+      ],
+      "mentions_one": "{count} Erwähnung",
+      "mentions_other": "{count} Erwähnungen",
+      "mentionRow": "{name} in „{title}“: {comment}"
+    },
+    "footer": {
+      "stopEntry": "Für diesen Eintrag abbestellen",
+      "listSettings": "Meldungen der Liste ändern",
+      "stopAll": "Alle Mails von nexmark aus",
+      "stopWeekly": "Wochenbrief abbestellen",
+      "stopDaily": "Tägliche Sammlung als Mail aus",
+      "settings": "Meldungen einstellen",
+      "line": "Diese Mail kommt von nexmark."
+    },
+    "probe": {
+      "subject": "Probe von nexmark",
+      "text": "So kommen Meldungen von nexmark bei dir an. Diese Probe hast du unter Einstellungen › Meldungen verschickt."
+    },
+    "inbox": "Eingang",
+    "mention": {
+      "subject": "{name} hat dich bei „{title}“ erwähnt",
+      "where": "Liste „{list}“ · {time}",
+      "view": "Kommentar ansehen",
+      "open": "Seite öffnen",
+      "former": "Ein ehemaliges Konto",
+      "reason": "Du bekommst diese Mail, weil dich jemand in einem Kommentar erwähnt hat. Wann, folgt deinen Meldungen für „{list}“."
+    }
+  },
+  "export": {
+    "subject": "Dein Export aus nexmark ist fertig",
+    "text": "Dein Export ({size}) liegt unter Einstellungen › Import und Export › Fertige Exporte zum Herunterladen bereit.",
+    "until": "Abholbar bis {until}. Danach löscht nexmark ihn.",
+    "action": "Fertige Exporte öffnen",
+    "footer": "Du bekommst diese Mail, weil du einen großen Export erstellt hast.",
+    "inbox": "Eingang",
+    "columns": [
+      "Liste",
+      "Titel",
+      "Link",
+      "Tags",
+      "Letzter Preis",
+      "Notiz",
+      "Markierungen"
+    ]
+  },
+  "mcp": {
+    "subject": "Ein Programm wartet auf dein Ja",
+    "asks": "{key} möchte in nexmark: {what}.",
+    "where": "Du erlaubst oder lehnst ab in der Leiste oben in nexmark, auf der Seite der Rückfrage oder unter Einstellungen › Mein Konto › Verbindungen › KI-Werkzeuge (MCP). Ohne Antwort verfällt sie nach 24 Stunden, dann geschieht nichts.",
+    "action": "Rückfrage ansehen",
+    "footer": "Du bekommst diese Mail, weil ein Programm mit deinem MCP-Schlüssel etwas tun möchte, das auf „Fragen“ steht."
+  }
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 280" width="440" height="280">
+<rect width="440" height="280" fill="#2346c8"/>
+<g transform="translate(36 40) scale(1.25)"><defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="10" y1="10" x2="54" y2="54"><stop offset="0" stop-color="#9db0f5"/><stop offset=".5" stop-color="#2346c8"/><stop offset="1" stop-color="#14287a"/></linearGradient></defs><rect x="2" y="2" width="60" height="60" rx="16" fill="#fff"/><path d="M19 10h26a3 3 0 0 1 3 3v41l-16-11-16 11V13a3 3 0 0 1 3-3z" fill="#fff" stroke="url(#g)" stroke-width="4.2" stroke-linejoin="round"/><path d="M25.5 33v-5.5a6.5 6.5 0 0 1 13 0V33l2.5 2.8h-18z" fill="#1f3fb3" stroke="#1f3fb3" stroke-width="1.5" stroke-linejoin="round"/><circle cx="32" cy="39.3" r="2.3" fill="#1f3fb3"/></g>
+<text x="36" y="160" font-family="Inter, system-ui, sans-serif" font-size="40" font-weight="800" fill="#ffffff">NEX<tspan fill="#c9d4ff">MARK</tspan></text>
+<text x="36" y="196" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#ffffff">Save pages. Know when they change.</text>
+<text x="36" y="236" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#c9d4ff">Requires your own nexmark server. Works without AI.</text>
+</svg>

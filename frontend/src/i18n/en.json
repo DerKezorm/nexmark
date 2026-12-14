@@ -1,0 +1,2570 @@
+{
+  "about": {
+    "project": "Project page",
+    "releases": "Releases",
+    "subtitle": "Collect links in lists and keep an eye on them: nexmark tells you when a page, a price or a word on it changes, or when a page is gone.",
+    "version": "Version"
+  },
+  "accounts": {
+    "removeNumbers": "{{name}} has {{lists}} with {{entries}} and {{watchers}}. {{shared}}, {{publicLinks}}.",
+    "withdrawn": "Invitation withdrawn.",
+    "privacy": "As the operator you see the name, sign-in, role and the space each account takes, but never the lists and entries of others, unless they share them with you.",
+    "countShared_one": "{{count}} list is shared with others",
+    "countShared_other": "{{count}} lists are shared with others",
+    "countLists_one": "{{count}} list",
+    "countLists_other": "{{count}} lists",
+    "countEntries_one": "{{count}} entry",
+    "countEntries_other": "{{count}} entries",
+    "countWatchers_one": "{{count}} watcher",
+    "countWatchers_other": "{{count}} watchers",
+    "countPublicLinks_one": "{{count}} public link stops working",
+    "countPublicLinks_other": "{{count}} public links stop working"
+  },
+  "auth": {
+    "backToLogin": "To the sign-in",
+    "code": {
+      "back": "Back to the password",
+      "label": "Code",
+      "text": "The code from your authenticator app, or a recovery code.",
+      "title": "Second factor"
+    },
+    "invite": {
+      "expiredText": "This invitation has expired. Ask for a new one.",
+      "expiredTitle": "Invitation expired",
+      "haveAccount": "You are signed in as {{name}} already.",
+      "invalidText": "This invitation has been used already or was withdrawn.",
+      "invalidTitle": "Invitation not valid",
+      "noWay": "No account can be made here right now. Ask the operator.",
+      "submit": "Create account",
+      "text": "Create your account, then you can start.",
+      "textBy": "{{by}} invites you to nexmark. Create your account, then you can start.",
+      "title": "Invitation to nexmark",
+      "toApp": "To nexmark"
+    },
+    "login": {
+      "ended": "Your session has ended. Sign in again.",
+      "noAccount": "No account? Ask the operator for an invitation.",
+      "submit": "Sign in",
+      "title": "Sign in to nexmark"
+    },
+    "reset": {
+      "doneText": "Sign in with your new password now.",
+      "doneTitle": "Password set",
+      "expiredText": "This link has expired. Ask the operator for a new one.",
+      "expiredTitle": "Link expired",
+      "invalidText": "This link has been used already or was replaced by a newer one.",
+      "invalidTitle": "Link not valid",
+      "submit": "Set the password",
+      "text": "For {{name}}. Every sign-in in a browser ends; then you sign in with the new password and see which devices still have access.",
+      "title": "Set a new password"
+    }
+  },
+  "common": {
+    "cancel": "Cancel",
+    "close": "Close",
+    "copied": "Copied",
+    "copy": "Copy",
+    "done": "Done"
+  },
+  "errors": {
+    "account_blocked": "This account is blocked. Ask the operator.",
+    "account_locked": "Too many wrong passwords. The account waits a quarter of an hour.",
+    "already_set_up": "nexmark is set up already.",
+    "avatar_not_a_picture": "That is not a picture nexmark accepts (JPEG, PNG, WebP, GIF, HEIC or AVIF).",
+    "avatar_too_large": "The picture is too large (at most {{max_mb}} MB).",
+    "backup_damaged": "The backup is damaged. Nothing was changed.",
+    "backup_invalid": "This is not a nexmark backup.",
+    "backup_too_new": "This backup comes from a newer version of nexmark. Update nexmark first.",
+    "browser_only": "This only works in a browser.",
+    "busy": "nexmark is busy. Try again in a moment.",
+    "cannot_block_self": "You cannot block yourself.",
+    "cannot_delete_self": "You cannot delete your own account.",
+    "cannot_demote_self": "You cannot take the operator role from yourself.",
+    "client_required": "The request did not say which tab sent it. Reload the page.",
+    "current_password_missing": "Enter your current password.",
+    "display_name_empty": "Enter a name.",
+    "duration_not_allowed": "This duration is not offered.",
+    "email_missing": "Enter your email address.",
+    "email_taken": "Another account already uses this email address.",
+    "empty": "The file is empty.",
+    "fresh_sign_in_required": "For this, sign in at your provider once more first: this needs a sign-in from the last {{minutes}} minutes. You come back here afterwards.",
+    "internal_error": "That did not work.",
+    "invalid_account_name": "A sign-in name has 2 to 64 characters: letters without accents, digits, dot, hyphen or underscore, no spaces.",
+    "invalid_days": "Choose one of the offered durations.",
+    "invalid_email": "This is not an email address.",
+    "invalid_input": "The input is not valid.",
+    "invalid_role": "Unknown right.",
+    "invalid_url": "Enter an address starting with http:// or https://.",
+    "invite_expired": "This invitation has expired. Ask for a new one.",
+    "invite_invalid": "The invitation ran out or has been used.",
+    "last_operator": "nexmark needs at least one operator.",
+    "log_level_from_environment": "The log level is fixed by NEXMARK_LOG_LEVEL.",
+    "mail_failed": "The mail server did not accept the mail.",
+    "mail_off": "No mail server is set up.",
+    "name_taken": "This name is taken.",
+    "network": "The server cannot be reached.",
+    "not_found": "Not found, or not open to you.",
+    "not_starter": "Only the account that started the job may do that.",
+    "oidc_account": "This account signs in through the provider.",
+    "operator_network": "The operator's settings are open only from the home network.",
+    "operator_only": "Only the operator may do this.",
+    "own_second_factor_first": "Set up your own second factor first, on your account page.",
+    "password_login_off": "Signing in with a password is turned off.",
+    "password_mismatch": "The passwords do not match.",
+    "password_missing": "Enter the password.",
+    "password_too_short": "The password needs at least {{minimum}} characters.",
+    "password_unchanged": "The new password is the same as the current one. Choose another.",
+    "provider_first": "Set up a sign-in provider first, or nobody but you could sign in.",
+    "public_url_change": "This address changes what authentik knows. Confirm that first.",
+    "public_url_invalid": "This is not an address nexmark can use. Check how it is written.",
+    "public_url_missing": "Mail needs the public address of nexmark; the operator sets it under Settings › Server › Sign-in.",
+    "public_url_needed": "nexmark has no public address yet. Enter it first.",
+    "reset_expired": "This link has expired. Ask the operator for a new one.",
+    "reset_invalid": "This link has been used already or was replaced by a newer one.",
+    "second_factor_expired": "Too many wrong codes, or too long a wait. Start again with your password.",
+    "second_factor_required": "Set up your second factor in the browser first, then connect the device again.",
+    "use_logout": "Sign out of this browser with Sign out.",
+    "second_factor_setup_required": "Set up your second factor first.",
+    "second_factor_unavailable": "The second factor cannot be checked on this installation. Ask the operator to reset it.",
+    "setup_code_wrong": "The setup code is wrong. It is in the server log.",
+    "sign_in_required": "Sign in first.",
+    "storage_full": "The data folder is full. Nothing was saved; free some space and try again.",
+    "too_large": "The file is larger than allowed ({{max_mb}} MB).",
+    "too_many_attempts": "Too many attempts. Wait a moment, then try again.",
+    "totp_code_wrong": "The code is not right. A code from the app: check the time on your phone. A recovery code works only once.",
+    "totp_enabled": "The second factor is on already.",
+    "totp_enrolment_expired": "The setup took too long. Start again.",
+    "totp_not_enabled": "The second factor is not on.",
+    "unknown_language": "nexmark does not have this language.",
+    "use_disable": "Turn your own second factor off on your account page.",
+    "wrong_credentials": "Email or password is wrong.",
+    "wrong_password": "The password is wrong.",
+    "archive_password_needed": "This backup is encrypted. Enter its password.",
+    "archive_password_short": "The file's password needs at least 8 characters.",
+    "archive_password_wrong": "The backup's password is wrong.",
+    "backup_disk_full": "The disk is full. The older backups stay.",
+    "backup_running": "A backup is running already.",
+    "backup_too_large": "The file is larger than allowed.",
+    "backup_write_failed": "The backup could not be written. The older backups stay.",
+    "keep_invalid": "Between 1 and 365.",
+    "schedule_invalid": "Off, every night, every week or every month.",
+    "time_invalid": "Enter a time such as 03:00.",
+    "restore_options_invalid": "The choices for the restore do not fit this backup.",
+    "no_offer": "There is no address to take.",
+    "name_required": "The list needs a name.",
+    "name_too_long": "The name is too long (at most {{most}} characters).",
+    "invalid_watcher": "A watcher is not complete. Check its kind, beat and words.",
+    "list_gone": "This list is no longer there. Its owner deleted it.",
+    "read_only": "You may only read this list.",
+    "not_own_list": "A copy goes into one of your own lists.",
+    "owner_only": "Only the owner of the list may do this.",
+    "extension_scope": "The browser extension's key does not reach this.",
+    "inbox_fixed": "The inbox stays put: you can't rename, delete or move it, and no list can go inside it.",
+    "not_web_address": "This is not a web address. It starts with https:// or http://.",
+    "duplicate": "This page is already in the list.",
+    "entry_gone": "This entry is no longer there.",
+    "tag_too_long": "A tag has at most {{most}} characters.",
+    "too_many_tags": "An entry has at most {{most}} tags.",
+    "title_too_long": "The title has at most {{most}} characters.",
+    "note_too_long": "The note has at most {{most}} characters.",
+    "invalid_setting": "This value cannot be stored here.",
+    "keep_less": "The lower limits delete versions. Confirm to go on.",
+    "home_network": "Addresses in the home network are not fetched.",
+    "file_only": "A file can only be watched for every change.",
+    "too_many_watchers": "This entry can't have more watchers.",
+    "version_gone": "This version is no longer kept, so it can't be compared.",
+    "mail_not_ready": "Mail can be chosen once sending is set up and your mail address is confirmed.",
+    "code_invalid": "This code is no longer valid. Start connecting again in the extension.",
+    "connection_ended": "This extension's connection was ended. Connect it again.",
+    "entry_changed": "Someone changed this entry just now. You now see the new state.",
+    "comment_empty": "The comment is empty.",
+    "comment_too_long": "The comment is too long.",
+    "comment_not_yours": "Only the person who wrote the comment, or the owner of the list, can do that.",
+    "list_not_shared": "Voting and commenting are only available in shared lists.",
+    "guest_link_gone": "This link no longer works.",
+    "guest_password_wrong": "That password isn't right.",
+    "guest_locked": "Too many tries. Try again later.",
+    "import_running": "An import is already running. Wait until it is done.",
+    "parent_loop": "A list cannot lie inside itself.",
+    "too_deep": "At most {{most}} levels.",
+    "too_many": "At most {{most}} entries at once.",
+    "tag_empty": "A tag needs a name.",
+    "tag_exists": "The tag “{{name}}” exists already.",
+    "tag_elsewhere": "The spelling counts in other people's lists as well and stays.",
+    "highlight_overlap": "Highlights may not overlap.",
+    "highlight_too_long": "A highlight can be at most 20,000 characters long.",
+    "file_kind": "nexmark does not take this kind of file. Allowed are PDF, PNG, JPEG, WebP, GIF and HTML.",
+    "file_too_big": "The file is too large (at most {{most}} MB).",
+    "no_room": "No more room on the server.",
+    "preview_kind": "As a preview picture nexmark takes only PNG, JPEG, WebP and GIF.",
+    "preview_broken": "This picture cannot be read.",
+    "upload_stopped": "The upload stopped. Nothing is saved.",
+    "no_address": "Without an address there is nothing to watch.",
+    "feed_no_answer": "The feed does not answer.",
+    "feed_not_feed": "There is no valid feed at this address, and the page names none.",
+    "feed_home": "The address is in the home network, and the operator does not allow that.",
+    "feed_too_big": "The feed is too large (over 5 MB).",
+    "feed_exists": "You already subscribed to this feed.",
+    "feeds_full": "You already subscribed to {{most}} feeds.",
+    "still_running": "The job is still running.",
+    "html_too_big": "Page too large to send (at most {{most}} MB).",
+    "shot_too_big": "Screenshot too large (at most {{most}} MB).",
+    "too_many_captures": "Too many pages sent just now, try again shortly."
+  },
+  "me": {
+    "emailDeclined": "nexmark no longer asks about this address.",
+    "emailTaken": "Address taken.",
+    "linked": "Your account is linked to {{name}}.",
+    "password": {
+      "done": "Password changed. Other browsers and connected devices have to sign in again.",
+      "submit": "Change password"
+    },
+    "profile": {
+      "saved": "Profile saved."
+    },
+    "sessions": {
+      "done": "Every other browser and connected device is signed out."
+    },
+    "setupFirst": "The operator requires a second factor. Set it up here, then you can go on.",
+    "unlinked": "No longer linked to {{name}}.",
+    "picture": {
+      "remove": "Remove picture",
+      "saved": "Profile picture saved.",
+      "removed": "Profile picture removed."
+    }
+  },
+  "nav": {
+    "settings": "Settings"
+  },
+  "notFound": {
+    "home": "To the start",
+    "page": "There is no such page."
+  },
+  "resetNotice": {
+    "button": "Got it",
+    "hint": "If that was not you, tell the operator and change your password under My account › Security.",
+    "text": "Your password was reset through a link from the operator.",
+    "title": "Password reset"
+  },
+  "roles": {
+    "member": "Member",
+    "operator": "Operator"
+  },
+  "server": {
+    "mail": "Mail",
+    "mailHint": "For invitations, links to reset a password and confirm an address, and the notice of a new sign-in. Without a mail server, the link to copy is enough.",
+    "backupHolds": "Everything: accounts, lists, entries, watchers, every version of a page with its text and screenshot, votes, comments and all settings.",
+    "countAccounts_one": "{{count}} account",
+    "countAccounts_other": "{{count}} accounts",
+    "countFiles_one": "{{count}} file in the page archive",
+    "countFiles_other": "{{count}} files in the page archive",
+    "partArchive": "Page archive"
+  },
+  "session": {
+    "blockedText": "The operator has blocked your account. Nothing more is saved. Ask the operator.",
+    "blockedTitle": "Your account is blocked",
+    "leave": "To the sign-in",
+    "signOutAnyway": "Sign out anyway",
+    "wait": "Wait",
+    "waitingText_one": "{{count}} change is not saved yet. If you sign out now, it is lost.",
+    "waitingText_other": "{{count}} changes are not saved yet. If you sign out now, they are lost."
+  },
+  "settings": {
+    "saved": "Saved.",
+    "title": "Settings",
+    "things": "lists",
+    "thingsDative": "lists",
+    "back": "Back to nexmark",
+    "areas": {
+      "extension": {
+        "title": "Extension and bookmarklet",
+        "text": "The browser extension, the bookmarklet and sharing from your phone."
+      },
+      "import-export": {
+        "title": "Import and export",
+        "text": "Bring in bookmarks and take your lists with you as a file."
+      },
+      "check-keep": {
+        "title": "Checks and keeping",
+        "text": "How often and how gently nexmark fetches pages and how long it keeps versions. Counts for all accounts on this server."
+      }
+    },
+    "coming": {
+      "title": "Coming soon",
+      "extension": "This is where you get the browser extension for Chrome, Edge and Firefox and the bookmarklet for any other browser. It comes with one of the next versions of nexmark.",
+      "import-export": "This is where you bring in bookmarks from your browser or from Linkwarden and take your lists with you as a file. It comes with one of the next versions of nexmark.",
+      "notifications": "This is where you choose how nexmark reaches you: in the app, by mail, through ntfy or nexsift. It comes with one of the next versions of nexmark."
+    }
+  },
+  "setup": {
+    "folder": "Data folder {{path}}",
+    "free": "{{size}} free",
+    "passwordHint_one": "At least {{count}} character.",
+    "passwordHint_other": "At least {{count}} characters.",
+    "share": "The data folder lies on a network share (NFS or SMB). That can damage the database. A local disk is better.",
+    "submit": "Create account",
+    "version": "Version {{version}}"
+  },
+  "theme": {
+    "dark": "Dark",
+    "group": "Appearance",
+    "light": "Light",
+    "system": "As the system"
+  },
+  "emailLink": {
+    "title": "Confirm the new address",
+    "submit": "Confirm"
+  },
+  "app": {
+    "home": "To the start",
+    "mainMenu": "Main menu",
+    "openMenu": "Open the menu"
+  },
+  "lists": {
+    "new": "New list",
+    "own": "My lists",
+    "shared": "Shared with me",
+    "noneYet": "No lists of your own yet",
+    "title": "My lists",
+    "emptyTitle": "Collect links you keep an eye on",
+    "emptyText": "Create a list, say “Holiday” or “Wish list”, and save links into it. If you like, nexmark tells you when a page, a price or a word on it changes.",
+    "first": "Create your first list",
+    "extensionTitle": "Browser extension",
+    "extensionText": "Saves the open page with one click, for Chrome, Edge and Firefox.",
+    "extensionGo": "Get the extension",
+    "importTitle": "Bring in bookmarks",
+    "importText": "From your browser’s bookmark file or from Linkwarden. Folders become lists.",
+    "importGo": "Import",
+    "inbox": "Inbox",
+    "sidebar": {
+      "all": "All entries",
+      "noLists": "No lists of your own yet",
+      "moveHint": "move with Alt and the arrow keys",
+      "guestLink": "Public link",
+      "treeHint": "drag to move it elsewhere, Alt and the arrow keys to reorder"
+    },
+    "newLink": "New link",
+    "firstLink": "Save your first link",
+    "menu": {
+      "label": "Menu of {{name}}",
+      "rename": "Rename",
+      "look": "Symbol and colour …",
+      "watchers": "Watcher default …",
+      "trash": "Move to trash",
+      "sublist": "New sublist …",
+      "move": "Move to …"
+    },
+    "rename": {
+      "title": "Rename list"
+    },
+    "look": {
+      "title": "Symbol and colour"
+    },
+    "dialog": {
+      "title": "New list",
+      "name": "Name",
+      "defaults": "Defaults for new entries",
+      "defaultsLead": "Every entry can change them for itself later.",
+      "later": "No watcher by default. You add more watchers later under “Edit list › Watchers”.",
+      "dead": "Whether a page is dead, nexmark checks once a day for every link, even without a watcher.",
+      "create": "Create",
+      "titleBelow": "New sublist",
+      "in": "In:"
+    },
+    "colors": {
+      "honey": "Honey",
+      "orange": "Orange",
+      "red": "Red",
+      "berry": "Berry",
+      "violet": "Violet",
+      "blue": "Blue",
+      "sky": "Sky",
+      "teal": "Teal",
+      "green": "Green",
+      "lime": "Lime",
+      "gray": "Grey",
+      "silver": "Light grey"
+    },
+    "level": {
+      "owner": "Owner",
+      "edit": "Edit",
+      "read": "Read"
+    },
+    "head": {
+      "more": "More actions",
+      "edit": "Edit list",
+      "delete": "Delete list",
+      "sharedLine": "{{name}}: {{level}}",
+      "watchDefault": "Watcher default: {{what}}",
+      "watchNone": "Watcher default: none",
+      "phoneWith": "with {{names}}",
+      "fromOwner": "From {{name}} · you: {{level}}"
+    },
+    "view": {
+      "label": "View",
+      "rows": "Rows",
+      "tiles": "Tiles",
+      "masonry": "Masonry"
+    },
+    "edit": {
+      "title": "Edit list",
+      "tabs": {
+        "general": "General",
+        "watchers": "Watchers",
+        "notify": "My notifications",
+        "share": "Share"
+      },
+      "discard": "Discard",
+      "save": "Save",
+      "defaultView": "Default view",
+      "defaultViewHint": "How the list looks as long as somebody has not chosen between rows and tiles themselves.",
+      "ownerOnly": "Only the owner of the list changes its name, colour, symbol and default view.",
+      "inboxFixed": "The inbox cannot be renamed.",
+      "watchersTitle": "Defaults for entries of this list",
+      "watchersLead": "They apply to every new link. An entry with settings of its own keeps them.",
+      "watchersCount_one": "Watchers ({{count}})",
+      "watchersCount_other": "Watchers ({{count}})",
+      "readOnly": "With “Read” you see the defaults but cannot change them.",
+      "addWatcher": "Add watcher",
+      "removeWatcher": "Remove watcher",
+      "later": "This comes with a later version of nexmark."
+    },
+    "delete": {
+      "title": "Delete list?",
+      "titleBelow": "Move the list “{{name}}” with {{lists}} and {{entries}} to the trash?",
+      "text_one": "“{{name}}” with {{count}} entry goes to the trash for 30 days. Until then you can bring it back, after that it is gone for good.",
+      "text_other": "“{{name}}” with {{count}} entries goes to the trash for 30 days. Until then you can bring it back, after that it is gone for good.",
+      "shared": "Everybody you shared it with will no longer see it.",
+      "confirm": "Delete",
+      "textBelow": "They stay in the trash for 30 days, and “Restore” brings them all back together. After that they are gone for good.",
+      "sublists_one": "{{count}} sublist",
+      "sublists_other": "{{count}} sublists",
+      "entries_one": "{{count}} entry",
+      "entries_other": "{{count}} entries"
+    },
+    "trash": {
+      "title": "Trash",
+      "lead": "Deleted things stay here for 30 days, then they are gone for good.",
+      "lists": "Lists",
+      "noLists": "No deleted lists.",
+      "entries_one": "{{count}} entry",
+      "entries_other": "{{count}} entries",
+      "until": "until {{day}}",
+      "restore": "Restore",
+      "sublists_one": "with {{count}} sublist",
+      "sublists_other": "with {{count}} sublists"
+    },
+    "gone": {
+      "title": "This list is no longer there",
+      "text": "Its owner deleted it. What you just did was not saved.",
+      "missingTitle": "This list does not exist",
+      "missingText": "It may have been deleted or not shared with you.",
+      "toAll": "To all entries"
+    },
+    "all": {
+      "count_one": "{{count}} entry",
+      "count_other": "{{count}} entries"
+    },
+    "toTop": "Drop here: top level",
+    "tree": {
+      "expand": "Expand “{{name}}”",
+      "collapse": "Collapse “{{name}}”",
+      "path": "Lists above",
+      "sublists": "Sublists"
+    },
+    "move": {
+      "title": "Move “{{name}}”",
+      "top": "Top level",
+      "here": "is here",
+      "deep": "too deep",
+      "search": "Search lists",
+      "targets": "Destinations",
+      "none": "No list found.",
+      "confirm": "Move"
+    }
+  },
+  "watch": {
+    "label": "Watcher",
+    "kindLabel": "Kind",
+    "check": "Check",
+    "words": "Words",
+    "wordsHint": "Separate several words with commas; one of them is enough.",
+    "kind": {
+      "none": "None",
+      "any": "Any change",
+      "price": "Price",
+      "word_appears": "Word appears",
+      "word_gone": "Word disappears"
+    },
+    "every": {
+      "15m": "every 15 minutes",
+      "1h": "every hour",
+      "6h": "every 6 hours",
+      "1d": "daily",
+      "7d": "weekly"
+    },
+    "head": {
+      "15m": "every 15 min",
+      "1h": "hourly",
+      "6h": "every 6 h",
+      "1d": "daily",
+      "7d": "weekly"
+    },
+    "short": {
+      "15m": "15 min",
+      "1h": "1 hr",
+      "6h": "6 hrs",
+      "1d": "daily",
+      "7d": "weekly"
+    },
+    "rowKind": {
+      "any": "Any change",
+      "price": "Price",
+      "word_appears": "Word",
+      "word_gone": "Word"
+    }
+  },
+  "entries": {
+    "saveLink": "+ Save link",
+    "empty": "No entries yet. “+ Save link” adds the first one.",
+    "emptyRead": "No entries in this list yet.",
+    "noneFound": "No entries match.",
+    "local": "Home network, not fetched",
+    "search": "Search this list",
+    "more": "Load more",
+    "filter": {
+      "label": "Filter",
+      "all": "All",
+      "pinned": "Pinned",
+      "changed": "Changed",
+      "watched": "Watched",
+      "dead": "Page dead",
+      "unvoted": "Not rated yet"
+    },
+    "sort": {
+      "label": "Sort",
+      "newest": "Newest first",
+      "changed": "Last changed",
+      "title": "Title",
+      "price": "Price",
+      "votes": "Most votes",
+      "ascending": "Ascending, turn round",
+      "descending": "Descending, turn round",
+      "custom": "Custom order"
+    },
+    "row": {
+      "changed": "Just changed",
+      "dead": "Page dead",
+      "noWatcher": "no watcher",
+      "by": "by {{name}}",
+      "votes_one": "{{count}} in favour",
+      "votes_other": "{{count}} in favour",
+      "details": "Details of “{{title}}”",
+      "open": "Details",
+      "byFormer": "former account",
+      "savedOn": "Saved on {{day}}"
+    },
+    "tags": {
+      "remove": "Remove tag “{{tag}}”",
+      "suggestions": "Suggestions"
+    },
+    "save": {
+      "title": "Save link",
+      "url": "Address",
+      "fetched": "From the page",
+      "checking": "Asking the page …",
+      "noAnswer": "The page is not answering right now. You can save anyway; nexmark fetches title and picture on its next try.",
+      "list": "List",
+      "sharedList": "{{list}} (from {{name}})",
+      "titleField": "Title",
+      "note": "Note",
+      "tags": "Tags",
+      "addTag": "Add tag",
+      "watchers_one": "Watcher: {{what}}",
+      "watchers_other": "Watchers ({{count}}): {{what}}",
+      "noWatcher": "No watcher",
+      "listDefault": "Default of the list “{{list}}”",
+      "ownWatchers": "Watchers of this entry only",
+      "go": "Save",
+      "duplicate": "This page is already in “{{list}}” as “{{title}}”, saved by {{name}} on {{day}}.",
+      "someone": "someone",
+      "openExisting": "Open entry",
+      "lost": "The connection dropped. Everything you typed is still here; try again in a moment."
+    },
+    "page": {
+      "move": "Move …",
+      "more": "More about this entry",
+      "open": "Open page",
+      "copy": "Copy to my list …",
+      "addTag": "+ Tag",
+      "added": "Added",
+      "addedBy": "by {{name}} · {{when}}",
+      "votes": "Votes",
+      "alsoIn": "Also in {{lists}}, with its own archive and watchers there.",
+      "goneTitle": "This entry is no longer there",
+      "goneText": "Someone deleted it or moved it into a list you cannot see.",
+      "addedByMe": "by you · {{when}}",
+      "addedByFormer": "former account · {{when}}"
+    },
+    "move": {
+      "title": "Move entry",
+      "target": "To the list",
+      "go": "Move",
+      "lead": "Archive and own watchers come along. If the entry follows the default, the new list's default applies.",
+      "none": "There is no other list you may edit."
+    },
+    "copy": {
+      "title": "Copy to my list",
+      "go": "Copy",
+      "lead": "This creates a separate entry with title, note and tags. Watchers stay behind; the target list's default applies."
+    },
+    "rename": {
+      "title": "Change title",
+      "go": "Save",
+      "hint": "Left empty, the entry shows the page's title."
+    },
+    "remove": {
+      "title": "Delete",
+      "go": "Delete",
+      "text": "“{{title}}” goes to the trash and can be restored for 30 days."
+    },
+    "trash": {
+      "title": "Entries",
+      "none": "No deleted entries.",
+      "by": "deleted by {{name}}"
+    },
+    "tagFilter": "Tag: {{tag}}",
+    "tagFilterClear": "Stop filtering by tag “{{tag}}”",
+    "select": {
+      "start": "Select",
+      "pick": "Select",
+      "bar": "Selection",
+      "count_one": "{{count}} selected",
+      "count_other": "{{count}} selected",
+      "all": "Select all",
+      "move": "Move …",
+      "tags": "Tags …",
+      "archive": "Archive again",
+      "trash": "Move to trash",
+      "done": "Done",
+      "more": "More actions",
+      "readOnly": "You can't change anything in this selection.",
+      "limit": "At most {{most}} at once",
+      "offline": "No connection. Nothing changed.",
+      "undo": "Undo",
+      "moveTitle_one": "Move {{count}} entry",
+      "moveTitle_other": "Move {{count}} entries",
+      "moveTo": "To the list",
+      "moveGo": "Move",
+      "tagsTitle_one": "Tags for {{count}} entry",
+      "tagsTitle_other": "Tags for {{count}} entries",
+      "tagsMode": "What happens to the tags",
+      "add": "Add",
+      "replace": "Replace",
+      "clearAll": "Left empty, “Replace” removes all tags.",
+      "apply": "Apply",
+      "trashTitle_one": "Move {{count}} entry to the trash?",
+      "trashTitle_other": "Move {{count}} entries to the trash?",
+      "trashText": "They stay in the trash for 30 days. Until then you can bring them back.",
+      "did": {
+        "move_one": "{{count}} entry moved",
+        "move_other": "{{count}} entries moved",
+        "tags_one": "Tags of {{count}} entry changed",
+        "tags_other": "Tags of {{count}} entries changed",
+        "trash_one": "{{count}} entry in the trash",
+        "trash_other": "{{count}} entries in the trash",
+        "restore_one": "{{count}} entry brought back",
+        "restore_other": "{{count}} entries brought back",
+        "archive_one": "{{count}} entry is being archived again",
+        "archive_other": "{{count}} entries are being archived again",
+        "look_one": "Symbol and colour of {{count}} entry changed",
+        "look_other": "Symbol and colour of {{count}} entries changed"
+      },
+      "skipped_one": "{{count}} skipped: {{reasons}}",
+      "skipped_other": "{{count}} skipped: {{reasons}}",
+      "reason": {
+        "read_only_one": "{{count}} read only",
+        "read_only_other": "{{count}} read only",
+        "not_own_one": "{{count}} not in your list",
+        "not_own_other": "{{count}} not in your list",
+        "in_target_one": "{{count}} already in the target list",
+        "in_target_other": "{{count}} already in the target list",
+        "too_many_tags_one": "{{count}} too many tags",
+        "too_many_tags_other": "{{count}} too many tags",
+        "gone_one": "{{count}} no longer there",
+        "gone_other": "{{count}} no longer there",
+        "home_network_one": "{{count}} in the home network",
+        "home_network_other": "{{count}} in the home network",
+        "duplicate_one": "{{count}} back in the list already",
+        "duplicate_other": "{{count}} back in the list already",
+        "no_address_one": "{{count}} without an address",
+        "no_address_other": "{{count}} without an address"
+      },
+      "look": "Symbol and colour …",
+      "lookName_one": "{{count}} entry selected",
+      "lookName_other": "{{count}} entries selected"
+    },
+    "order": {
+      "grip": "Drag to move; Alt and the arrow keys change the place",
+      "count_one": "{{count}} entry",
+      "count_other": "{{count}} entries",
+      "movedTo": "Moved to {{name}}",
+      "hint": "Reordering works with “Custom order”.",
+      "position": "Place {{at}} of {{total}}"
+    },
+    "look": {
+      "menu": "Symbol and colour …",
+      "title": "Symbol and colour"
+    },
+    "display": {
+      "button": "Display …",
+      "title": "Display",
+      "columns": "Columns",
+      "auto": "Automatic",
+      "applies": {
+        "tiles": {
+          "phone": "Applies to tiles on a phone.",
+          "tablet": "Applies to tiles on a tablet.",
+          "desktop": "Applies to tiles on a computer."
+        },
+        "masonry": {
+          "phone": "Applies to masonry on a phone.",
+          "tablet": "Applies to masonry on a tablet.",
+          "desktop": "Applies to masonry on a computer."
+        }
+      },
+      "fits": "Only {{count}} fit right now.",
+      "fields": "Fields",
+      "fieldsHint": "Applies to rows, tiles and masonry in every list.",
+      "field": {
+        "image": "Picture",
+        "symbol": "Symbol",
+        "title": "Title",
+        "site": "Website",
+        "description": "Description",
+        "tags": "Tags",
+        "list": "List",
+        "date": "Date",
+        "watch": "Watcher status"
+      }
+    }
+  },
+  "checkKeep": {
+    "numbers": {
+      "watchers": "Active watchers",
+      "accounts_one": "in {{count}} account",
+      "accounts_other": "in {{count}} accounts",
+      "checks": "Checks today",
+      "next": "next at {{time}}",
+      "noNext": "none planned",
+      "errors": "Errors today",
+      "log": "See them in the log",
+      "browser": "Page browser"
+    },
+    "browser": {
+      "running": "running",
+      "stopped": "stopped",
+      "off": "off",
+      "none": "missing"
+    },
+    "browserLine": {
+      "running": "for pages with JavaScript",
+      "stopped": "The errors are in the log.",
+      "off": "turned off under Checks",
+      "none": "comes with the page fetch"
+    },
+    "full": {
+      "title": "Storage full, no new versions",
+      "text": "nexmark keeps checking and reports changes and dead pages as usual. Once there is room again, it archives on its own."
+    },
+    "check": {
+      "title": "Checks",
+      "shortest": "Shortest interval",
+      "shortestHint": "Nobody on this server can have pages checked more often.",
+      "deadAfter": "Report as dead after",
+      "deadAfterUnit": "failed tries",
+      "deadAfterHint": "At once for 404 and 410, after the tries for timeouts.",
+      "browser": "Load pages with JavaScript in the page browser",
+      "browserHint": "Needs more memory, but finds prices that load later."
+    },
+    "every": {
+      "15m": "15 minutes",
+      "30m": "30 minutes",
+      "1h": "1 hour"
+    },
+    "polite": {
+      "title": "Fetch politely",
+      "text": "nexmark keeps the gap per website and checks more slowly as soon as a website blocks it: after 3 blocks only daily. nexmark does not follow robots.txt: every watcher is a single wanted visit, as in a browser.",
+      "parallel": "Fetches at once",
+      "parallelUnit": "pages",
+      "gap": "Gap per website",
+      "gapUnit": "seconds",
+      "gapHint": "nexmark checks several entries of the same website one after the other."
+    },
+    "home": {
+      "title": "Home network",
+      "allow": "Allow addresses in the home network",
+      "hint": "Off by default. Turned on, every account can fetch devices in the home network through nexmark, such as the router."
+    },
+    "keep": {
+      "title": "Keeping",
+      "used": "{{size}} used",
+      "free": "free on the disk: {{size}}",
+      "archives": "Archives {{size}}",
+      "screenshots": "Screenshots {{size}}",
+      "database": "Database {{size}}",
+      "versions": "Versions kept per entry",
+      "versionsHint": "The first version always stays.",
+      "text": "Keep text versions",
+      "textHint": "Older versions go with their screenshot; the first and the newest always stay.",
+      "shots": "Keep screenshots",
+      "shotsHint": "Older screenshots go. The text versions and the screenshot of the first version stay.",
+      "dead": "Always keep the archive copy of dead pages",
+      "deadHint": "Even when the other versions are deleted already.",
+      "fullHint": "When the storage is full, nexmark makes no new versions, but keeps checking and reports changes. You then get a mail.",
+      "noLimits": "There are no limits per account. All accounts share these settings.",
+      "pdf": "Create a PDF of the page",
+      "html": "Save the page as a single HTML file",
+      "copyHint": "For each new version from the page browser. Counts like a screenshot and is deleted with it."
+    },
+    "versions": {
+      "all": "All",
+      "100": "The last 100",
+      "50": "The last 50",
+      "20": "The last 20"
+    },
+    "age": {
+      "always": "Always",
+      "1y": "1 year",
+      "90d": "90 days",
+      "30d": "30 days"
+    },
+    "invalid": {
+      "dead_after": "A whole number from 1 to 20.",
+      "fetch_parallel": "A whole number from 1 to 16.",
+      "site_gap": "A whole number from 1 to 3600."
+    },
+    "confirm": {
+      "title": "Keep less?",
+      "text_one": "This deletes {{count}} version ({{size}}). The first version of every entry stays.",
+      "text_other": "This deletes {{count}} versions ({{size}}). The first version of every entry stays.",
+      "go": "Delete and save"
+    },
+    "save": "Save",
+    "discard": "Discard"
+  },
+  "archive": {
+    "box": "Archive",
+    "newest": "Newest version · {{when}}",
+    "shot": "Screenshot",
+    "shotAlt": "Screenshot of the page from {{when}}",
+    "shotCut": "Screenshot cut: the page is longer than {{most}} pixels.",
+    "noShot": {
+      "browser_missing": "Without screenshot: the page browser is missing on the server.",
+      "browser_off": "Without screenshot: the page browser is switched off on the server.",
+      "browser_failed": "Without screenshot: the page browser did not start.",
+      "dropped": "The screenshot was deleted after the server's time limit.",
+      "local": "No screenshot: in the browser the page leads into the home network, which is not fetched.",
+      "uploaded": "Uploaded HTML file, without a screenshot.",
+      "not_sent": "No screenshot: only the page came from the browser."
+    },
+    "file": {
+      "pdf": "The address leads to a PDF; the file itself is archived.",
+      "image": "The address leads to a picture; the file itself is archived.",
+      "openPdf": "Open PDF",
+      "openImage": "Open picture",
+      "uploaded": "Uploaded: {{name}}"
+    },
+    "versions": "Versions",
+    "now": "Archive now",
+    "nowAsked": "Coming up",
+    "showAll": "Show the whole history ({{count}})",
+    "showLess": "Show less",
+    "none": "No version yet.",
+    "pending": "The first version is on its way.",
+    "reason": {
+      "first": "First version when saved",
+      "manual": "Archived by hand",
+      "copy": "Taken over when copied",
+      "change": "Change found",
+      "upload": "Uploaded",
+      "browser": "From the browser"
+    },
+    "viaBrowser": "loaded in the browser",
+    "cut": "cut",
+    "running": "Loading the page …",
+    "runningBrowser": "Opening the page in the browser …",
+    "full": "Storage full, no new version",
+    "failed": "No version: {{reason}}",
+    "error": {
+      "no_answer": "The page does not answer or is too slow.",
+      "http": "The page answers with error {{code}}.",
+      "too_big": "The page's answer is too big.",
+      "redirects": "The page redirects without end.",
+      "no_text": "The page gives no text.",
+      "unsupported": "The address leads neither to a page nor to a PDF or picture.",
+      "browser_missing": "This page needs the page browser, which is missing on the server.",
+      "browser_off": "This page needs the page browser, which is switched off on the server.",
+      "browser_failed": "This page needs the page browser, which did not start.",
+      "local": "Home network, not fetched",
+      "not_saved": "The version could not be saved.",
+      "blocked": "The website refuses fetches right now."
+    },
+    "keep": {
+      "label": "Keep versions",
+      "listLabel": "Keep versions per entry",
+      "fromList": "As the list ({{what}})",
+      "all": "all",
+      "50": "the last 50",
+      "10": "the last 10",
+      "server": "The server keeps at most {{most}} versions per entry.",
+      "first": "The first version always stays.",
+      "confirmTitle": "Delete older versions?",
+      "confirmText_one": "This deletes {{count}} older version. The first version stays.",
+      "confirmText_other": "This deletes {{count}} older versions, the oldest first. The first version stays.",
+      "go": "Delete and save",
+      "saved": "Saved"
+    },
+    "browser": {
+      "always": "Always load in the browser",
+      "alwaysHint": "Always opens the page in its own browser, even when it gives text loaded simply.",
+      "hint": "This page builds its content only in the browser. nexmark therefore opens it in a browser of its own; that takes a little longer.",
+      "off": "The operator switched the page browser off, so the page is loaded the simple way."
+    },
+    "copy": {
+      "pdf": "PDF",
+      "html": "HTML",
+      "open": "{{kind}} · {{size}}",
+      "openLabel": "Open the {{kind}} in a new tab ({{size}})",
+      "download": "Download",
+      "downloadLabel": "Download the {{kind}}",
+      "missing": {
+        "too_large": "{{kind}} too large",
+        "failed": "{{kind}} could not be created",
+        "not_sent": "{{kind}} not sent"
+      }
+    },
+    "fromBrowser": {
+      "mark": "from the browser",
+      "visible": "visible part only",
+      "takenOn": "Taken on {{url}}"
+    }
+  },
+  "watchers": {
+    "percent": "{{sign}}{{value}}%",
+    "loading": "Loading the watchers …",
+    "none": "No watcher",
+    "noneHint": "Only the daily check whether the page is still there.",
+    "fileOnly": "There's a file behind this address. It can only be watched for every change.",
+    "dialog": {
+      "title": "Watchers",
+      "what": "What should nexmark watch for?",
+      "add": "Add watcher",
+      "remove": "Remove watcher",
+      "save": "Save",
+      "numbered": "Watcher {{n}}"
+    },
+    "kind": {
+      "any": "Any change",
+      "price": "Price",
+      "word_appears": "Word appears",
+      "word_gone": "Word disappears",
+      "dead": "Only dead page"
+    },
+    "hint": {
+      "any": "Tells you when the text changes. Dates, times and counters don't count.",
+      "price": "Tells you when the price changes, drops or falls below your target.",
+      "word_appears": "Tells you as soon as one of the words is on the page.",
+      "word_gone": "Tells you as soon as one of the words is gone from the page.",
+      "dead": "No watcher, only the daily check whether the page is still there."
+    },
+    "priceWhen": "Tell me when the price",
+    "when": {
+      "changes": "changes",
+      "falls": "drops",
+      "below": "falls below the target"
+    },
+    "target": "Target price",
+    "targetBad": "Enter a number, like 1090 or 1,090.50.",
+    "wordsHint": "Separate several words with commas; one is enough. Upper and lower case count the same.",
+    "wordsEmpty": "Enter at least one word.",
+    "defaultMark": "{{every}} (default)",
+    "area": {
+      "label": "Area",
+      "whole": "Whole page",
+      "choose": "Choose area",
+      "change": "Choose again",
+      "pickLead": "Click the part of the page nexmark should watch.",
+      "shotAlt": "Screenshot of the page to choose an area",
+      "list": "Or pick from the list",
+      "listNone": "No part chosen",
+      "name": "Name of the area",
+      "take": "Use area",
+      "noShot": "No screenshot yet. As soon as the first version is there, you can choose an area here.",
+      "picked": "Chosen: “{{text}}”",
+      "nameNeeded": "Enter a name for the area.",
+      "later": "You choose the area in the entry’s watcher once the link is saved and its first screenshot is there."
+    },
+    "exclusions": {
+      "label": "Ignore",
+      "add": "Leave out a part",
+      "lead": "Click the part nexmark should ignore, like ads.",
+      "name": "Name (optional)",
+      "take": "Leave out",
+      "remove": "Remove exclusion",
+      "unnamed": "Part of the page"
+    },
+    "threshold": {
+      "label": "Only tell me from",
+      "suffix": "% changed text",
+      "hint": "Leave empty: every change counts.",
+      "bad": "A whole number from 1 to 99."
+    },
+    "pricePage": {
+      "found": "Price found: {{price}}",
+      "area": "Found: {{price}}. The rest of the page is ignored.",
+      "none": "No single price on the page. Choose the area with the price.",
+      "areaNone": "There is no price in the chosen area."
+    },
+    "box": {
+      "title": "Watchers",
+      "kind": "Kind",
+      "every": "Checks",
+      "last": "Last",
+      "next": "Next",
+      "keep": "Keep",
+      "keepList": "as the list",
+      "ofList": "(list default)",
+      "never": "not yet",
+      "daily": "daily (page refuses)",
+      "inArea": "{{kind}}, area “{{area}}”",
+      "nothingNew": "nothing new",
+      "price": "unchanged {{price}}",
+      "priceNow": "now {{price}}"
+    },
+    "actions": {
+      "edit": "Edit",
+      "check": "Check now",
+      "checking": "Checking …",
+      "pause": "Pause",
+      "resume": "Resume",
+      "view": "View",
+      "rechoose": "Choose again",
+      "details": "Details",
+      "follow": "Use the list's default",
+      "set": "Set up watcher"
+    },
+    "mark": {
+      "default": "Default",
+      "own": "Own"
+    },
+    "state": {
+      "watching": "watching, nothing new",
+      "changed": "Newly changed",
+      "target": "Target reached",
+      "running": "running",
+      "paused": "Paused",
+      "area_missing": "Area missing",
+      "blocked": "Blocked",
+      "no_price": "Price not found",
+      "browser_only": "Only reachable from the browser"
+    },
+    "line": {
+      "unchangedPrice": "Unchanged {{price}}, last checked {{when}}.",
+      "unchanged": "Nothing new, last checked {{when}}.",
+      "pending": "Will be checked for the first time shortly.",
+      "running": "Checking …",
+      "paused": "Paused by {{name}} on {{day}}. Dead pages are still checked daily.",
+      "pausedNobody": "Paused since {{day}}. Dead pages are still checked daily.",
+      "areaMissing": "The area “{{area}}” isn't there any more. The page was rebuilt.",
+      "blocked": "The page turns nexmark away ({{status}}). Tried three times, checking daily now.",
+      "blockedSome_one": "The page turns nexmark away ({{status}}). Tried {{count}} time.",
+      "blockedSome_other": "The page turns nexmark away ({{status}}). Tried {{count}} times.",
+      "failed": "last check failed; compared with the last good one",
+      "noPrice": "No single price found. Choose the area with the price.",
+      "noPriceArea": "There is no price in the chosen area “{{area}}”. Choose the area again.",
+      "nowPrice": "Now {{price}}, last checked {{when}}.",
+      "checked": "Last checked {{when}}."
+    },
+    "sentence": {
+      "changed_one": "{{count}} paragraph changed",
+      "changed_other": "{{count}} paragraphs changed",
+      "added_one": "{{count}} new",
+      "added_other": "{{count}} new",
+      "removed_one": "{{count}} gone",
+      "removed_other": "{{count}} gone",
+      "areaPrefix": "Area “{{area}}”: {{text}}",
+      "inArea": "{{text}}, in the area “{{area}}”",
+      "file_changed": "File changed",
+      "price_down": "Price dropped from {{old}} to {{new}} ({{percent}})",
+      "price_up": "Price rose from {{old}} to {{new}} ({{percent}})",
+      "price_below": "Price fell below {{target}}: now {{new}}",
+      "word_appears": "“{{word}}” is on the page now",
+      "word_gone": "“{{word}}” is no longer on the page",
+      "area_missing": "The area “{{area}}” isn't there any more."
+    },
+    "adjust": {
+      "button": "Adjust",
+      "title": "Watchers for this link",
+      "take": "Use",
+      "default": "List default"
+    },
+    "list": {
+      "none": "This list has no default: new entries get no watcher.",
+      "apply": "Apply the defaults to existing entries too",
+      "following_one": "{{count}} of {{total}} entries follows the default.",
+      "following_other": "{{count}} of {{total}} entries follow the default.",
+      "own_one": "{{count}} has its own settings and stays as it is.",
+      "own_other": "{{count}} have their own settings and stay as they are.",
+      "entries": "Entries of this list"
+    }
+  },
+  "alive": {
+    "daily": "checked daily",
+    "open": "Open archive",
+    "since": {
+      "status_one": "Answers with {{status}} for {{count}} day",
+      "status_other": "Answers with {{status}} for {{count}} days",
+      "statusToday": "Answers with {{status}} since today",
+      "silent_one": "No answer for {{count}} day",
+      "silent_other": "No answer for {{count}} days",
+      "silentToday": "No answer since today"
+    },
+    "archived": "archive of {{day}}",
+    "deadKeeps": "{{since}}. The {{archived}} stays.",
+    "state": {
+      "back": "Reachable again"
+    },
+    "back": {
+      "after_one": "After {{count}} day down, the page answers again.",
+      "after_other": "After {{count}} days down, the page answers again.",
+      "short": "After a short outage, the page answers again.",
+      "same": "Content unchanged.",
+      "changed": "Content changed."
+    },
+    "redirectTitle": "Redirect",
+    "redirect": "The address now leads to {{url}}. Maybe the page is gone in this form.",
+    "blocked": "The page turns nexmark away ({{status}}). Whether it's still there can't be checked this way.",
+    "browserOnly": {
+      "title": "Only reachable from the browser",
+      "text": "The server can't reach the page; the latest version came from your browser."
+    }
+  },
+  "changes": {
+    "title": "Recent changes",
+    "lead": "From all your lists, newest first.",
+    "leadNew_one": "From all your lists, newest first. {{count}} new for you.",
+    "leadNew_other": "From all your lists, newest first. {{count}} new for you.",
+    "seenAll": "Mark all as seen",
+    "filter": {
+      "kind": "Kind",
+      "list": "List"
+    },
+    "topic": {
+      "all": "All kinds",
+      "price": "Price",
+      "word": "Word",
+      "any": "Any change",
+      "dead": "Page dead"
+    },
+    "allLists": "All lists",
+    "onlyNew": "New only",
+    "empty": "No changes yet. The changes your watchers find and pages that can no longer be reached show up here.",
+    "noMatch": "No change matches these filters.",
+    "reset": "Reset filters",
+    "more": "Load older changes",
+    "others_one": "“Seen” is yours alone. {{names}} still sees the same changes in “{{list}}” as new until they are opened.",
+    "others_other": "“Seen” is yours alone. {{names}} still see the same changes in “{{list}}” as new until they are opened.",
+    "new": "New",
+    "rechoose": "Please choose the area again",
+    "listOf": "{{name}}'s list",
+    "watcher": "Watcher: {{kind}}",
+    "priceTarget": "Price with target",
+    "archiveKept": "Archive of {{day}} stays available",
+    "areaMissing": "Area not found, no change reported",
+    "areaSet": "Area “{{area}}” chosen",
+    "areaWhole": "Whole page chosen",
+    "dead": {
+      "status_one": "Page dead: answering {{status}} for {{count}} day",
+      "status_other": "Page dead: answering {{status}} for {{count}} days",
+      "statusToday": "Page dead: answering {{status}}",
+      "silent_one": "Page dead: no answer for {{count}} day",
+      "silent_other": "Page dead: no answer for {{count}} days",
+      "silentToday": "Page dead: no answer"
+    },
+    "day": {
+      "today": "Today, {{day}}",
+      "yesterday": "Yesterday, {{day}}",
+      "other": "{{weekday}}, {{day}}"
+    },
+    "oldPrice": "Old price {{price}}",
+    "newPrice": "New price {{price}}",
+    "history": {
+      "title": "History",
+      "choose": "Choose the version of {{when}} to compare",
+      "count_one": "{{count}} version",
+      "count_other": "{{count}} versions",
+      "open": "Open page",
+      "versions": "Versions",
+      "versionsPick": "Versions · choose two to compare",
+      "more": "Load older versions",
+      "keep": "Keeping: {{what}} versions",
+      "keepFromList": "(from the list)",
+      "single": "There is only one version so far; comparing takes two.",
+      "pickTwo": "Choose two versions to compare them.",
+      "view": "View history ›"
+    },
+    "compare": {
+      "action": "Compare",
+      "mode": "Comparison",
+      "text": "Compare text",
+      "image": "Compare picture",
+      "scope": "Scope",
+      "area": "Area only",
+      "page": "Whole page",
+      "whichArea": "Area",
+      "between": "{{before}} → {{after}}",
+      "sameLines_one": "… show {{count}} unchanged line",
+      "sameLines_other": "… show {{count}} unchanged lines",
+      "fileSame": "File unchanged",
+      "dropped": "The text of these versions was deleted after the server's period.",
+      "split": "On {{day}} the area was changed from “{{from}}” to “{{area}}”. Comparisons across this border show both states apart.",
+      "wholePage": "whole page",
+      "splitBefore": "Before: {{area}}",
+      "splitAfter": "After: area “{{area}}”",
+      "same": "No difference in the text.",
+      "fallback": "These versions don't have the area, so the comparison shows the whole page.",
+      "all_one": "Show all ({{count}} line)",
+      "all_other": "Show all ({{count}} lines)",
+      "noShot": "This version has no screenshot.",
+      "areaName": "Area “{{area}}”",
+      "before": "Before · {{when}}",
+      "after": "After · {{when}}",
+      "layout": "Layout",
+      "side": "Side by side",
+      "over": "On top with slider",
+      "showArea": "Show watched area",
+      "slider": "Slider between before and after",
+      "sliderHint": "Drag the slider or move it with the arrow keys. On a phone the pictures lie one under the other."
+    }
+  },
+  "notify": {
+    "beat": {
+      "now": "at once",
+      "daily": "daily",
+      "weekly": "weekly",
+      "off": "off"
+    },
+    "kind": {
+      "price": "Price",
+      "word": "Word",
+      "dead": "Page dead",
+      "any": "Every change"
+    },
+    "kindShort": {
+      "price": "Price",
+      "word": "Word",
+      "dead": "Dead",
+      "any": "Every change"
+    },
+    "way": {
+      "mail": "Mail",
+      "ntfy": "ntfy",
+      "nexsift": "nexsift"
+    },
+    "mixed": "mixed",
+    "inApp": "only in the app",
+    "defaults": "By default: price, word and page dead at once, every change daily.",
+    "reason": {
+      "unreachable": "{{host}} does not answer",
+      "status": "{{host}} refuses (HTTP {{detail}})",
+      "home": "{{host}} is in the home network, which the operator does not allow",
+      "mail": "The mail server does not take the mail ({{detail}})"
+    },
+    "settings": {
+      "title": "Where notices go",
+      "lead": "nexmark always shows every notice under “Recent changes”. Here you choose where else they go.",
+      "mailTo": "To {{address}}",
+      "mailOff": "Mail can be chosen once the operator sets up sending under Server › Mail.",
+      "mailUnconfirmed": "Mail can be chosen once your mail address is confirmed under Profile.",
+      "ntfyServer": "Server",
+      "ntfyTopic": "Topic",
+      "nexsiftUrl": "Address to deliver to",
+      "nexsiftHint": "nexsift shows it at the inbox “Webhook”, like https://nexsift.example.net/api/v1/hook/…",
+      "probe": "Send a test",
+      "probeOk": "✓ Test sent on {{day}} at {{time}}",
+      "probeFailed": "Test on {{day}} at {{time}} failed: {{reason}}",
+      "probeSaveFirst": "Save first, then send a test.",
+      "trouble_one": "{{reason}} (since {{time}}, {{count}} notice waiting)",
+      "trouble_other": "{{reason}} (since {{time}}, {{count}} notices waiting)",
+      "quietTitle": "Quiet hours",
+      "quiet": "Quiet hours",
+      "quietHint": "Notices at once from this time come together at its end.",
+      "from": "from",
+      "to": "to",
+      "timesTitle": "Times",
+      "daily": "Daily summary at",
+      "weekly": "Weekly letter on",
+      "weeklyTime": "Weekly letter at",
+      "zone": "All times in your time zone: {{zone}}",
+      "dailyMail": "Daily summary by mail too",
+      "weeklyMail": "Weekly letter by mail too",
+      "days": {
+        "0": "Monday",
+        "1": "Tuesday",
+        "2": "Wednesday",
+        "3": "Thursday",
+        "4": "Friday",
+        "5": "Saturday",
+        "6": "Sunday"
+      },
+      "listsTitle": "Per list",
+      "list": "List",
+      "change": "Change",
+      "changeOf": "Change the notices for “{{name}}”",
+      "sharedName": "{{name}} (by {{owner}})",
+      "save": "Save",
+      "discard": "Discard",
+      "saved": "Saved.",
+      "fieldServer": "The server needs http:// or https:// in front.",
+      "fieldTopic": "The topic needs letters, digits, - or _, without spaces.",
+      "fieldUrl": "The address needs http:// or https:// in front.",
+      "fieldTime": "Please a time like 07:00."
+    },
+    "list": {
+      "title": "Notices for “{{name}}”",
+      "onlyYou": "Only for you.",
+      "others_one": "Only for you. {{names}} sets their own notices.",
+      "others_other": "Only for you. {{names}} set their own notices.",
+      "beats": "Beat",
+      "where": "Where to",
+      "likeAccount": "As in the account ({{ways}})",
+      "own": "Choose for this list",
+      "noWay": "No way is set up in the account yet. Notices then stand in the app only.",
+      "bundle": "Bundle",
+      "bundleHint": "From 5 changes in an hour one notice comes instead of single ones.",
+      "entries_one": "{{count}} entry has a beat of its own: {{titles}}",
+      "entries_other": "{{count}} entries have a beat of their own: {{titles}}",
+      "cancel": "Cancel",
+      "save": "Save",
+      "menu": "Notices",
+      "head": "Notices: {{beat}}",
+      "headShared": "Your notices: {{beat}}"
+    },
+    "entry": {
+      "likeList": "Notices {{beat}}, as the list ›",
+      "own": "Notices {{beat}}, own beat ›",
+      "title": "Notices for this entry",
+      "followList": "As the list ({{beat}})",
+      "beat": "Beat",
+      "quietThrough": "During quiet hours too",
+      "mailOff": "No mails about this entry",
+      "cancel": "Cancel",
+      "save": "Save"
+    },
+    "stop": {
+      "title": "Mails from nexmark",
+      "entry": "You no longer get mails about “{{title}}”.",
+      "all": "You no longer get mails from nexmark.",
+      "weekly": "You no longer get the weekly letter by mail.",
+      "daily": "You no longer get the daily summary by mail.",
+      "back": "On again: these mails come again.",
+      "others": "ntfy and nexsift stay as they are.",
+      "undo": "Undo",
+      "again": "Unsubscribe after all",
+      "bad": "This link is not right or no longer valid.",
+      "settings": "Set up notices"
+    }
+  },
+  "extension": {
+    "lang": "en",
+    "extName": "nexmark",
+    "extDescription": "Save pages to lists and know when they change. Requires your own nexmark server (self-hosted). Works without AI.",
+    "command": {
+      "list": "Choose a list and save",
+      "area": "Choose an area to watch"
+    },
+    "icon": {
+      "none": "Save to nexmark",
+      "saved": "Saved in nexmark",
+      "changed": "Saved in nexmark, changed since your last visit"
+    },
+    "device": "{{browser}} on {{platform}}",
+    "deviceOther": "this device",
+    "key": {
+      "ctrl": "Ctrl",
+      "shift": "Shift",
+      "alt": "Alt"
+    },
+    "setup": {
+      "title": "Connect to your nexmark",
+      "address": "Your server's address",
+      "placeholder": "nexmark.example.com",
+      "confirm": "Confirm in the browser",
+      "how": "A tab opens at nexmark. Sign in there and allow the extension access.",
+      "privacy": "The extension only sends what you save. Your server never learns which pages you visit.",
+      "noAddress": "Enter your server's address.",
+      "notNexmark": "No nexmark answers at this address. Enter only the server's address, without a path after it.",
+      "permission": "Without your permission for {{server}} the extension cannot save there."
+    },
+    "connected": {
+      "badge": "Connected",
+      "saveIn": "Saves to",
+      "lastList": "last used list",
+      "askAlways": "Always ask",
+      "pickKey": "Choose list",
+      "since": "Since",
+      "shortcuts": "Change shortcuts",
+      "disconnect": "Disconnect",
+      "noKey": "no key"
+    },
+    "ended": {
+      "title": "No longer connected",
+      "text": "The connection to {{server}} was revoked in nexmark. Connect again to save again.",
+      "queued": "Pages you wanted to save in the meantime are queued and will be sent afterwards.",
+      "reconnect": "Connect again",
+      "other": "Use another server"
+    },
+    "saved": {
+      "in": "Saved to",
+      "title": "Title",
+      "note": "Note",
+      "tags": "Tags",
+      "addTag": "+ Tag",
+      "tagPlaceholder": "New tag",
+      "removeTag": "Remove tag {{tag}}",
+      "already": "Already in {{list}} since {{date}}",
+      "alsoIn": "also in {{lists}}",
+      "fallback": "{{list}} can no longer be written to, saved to Inbox",
+      "fromList": "From the list: {{watchers}}",
+      "setUp": "Set up watcher",
+      "open": "Open in nexmark ↗",
+      "remove": "Remove",
+      "done": "Done",
+      "saving": "Saving …",
+      "connection": "Connection"
+    },
+    "watcher": {
+      "any": "Watcher for any change",
+      "price": "Price watcher",
+      "word": "Word watcher",
+      "dead": "Watcher \"page gone\""
+    },
+    "every": {
+      "15m": "every 15 min",
+      "1h": "every hour",
+      "6h": "every 6 h",
+      "1d": "daily",
+      "7d": "weekly"
+    },
+    "pick": {
+      "title": "Save to …",
+      "search": "Search lists",
+      "recent": "Recently used",
+      "all": "All lists",
+      "fixed": "fixed",
+      "from": "from {{name}}",
+      "readOnly": "Lists you can only read are not shown.",
+      "noMatch": "\"{{text}}\" matches no list.",
+      "newList": "New list \"{{name}}\"",
+      "keys": "↑ ↓ choose · Enter save · Esc close",
+      "inbox": "Inbox"
+    },
+    "offline": {
+      "title": "nexmark cannot be reached right now",
+      "text": "The page is queued. As soon as {{server}} answers again, it is saved to {{list}}.",
+      "queued": "Queued ({{count}})",
+      "retry": "Try again",
+      "discard": "Discard queue",
+      "hint": "Home server off or no Tailscale? Queued pages stay in this browser only.",
+      "defaultList": "the default list",
+      "still": "nexmark does not answer yet."
+    },
+    "blocked": {
+      "title": "This page cannot be saved",
+      "text": "New tabs, settings and extension pages of the browser are off limits for extensions. Open a web page and try there.",
+      "open": "Open nexmark"
+    },
+    "old": {
+      "server": "nexmark on {{server}} is too old for this extension. Update nexmark and it works again.",
+      "extension": "This extension is too old for your nexmark. Update it in your browser's store.",
+      "serverShort": "nexmark too old",
+      "extensionShort": "Extension too old"
+    },
+    "problem": {
+      "generic": "That did not work. Please try again.",
+      "fallback": "{{list}} can no longer be written to, saved to Inbox",
+      "notWeb": "This is not a web address, it cannot be saved.",
+      "readOnly": "You can only read this list.",
+      "nameTaken": "A list with this name already exists.",
+      "listGone": "This list no longer exists.",
+      "ownerOnly": "Only the owner of the list moves this entry."
+    },
+    "menu": {
+      "save": "Save to nexmark",
+      "inbox": "Inbox",
+      "choose": "Choose list …"
+    },
+    "area": {
+      "lead": "Click the area nexmark should watch. Esc cancels.",
+      "title": "Watch area",
+      "picked": "chosen: {{name}} \"{{text}}\"",
+      "inList": "in list",
+      "again": "Choose another area",
+      "kind": "Kind",
+      "kindAny": "Any change",
+      "kindPrice": "Price",
+      "kindWord": "Word",
+      "atMost": "Notify when at most (optional)",
+      "currency": "€",
+      "word": "Word",
+      "wordPlaceholder": "for example: sold out",
+      "wordNeeded": "Enter a word.",
+      "targetBad": "Enter an amount, for example 300.",
+      "every": "Check",
+      "cancel": "Cancel",
+      "watch": "Watch",
+      "priceBlock": "Price block",
+      "done": "Now watching."
+    },
+    "demo": {
+      "try": "Try demo",
+      "offer": "No server of your own? Try the extension with example lists that stay in this browser.",
+      "badge": "Demo",
+      "banner": "Demo without a server: everything stays in this browser.",
+      "end": "End demo",
+      "account": "Demo",
+      "server": "Example server",
+      "lists": "Example lists",
+      "entries_one": "{{count}} entry",
+      "entries_other": "{{count}} entries",
+      "down": "Pretend the server is down",
+      "downHint": "Shows how pages wait and are sent later.",
+      "listTrip": "Trip 2027",
+      "listWishes": "Wish list",
+      "listKitchen": "New kitchen",
+      "owner": "Alex",
+      "feedTitle": "Example blog",
+      "feedArticle": "Example article {{n}}"
+    },
+    "tabs": {
+      "open": "Save all tabs …",
+      "title": "Save all tabs",
+      "count_other": "{{count}} tabs in this window",
+      "count_one": "1 tab in this window",
+      "none": "No web page is open in this window.",
+      "most": "At most {{count}} at once. The first {{count}} are saved.",
+      "save_other": "Save {{count}} tabs",
+      "save_one": "Save 1 tab",
+      "denied": "Without the right to read the tabs, nexmark cannot save them.",
+      "again": "Ask again",
+      "doneIn": "Saved in {{list}}",
+      "done": "{{saved}} saved, {{already}} already in the list",
+      "failed": "{{count}} not saved",
+      "notSaved": "nexmark did not take the page."
+    },
+    "feed": {
+      "offer": "Subscribe to this page’s feed …",
+      "title": "Subscribe to a feed",
+      "which": "Feed",
+      "checking": "Checking the feed …",
+      "found_one": "“{{title}}” with 1 article",
+      "found_other": "“{{title}}” with {{count}} articles",
+      "name": "Name",
+      "list": "List",
+      "every": "Check",
+      "every1": "Hourly",
+      "every6": "Every 6 hours",
+      "every24": "Daily",
+      "first": "The first check brings the newest 20 articles, after that only new ones.",
+      "subscribe": "Subscribe",
+      "cancel": "Cancel",
+      "done": "Subscribed to “{{name}}”, new articles go to {{list}}",
+      "doneHint": "All feeds are in nexmark under Settings › Import and export.",
+      "problem": {
+        "noAnswer": "The feed does not answer.",
+        "notFeed": "There is no valid feed at this address.",
+        "home": "The feed is in the home network, and the operator does not allow that.",
+        "tooBig": "The feed is too large (over 5 MB).",
+        "exists": "You already subscribed to this feed.",
+        "full": "You already subscribed to too many feeds."
+      }
+    },
+    "capture": {
+      "send": "Send screenshot and page",
+      "sharedHint": "Everyone with access to {{list}} sees the page as you see it.",
+      "sending": "Sending screenshot and page …",
+      "sent": "Sent: {{parts}}",
+      "sentDemo": "Sent (demo): {{parts}}",
+      "shotSize": "screenshot {{size}}",
+      "pageSize": "page {{size}}",
+      "megabytes": "{{n}} MB",
+      "again": "Send again",
+      "newVersion": "New version from the browser",
+      "thumb": "Preview of the screenshot",
+      "notQueued": "The screenshot and the page are not kept for later.",
+      "problem": {
+        "not_capturable": "This page can't be sent.",
+        "html_too_big": "Page too large to send.",
+        "shot_too_big": "Screenshot too large.",
+        "too_many": "Too many pages sent just now, try again shortly.",
+        "no_room": "The server has no room left.",
+        "unreachable": "nexmark did not answer.",
+        "read_only": "You can only read here.",
+        "failed": "Sending didn't work.",
+        "no_shot": "No screenshot: the browser would not give it.",
+        "no_page": "No page: the browser would not give it."
+      }
+    }
+  },
+  "addon": {
+    "connections": {
+      "title": "Connected browsers",
+      "none": "No browser connected yet.",
+      "line": "connected {{since}} · last active {{last}}",
+      "lineNever": "connected {{since}} · not active yet",
+      "disconnect": "Disconnect",
+      "disconnectLabel": "Disconnect {{name}}"
+    },
+    "get": {
+      "title": "Get the extension for {{browser}}",
+      "chromium": "Runs in Chrome, Edge, Brave and other Chromium browsers.",
+      "firefox": "Runs in Firefox."
+    },
+    "connect": {
+      "title": "Connect a new browser",
+      "text": "Open the extension and enter this address: {{server}}. You then confirm here in nexmark."
+    },
+    "keys": {
+      "title": "Keys and defaults",
+      "list": "Choose a list and save",
+      "area": "Choose an area to watch",
+      "where": "You can change the keys in the browser at {{place}}.",
+      "firefoxPlace": "Add-ons and themes › gear › Manage extension shortcuts",
+      "ctrl": "Ctrl",
+      "shift": "Shift",
+      "cmd": "⌘"
+    },
+    "target": {
+      "label": "A click on the symbol saves to",
+      "hint": "One click, no questions.",
+      "aria": "Default list",
+      "last": "Last used list",
+      "ask": "Always ask",
+      "inbox": "Inbox"
+    },
+    "bell": "Show the bell in the symbol when a saved page has changed",
+    "bookmarks": {
+      "title": "Browser bookmarks",
+      "before": "Bring in your existing bookmarks once through",
+      "link": "Import",
+      "after": ".",
+      "noRight": "The extension creates no bookmarks in the browser and therefore needs no access to your bookmarks."
+    },
+    "page": {
+      "title": "Connect extension",
+      "text": "{{name}} wants to connect to your nexmark. The extension saves pages to your lists and learns which pages you have already saved.",
+      "account": "Signed in as {{name}}",
+      "allow": "Allow",
+      "deny": "Don't allow",
+      "bad": "This link is incomplete. Start connecting again in the extension.",
+      "doneTitle": "Connected",
+      "done": "The extension is connected. You can close this tab.",
+      "deniedTitle": "Not connected",
+      "denied": "You did not allow the connection. The extension stays disconnected."
+    },
+    "pickOnPage": {
+      "button": "Choose an area on this page",
+      "noTab": "The page's tab is no longer open. Open the page and press Ctrl+Shift+B there."
+    },
+    "capture": {
+      "title": "Send the page from the browser",
+      "always": "Always send when saving (own lists nobody else sees)",
+      "lists": "Also into these lists:",
+      "shared": "Shared: everyone with access sees the page as you see it.",
+      "note": "Only sent when you click the extension. Input fields and passwords never go along."
+    }
+  },
+  "search": {
+    "title": "Search",
+    "field": "Search all lists",
+    "shortcut": "Ctrl K",
+    "start": "Searches every list you can see: title, address, note, tags, comments and the text of every version kept.",
+    "archiveHint": "Page text from the archive, also of pages that are dead today",
+    "building": "The search is still being built; older versions will join shortly.",
+    "summary": "{{hits}} in {{lists}}",
+    "hits_one": "{{count}} result",
+    "hits_other": "{{count}} results",
+    "lists_one": "{{count}} list",
+    "lists_other": "{{count}} lists",
+    "more_one": "Show {{count}} more result",
+    "more_other": "Show {{count}} more results",
+    "nothing": "Nothing found",
+    "nothingFor": "No entry contains “{{query}}”.",
+    "filtersSet": "Filters set: {{filters}}",
+    "allLists": "All lists",
+    "tag": "Tag: {{tag}}",
+    "tagClear": "Clear the filter by tag “{{tag}}”",
+    "filter": {
+      "list": "List",
+      "foundIn": "Found in",
+      "state": "State"
+    },
+    "foundIn": {
+      "all": "Everywhere",
+      "text": "Title, note and page text",
+      "title": "Only title and note",
+      "comment": "Comment"
+    },
+    "state": {
+      "any": "Any state",
+      "changed": "Changed",
+      "dead": "Page dead",
+      "unwatched": "Without watcher"
+    },
+    "place": {
+      "title": "In the title",
+      "url": "In the address",
+      "tag": "In the tag “{{tag}}”",
+      "note": "In the note by {{name}}",
+      "noteFormer": "In the note by a former account",
+      "comment": "In the comment by {{name}}",
+      "commentFormer": "In the comment by a former account",
+      "text": "In the page text, version of {{when}}",
+      "dead": "In the archive of {{day}}, the page no longer answers",
+      "highlight": "In a highlight"
+    },
+    "when": {
+      "today": "today {{time}}",
+      "yesterday": "yesterday {{time}}",
+      "day": "{{day}} {{time}}"
+    },
+    "version": {
+      "title": "Found in the version of {{when}}",
+      "dead": "Found in the archive of {{day}}, the page no longer answers",
+      "count_one": "“{{query}}” appears here once.",
+      "count_other": "“{{query}}” appears here {{count}} times.",
+      "countMore": "“{{query}}” appears here more than {{count}} times.",
+      "none": "“{{query}}” is no longer in this version.",
+      "dropped": "The server no longer keeps the text of this version.",
+      "shot": "Open the screenshot of this version",
+      "close": "Close notice"
+    },
+    "ops": {
+      "help": "How to search",
+      "helpOpen": "Open help for the search",
+      "helpClose": "Close help",
+      "helpIntro": "Every part must match. Click an example to put it into the field.",
+      "also": "also {{word}}",
+      "suggestions": "Suggestions",
+      "marks": "Recognised filters",
+      "remove": "Take “{{label}}” out of the search",
+      "not": "not: {{label}}",
+      "problem": {
+        "value": "Unknown value",
+        "date": "Date not recognised"
+      },
+      "key": {
+        "tag": "Tag",
+        "list": "List",
+        "site": "Website",
+        "is": "Is",
+        "has": "Has",
+        "before": "Before",
+        "after": "After"
+      },
+      "is": {
+        "dead": "dead",
+        "pinned": "pinned",
+        "unread": "unread",
+        "watched": "watched",
+        "changed": "changed",
+        "file": "file"
+      },
+      "has": {
+        "price": "price",
+        "note": "note",
+        "highlight": "highlight",
+        "tag": "tag"
+      },
+      "rows": {
+        "phrase": {
+          "example": "\"by the lake\"",
+          "text": "These words in this order",
+          "other": ""
+        },
+        "not": {
+          "example": "-tag:old",
+          "text": "A minus in front leaves out what matches",
+          "other": ""
+        },
+        "tag": {
+          "example": "tag:trip",
+          "text": "With this tag",
+          "other": "tag:"
+        },
+        "list": {
+          "example": "list:\"Trip 2027\"",
+          "text": "In this list, with its sublists",
+          "other": "liste:"
+        },
+        "site": {
+          "example": "site:example.com",
+          "text": "From this website, with its subdomains",
+          "other": "site:"
+        },
+        "is": {
+          "example": "is:dead",
+          "text": "dead, pinned, unread, watched, changed, file",
+          "other": "ist:"
+        },
+        "has": {
+          "example": "has:note",
+          "text": "price, note, highlight, tag",
+          "other": "hat:"
+        },
+        "before": {
+          "example": "before:2026-12-13",
+          "text": "Saved before this day (also 13.12.2026, 2026-12, 2026)",
+          "other": "vor:"
+        },
+        "after": {
+          "example": "after:2026-12",
+          "text": "Saved from this day, month or year on",
+          "other": "nach:"
+        }
+      }
+    }
+  },
+  "quicksave": {
+    "title": "Save to nexmark",
+    "loading": "Loading lists …",
+    "list": "List",
+    "sharedList": "{{list}} (by {{name}})",
+    "newList": "+ New",
+    "newListName": "Name of the new list",
+    "newListMake": "Create",
+    "note": "Note",
+    "links_one": "{{count}} link in the text",
+    "links_other": "{{count}} links in the text, the chosen one is saved",
+    "noLink": "There is no link in the shared text. Nothing was saved.",
+    "offline": "nexmark can't be reached right now.",
+    "retry": "Try again",
+    "go": "Save",
+    "done": "Saved in {{list}}.",
+    "alsoIn": "Also in {{lists}}.",
+    "open": "Open entry",
+    "finish": "Done",
+    "watch": {
+      "title": "Watcher",
+      "none": "None",
+      "list": "Like the list: {{what}}",
+      "any": "Any change",
+      "areaHint": "You choose an area of the page later on a computer or in the entry view."
+    },
+    "bookmarklet": {
+      "title": "Bookmarklet",
+      "intro": "Save without the extension, in any browser: a click on the bookmark opens a small nexmark window with the page.",
+      "name": "Save to nexmark",
+      "dragHint": "Drag into the bookmarks bar",
+      "drag": "Chrome, Edge, Firefox: drag the button into the bookmarks bar.",
+      "copy": "Copy code",
+      "copied": "Code copied.",
+      "copyFailed": "Copying didn't work. Drag the button into your bookmarks or copy the button's address.",
+      "iphoneTitle": "Safari on iPhone",
+      "iphone1": "Tap “Copy code” above.",
+      "iphone2": "In Safari, bookmark any page (Share › Add Bookmark) and name it “Save to nexmark”.",
+      "iphone3": "Open your bookmarks, tap “Edit”, then the new bookmark, and replace its address with the copied code.",
+      "iphone4": "To save a page, open your bookmarks and tap “Save to nexmark”.",
+      "macTitle": "Safari on Mac",
+      "mac": "Show the Favorites Bar (View › Show Favorites Bar) and drag the button into it."
+    },
+    "bar": {
+      "label": "Main places",
+      "lists": "Lists",
+      "changes": "Changes",
+      "search": "Search",
+      "me": "Me"
+    }
+  },
+  "sharing": {
+    "mailNew": "Send new people an email",
+    "since_one": "since {{day}} · added {{count}} entry",
+    "since_other": "since {{day}} · added {{count}} entries",
+    "hint": "“Read” may also vote and comment.",
+    "guestText": "Guests see your name, title, link, preview picture, the current price for price watchers and whether a page no longer answers. Watchers, history, changes, votes, comments and the names of others stay hidden.",
+    "leaveMenu": "Leave list",
+    "lost": "You no longer have access to “{{name}}”.",
+    "former": "former account",
+    "inbox": "The inbox stays yours alone. Create a list to collect links together.",
+    "guestOn": "Link for guests on",
+    "expires": "Expires",
+    "expiresIn": {
+      "never": "never",
+      "1": "in 1 day",
+      "7": "in 7 days",
+      "30": "in 30 days",
+      "day": "on a day …"
+    },
+    "sublists": "You share each sublist on its own."
+  },
+  "talk": {
+    "up": "For",
+    "down": "Against",
+    "upCount": "For · {{count}}",
+    "downCount": "Against · {{count}}",
+    "upNames": "For: {{names}}",
+    "downNames": "Against: {{names}}",
+    "forCount": "{{count}} for",
+    "againstCount": "{{count}} against",
+    "comments_one": "{{count}} comment",
+    "comments_other": "{{count}} comments",
+    "voteUp": "Vote for",
+    "voteDown": "Vote against",
+    "votes": "Votes",
+    "history": "Comments and changes",
+    "empty": "No comments yet.",
+    "placeholder": "Write a comment … mention someone with @",
+    "field": "Comment",
+    "send": "Send",
+    "hint": "Mentioned people get a notification. Everyone with access sees the comment.",
+    "edit": "Edit",
+    "delete": "Delete",
+    "save": "Save",
+    "cancel": "Cancel",
+    "edited": "edited",
+    "deleteTitle": "Delete comment?",
+    "deleteText": "The comment disappears for everyone who sees the list.",
+    "view": "View",
+    "former": "former account",
+    "mentions": "People to mention",
+    "shared": "Everyone who sees the list sees votes and comments. Guests with the link don't."
+  },
+  "guest": {
+    "badge": "Guest view · no sign-in",
+    "heading": "{{list}} by {{owner}}",
+    "count_one": "{{count}} entry",
+    "count_other": "{{count}} entries",
+    "changed": "last changed on {{day}}",
+    "search": "Search this list",
+    "nothing": "Nothing found.",
+    "open": "Open",
+    "dead": "Page no longer responds",
+    "note": "Note: {{note}}",
+    "empty": "No links in this list yet. Check back later.",
+    "footer": "This page changes along with the list. Prices are as of the last check on the shop's page.",
+    "gone": {
+      "title": "This link no longer works",
+      "text": "Whoever shared the list took the link back or deleted the list. Ask them for a new link."
+    },
+    "password": {
+      "title": "“{{list}}” is protected",
+      "text": "{{owner}} set a password for this link.",
+      "field": "Password",
+      "open": "Open list",
+      "wrong": "That password isn't right."
+    },
+    "locked": {
+      "title": "Too many tries",
+      "text": "Five wrong passwords in a row. You can try again in 10 minutes.",
+      "until": "You can try again at {{time}}"
+    },
+    "again": "Try again",
+    "problemTitle": "The list won't load right now",
+    "problem": "The connection didn't work. Try again in a moment.",
+    "highlights": "Highlights",
+    "sort": {
+      "label": "Sort",
+      "newest": "Newest first",
+      "custom": "Custom order"
+    },
+    "feeds": "This list as a feed:",
+    "entry": {
+      "password": "This link is protected with a password.",
+      "open": "Open entry",
+      "archiveAt": "Archive copy from {{day}}",
+      "noArchive": "No archive copy yet.",
+      "shot": "Screenshot of the page",
+      "openCopy": "Open archive copy",
+      "openFile": "Open file",
+      "read": "Read",
+      "readClose": "Close",
+      "noText": "This version has no text to read.",
+      "footer": "This page changes along with the entry. Prices are as of the last check on the shop's page."
+    }
+  },
+  "guestLinks": {
+    "title": "Links for guests",
+    "subtitle": "View lists and entries through a link, without an account",
+    "allow": "Allow links for guests",
+    "allowHint": "Accounts can show their lists and entries through a link. Off: existing links stop working, sharing with people goes on.",
+    "address": "Address for guests",
+    "addressHint": "Empty: the normal address. An address of its own shows only the pages of links for guests, not the app.",
+    "save": "Save",
+    "saved": "Saved.",
+    "held": "Working links: {{lists}} for lists, {{entries}} for entries"
+  },
+  "transfer": {
+    "title": "Import and export",
+    "lead": "Bring bookmarks from your browser, Linkwarden, Pocket, Wallabag or Omnivore, or take everything out of nexmark.",
+    "tab": {
+      "import": "Import",
+      "export": "Export"
+    },
+    "import": {
+      "sourceTitle": "1 · Source",
+      "source": {
+        "bookmarks": "Browser bookmarks",
+        "linkwarden": "Linkwarden",
+        "nexmark": "nexmark (ZIP)",
+        "pocket": "Pocket (CSV)",
+        "wallabag": "Wallabag (JSON)",
+        "omnivore": "Omnivore (ZIP)"
+      },
+      "sourceHint": {
+        "bookmarks": "HTML file from Chrome, Edge, Firefox or Safari. Folders become lists, subfolders “Travel / Italy”.",
+        "linkwarden": "Export file, or straight from the Linkwarden server with an access token. Collections become lists.",
+        "nexmark": "An export from nexmark, with versions and archive. Lists come back the way they were.",
+        "pocket": "The CSV file from Pocket’s export (part_000000.csv). Unread and archived items can be mapped separately.",
+        "wallabag": "In Wallabag under “Export” › “JSON”. With the saved text; starred articles can be pinned.",
+        "omnivore": "The ZIP from Omnivore’s export, with labels and saved text."
+      },
+      "lwMode": "Where from in Linkwarden",
+      "lwFile": "Export file",
+      "lwServer": "Straight from the Linkwarden server",
+      "lwUrl": "Address of the Linkwarden server",
+      "lwKey": "Access token",
+      "lwKeyHint": "You create the access token in Linkwarden under Settings › Access Tokens. nexmark needs it only until the import is done.",
+      "lwRead": "Read collections",
+      "chooseFile": "Choose file",
+      "limit": "At most {{size}}",
+      "reading": "Reading {{name}} …",
+      "readingServer": "Reading the collections of {{name}} …",
+      "read": {
+        "collections": "{{links}} in {{groups}} read",
+        "folders": "{{links}} in {{groups}} read",
+        "states": "{{links}} in {{groups}} read"
+      },
+      "readLists": "{{links}} in {{groups}} read",
+      "otherFile": "Other file",
+      "mapTitle": {
+        "collections": "2 · Map collections",
+        "folders": "2 · Map folders",
+        "lists": "2 · Map lists",
+        "states": "2 · Map unread and archived items"
+      },
+      "mapLead": {
+        "collections": "Each collection lands in a list. Existing lists with the same name are already chosen.",
+        "folders": "Each folder lands in a list. Existing lists with the same name are already chosen.",
+        "lists": "Each list of the file lands in a list. Existing lists with the same name are already chosen.",
+        "states": "Unread items go to the inbox by default, archived ones to a new list. You can change or leave out either."
+      },
+      "column": {
+        "linkwarden": "Collection in Linkwarden",
+        "bookmarks": "Folder in the browser",
+        "nexmark": "List in the file",
+        "links": "Links",
+        "target": "List in nexmark",
+        "pocket": "State in Pocket",
+        "wallabag": "State in Wallabag",
+        "omnivore": "State in Omnivore"
+      },
+      "without": {
+        "collections": "No collection",
+        "folders": "No folder",
+        "lists": "No list",
+        "states": "Without a state"
+      },
+      "linksCount_one": "{{count}} link",
+      "linksCount_other": "{{count}} links",
+      "targetOf": "List in nexmark for “{{name}}”",
+      "newList": "New list “{{name}}”",
+      "skip": "Don’t import",
+      "alongTitle": "3 · What comes along",
+      "tags": "Import tags",
+      "tagsHint_one": "{{count}} tag, same names are merged",
+      "tagsHint_other": "{{count}} tags, same names are merged",
+      "notes": "Import notes and descriptions",
+      "skipKnown": "Skip links already saved",
+      "skipKnownHint_one": "{{count}} link is already in nexmark. It stays as it is.",
+      "skipKnownHint_other": "{{count}} links are already in nexmark. They stay as they are.",
+      "archive": "Import archive copies from Linkwarden",
+      "archiveHint": "About {{size}}. Without them nexmark creates its own copy at the first check.",
+      "archiveFileHint": "The export file contains no archive copies; they only come straight from the Linkwarden server. Without them nexmark creates its own copy at the first check.",
+      "watchers": "Watchers for the new entries",
+      "watchersHint": "nexmark finds dead pages either way.",
+      "watcher": {
+        "file": "Watchers from the file",
+        "list": "Target list’s default",
+        "none": "No watchers",
+        "any_daily": "Any change, daily"
+      },
+      "sum": "{{links}} in {{lists}}, {{fresh}}. The import goes on in the background if you leave the page.",
+      "start_one": "Import {{count}} link",
+      "start_other": "Import {{count}} links",
+      "runningTitle": "Import running",
+      "progress": "{{done}} of {{total}} links done",
+      "background": "The import goes on in the background if you leave the page.",
+      "doneTitle": "Import done",
+      "doneLine": "{{entries}} imported into {{lists}}, {{fresh}}.",
+      "n": {
+        "links_one": "{{count}} link",
+        "links_other": "{{count}} links",
+        "entries_one": "{{count}} entry",
+        "entries_other": "{{count}} entries",
+        "collections_one": "{{count}} collection",
+        "collections_other": "{{count}} collections",
+        "folders_one": "{{count}} folder",
+        "folders_other": "{{count}} folders",
+        "lists_one": "{{count}} list",
+        "lists_other": "{{count}} lists",
+        "fresh_one": "{{count}} of them new",
+        "fresh_other": "{{count}} of them new",
+        "states_one": "{{count}} row",
+        "states_other": "{{count}} rows"
+      },
+      "noneSkipped": "Nothing skipped.",
+      "skipped": {
+        "known_one": "{{count}} skipped: already saved in nexmark",
+        "known_other": "{{count}} skipped: already saved in nexmark",
+        "in_list_one": "{{count}} skipped: already in the target list",
+        "in_list_other": "{{count}} skipped: already in the target list",
+        "not_web_one": "{{count}} skipped: not a web page (javascript:, place:, file: or empty)",
+        "not_web_other": "{{count}} skipped: not a web page (javascript:, place:, file: or empty)",
+        "invalid_one": "{{count}} skipped: invalid address",
+        "invalid_other": "{{count}} skipped: invalid address",
+        "not_chosen_one": "{{count}} skipped: “Don’t import” chosen",
+        "not_chosen_other": "{{count}} skipped: “Don’t import” chosen"
+      },
+      "noAddress": "no address",
+      "finish": "Done",
+      "error": {
+        "not_bookmarks": "This is no bookmarks file. Export the bookmarks in your browser as an HTML file and choose it.",
+        "not_linkwarden": "This is no Linkwarden export file. Export your data in Linkwarden and choose the JSON file.",
+        "not_nexmark": "This is no ZIP from nexmark. You create one under Export › “Everything (ZIP with JSON)”.",
+        "zip_newer": "This ZIP comes from a newer version of nexmark. Update nexmark, then it can be imported.",
+        "zip_broken": "The ZIP is damaged or incomplete. Nothing was imported.",
+        "empty": "There is nothing to import in the file. Nothing was created.",
+        "too_large": "The file is too large. The server takes at most {{max_mb}} MB.",
+        "unreadable": "The file could not be read. Try again.",
+        "lw_address": "The address is not right. It starts with https:// or http://.",
+        "lw_home": "The Linkwarden server is in the home network. The operator can allow that under Server › Checks and keeping. The export file always works.",
+        "lw_unreachable": "The Linkwarden server cannot be reached. Check the address and whether it is running.",
+        "lw_key": "Linkwarden does not accept the access token. It is wrong, expired or revoked.",
+        "lw_version": "The Linkwarden server answers in a form nexmark does not know. Use the export file.",
+        "import_running": "An import is already running. Wait until it is done.",
+        "not_pocket": "This is no file from Pocket.",
+        "not_wallabag": "This is no file from Wallabag.",
+        "not_omnivore": "This is no file from Omnivore."
+      },
+      "state": {
+        "unread": "Unread",
+        "archive": "Archived"
+      },
+      "text": "Take over the saved text",
+      "textHint_one": "{{count}} article has one. This text becomes the entry’s first version; at the first check nexmark still creates its own with a screenshot.",
+      "textHint_other": "{{count}} articles have one. This text becomes the entry’s first version; at the first check nexmark still creates its own with a screenshot.",
+      "pins": "Pin favorites",
+      "pinsHint_one": "{{count}} starred article is pinned for you.",
+      "pinsHint_other": "{{count}} starred articles are pinned for you."
+    },
+    "export": {
+      "formatTitle": "Format",
+      "format": {
+        "html": "Bookmark file (HTML)",
+        "zip": "Everything (ZIP with JSON)",
+        "csv": "Table (CSV)"
+      },
+      "formatHint": {
+        "html": "For every browser and for Linkwarden. Lists become folders, without watchers.",
+        "zip": "Lists, entries, tags, notes, watchers and versions as text. Can be imported into nexmark again.",
+        "csv": "One row per entry with list, title, link, tags and last price."
+      },
+      "alongTitle": "What comes along",
+      "lists": "Which lists",
+      "listsHint": "Your own lists. Lists shared with you are added below.",
+      "allOwn": "All own lists ({{count}})",
+      "only": "Only {{name}}",
+      "shared": "Include lists shared with me",
+      "sharedOf": "{{name}} (by {{owner}})",
+      "sharedHint": "{{names}}. Off by default; the lists stay with their owners all the same.",
+      "shots": "Include screenshots of the versions",
+      "copies": "Include archive copies of the pages",
+      "about": "About {{size}}",
+      "onlyZip": "Only for the ZIP",
+      "create": "Create export",
+      "doneTitle": "Finished exports",
+      "none": "No exports yet.",
+      "kind": {
+        "html": "Bookmarks (HTML)",
+        "zip": "Everything (ZIP)",
+        "csv": "Table (CSV)"
+      },
+      "until": "Ready until {{day}}",
+      "expired": "expired",
+      "making": "Being created …",
+      "failed": {
+        "interrupted": "Did not work: nexmark restarted meanwhile.",
+        "no_space": "Did not work: no room left on the disk.",
+        "other": "Did not work."
+      },
+      "download": "Download",
+      "foot": "Finished exports are ready for seven days, then nexmark deletes them. You get a mail when a large export is done.",
+      "leftOut_one": "{{count}} file without an address is left out",
+      "leftOut_other": "{{count}} files without an address are left out"
+    }
+  },
+  "mcp": {
+    "consentTitle": "Connect a program",
+    "requestTitle": "A program's request",
+    "waiting": {
+      "label": "Programs waiting for your yes",
+      "title_one": "A program is waiting for your yes",
+      "title_other": "{{count}} requests are waiting for your yes"
+    },
+    "tools": {
+      "list_lists": "List lists",
+      "list_entries": "List entries",
+      "read_entry": "Read an entry",
+      "list_changes": "Ask for changes",
+      "search": "Search",
+      "save_entry": "Save a link",
+      "update_entry": "Change an entry",
+      "move_entry": "Move an entry",
+      "copy_entry": "Copy an entry",
+      "set_watcher": "Set a watcher",
+      "create_list": "Create a list",
+      "trash_entry": "Put an entry into the trash"
+    },
+    "via": "{{key}} (MCP)",
+    "viaAllowed": "{{key}} (MCP), allowed by {{name}}",
+    "changed": "Changed"
+  },
+  "tags": {
+    "title": "Tags",
+    "lead": "Every tag of your entries and of the lists shared with you.",
+    "empty": "No tags yet. You can add tags to an entry on its page.",
+    "search": "Search tags",
+    "noneFound": "No tag matches.",
+    "sort": {
+      "name": "Name",
+      "count": "Count"
+    },
+    "entries_one": "{{count}} entry",
+    "entries_other": "{{count}} entries",
+    "menu": "Menu of {{name}}",
+    "action": {
+      "rename": "Rename …",
+      "merge": "Merge with …",
+      "delete": "Delete …",
+      "deleteGo": "Remove"
+    },
+    "renameTitle": "Rename tag",
+    "name": "Name",
+    "save": "Save",
+    "existsTitle": "The tag “{{name}}” exists already. Merge them?",
+    "join": "Merge",
+    "mergeTitle": "Merge “{{name}}”",
+    "mergeWith": "With the tag",
+    "mergeText": "Entries with “{{from}}” then carry “{{to}}”.",
+    "deleteTitle_one": "Remove the tag “{{name}}” from {{count}} entry?",
+    "deleteTitle_other": "Remove the tag “{{name}}” from {{count}} entries?",
+    "deleteText": "The entries stay.",
+    "kept_one": "{{count}} entry in lists you can only read keeps the tag.",
+    "kept_other": "{{count}} entries in lists you can only read keep the tag.",
+    "changed_one": "{{count}} entry changed.",
+    "changed_other": "{{count}} entries changed.",
+    "keptAfter_one": "{{count}} keeps the old tag.",
+    "keptAfter_other": "{{count}} keep the old tag."
+  },
+  "home": {
+    "title": "Home",
+    "adjust": "Customize home page",
+    "none": "No sections chosen.",
+    "all": "See all",
+    "section": {
+      "pinned": "Pinned",
+      "changed": "Recently changed",
+      "recent": "Newest"
+    },
+    "empty": {
+      "pinned": "Nothing pinned yet. Use “…” › “Pin” to bring entries here.",
+      "changed": "No changes yet.",
+      "entries": "No entries yet."
+    },
+    "pinned": "Pinned",
+    "pin": "Pin",
+    "unpin": "Unpin",
+    "up": "Move {{name}} up",
+    "down": "Move {{name}} down",
+    "addList": "Add a list",
+    "chooseList": "Choose a list …",
+    "reset": "Reset",
+    "save": "Save",
+    "goneList": "List no longer there"
+  },
+  "reader": {
+    "action": "Read",
+    "actionFor": "Read the version of {{when}}",
+    "back": "Back",
+    "loading": "Loading …",
+    "gone": "This version does not exist or no longer exists.",
+    "look": "Text size and width",
+    "smaller": "Smaller text",
+    "smallerShort": "A−",
+    "larger": "Larger text",
+    "largerShort": "A+",
+    "width": "Width",
+    "version": "Version of {{when}}",
+    "empty": "There is no text to read for this version.",
+    "readOnly": "You can read the highlights. The owner and people with “Edit” can highlight.",
+    "hint": "Select text to highlight it.",
+    "toolbar": "Highlight",
+    "colors": {
+      "yellow": "Yellow",
+      "green": "Green",
+      "blue": "Blue",
+      "pink": "Pink"
+    },
+    "mark": "Highlight in {{color}}",
+    "note": "Note",
+    "remove": "Remove",
+    "noteTitle": "Note on the highlight",
+    "noteCount": "{{count}} of {{most}} characters",
+    "save": "Save",
+    "box": "Highlights ({{count}})",
+    "by": "{{name}} · version of {{when}}",
+    "former": "Former account"
+  },
+  "files": {
+    "tabs": "What to save",
+    "tab": {
+      "link": "Link",
+      "file": "File"
+    },
+    "drop": "Drag a file here or",
+    "choose": "Choose file",
+    "kinds": "PDF, picture or HTML file, at most 25 MB",
+    "size": "{{size}} MB",
+    "remove": "Remove {{name}}",
+    "progress": "Uploading {{at}} of {{of}} …",
+    "go_one": "Save file",
+    "go_other": "Save {{count}} files",
+    "lost": "No connection to the server. The file is not saved.",
+    "sending": "Uploading …",
+    "addVersion": "Add file as version …",
+    "ownPicture": "Own picture …",
+    "pagePicture": "Use the page's picture",
+    "dropOnList": "Drop to save the file in “{{list}}”",
+    "kind": {
+      "pdf": "PDF",
+      "image": "Picture",
+      "html": "HTML file"
+    }
+  },
+  "feeds": {
+    "title": "Feeds (RSS and Atom)",
+    "subtitle": "New articles from blogs and news sites land in a list on their own.",
+    "empty": "No feeds subscribed yet.",
+    "noList": "No list",
+    "checked": "last checked {{when}}",
+    "newLast_one": "New: {{count}}",
+    "newLast_other": "New: {{count}}",
+    "more": "More for “{{name}}”",
+    "via": "From the feed {{name}}",
+    "every": {
+      "1": "Hourly",
+      "6": "Every 6 hours",
+      "24": "Daily"
+    },
+    "state": {
+      "ok": "Running",
+      "paused": "Paused",
+      "new": "Waiting for the first check"
+    },
+    "error": {
+      "no_answer": "Feed does not answer",
+      "not_feed": "Not a valid feed",
+      "home": "Page in the home network",
+      "list_gone": "The list is gone",
+      "no_right": "No right to the list any more",
+      "too_big": "Feed too large"
+    },
+    "menu": {
+      "pull": "Check now",
+      "edit": "Edit",
+      "pause": "Pause",
+      "resume": "Resume",
+      "drop": "Unsubscribe"
+    },
+    "add": {
+      "open": "Subscribe to a feed …",
+      "title": "Subscribe to a feed",
+      "address": "Address of the feed or the page",
+      "addressHint": "A page that offers a feed works too.",
+      "check": "Check",
+      "found_one": "“{{title}}” with {{count}} article",
+      "found_other": "“{{title}}” with {{count}} articles",
+      "name": "Name",
+      "list": "List",
+      "every": "Check",
+      "firstHint": "The first check brings the newest 20 articles, after that only new ones.",
+      "save": "Subscribe"
+    },
+    "edit": {
+      "title": "Edit feed",
+      "save": "Save"
+    },
+    "drop": {
+      "title": "Unsubscribe from “{{name}}”?",
+      "text": "The entries the feed added stay in the list.",
+      "confirm": "Unsubscribe"
+    }
+  },
+  "entryGuest": {
+    "open": "Link for guests …",
+    "title": "Link for guests: “{{title}}”",
+    "text": "Guests see the title, the link, the preview, the current price of price watchers and whether the page still responds; with the boxes ticked also the note with its highlights and the newest archive copy. The list, other entries and names stay hidden.",
+    "shared": "Shared publicly",
+    "off": "Links for guests are turned off on this server."
+  },
+  "click": {
+    "card": {
+      "title": "Clicking an entry opens",
+      "fallback": "If there is no reader view or archived copy, the click opens the original page; an entry without an address or file opens its details. Every target is also in the “…” menu of an entry."
+    },
+    "choice": {
+      "original": "Original page",
+      "detail": "Details in nexmark",
+      "reader": "Reader view",
+      "copy": "Latest archived copy"
+    },
+    "choiceHint": {
+      "original": "The page in a new tab, the file for a file. As before.",
+      "detail": "The entry’s page with versions, watchers and note, in the same tab.",
+      "reader": "The quiet text of the newest version with something to read, in the same tab.",
+      "copy": "The newest copy from the archive in a new tab: HTML, else PDF, file or screenshot."
+    },
+    "hint": {
+      "original": "Opens the page in a new tab",
+      "file": "Opens the file in a new tab",
+      "detail": "Opens the details",
+      "reader": "Opens the reader view",
+      "copy": "Opens the latest archived copy in a new tab",
+      "fallback": {
+        "original": {
+          "detail": "No address: opens the details"
+        },
+        "reader": {
+          "original": "Nothing to read: opens the page",
+          "file": "Nothing to read: opens the file",
+          "detail": "Nothing to read: opens the details"
+        },
+        "copy": {
+          "original": "No archived copy: opens the page",
+          "file": "No archived copy: opens the file",
+          "detail": "No archived copy: opens the details"
+        }
+      }
+    },
+    "menu": {
+      "original": "Open original page",
+      "file": "Open file",
+      "reader": "Reader view",
+      "copy": "Open archived copy"
+    }
+  },
+  "rearchive": {
+    "menu": "Re-archive …",
+    "dialog": {
+      "title": "Re-archive",
+      "titleAll": "Re-archive all entries",
+      "question_one": "Re-archive {{count}} entry?",
+      "question_other": "Re-archive {{count}} entries?",
+      "nothing": "There is nothing to re-archive here.",
+      "sublists": "Include sublists",
+      "skipped": "Skipped: {{list}}",
+      "size": "Needs about {{size}}.",
+      "keep": "Every entry gets a new version, even if the page has not changed. Older versions go by the list's keeping.",
+      "loading": "Counting …",
+      "start": "Re-archive",
+      "offline": "No connection. Nothing started."
+    },
+    "reason": {
+      "no_address_one": "{{count}} without an address",
+      "no_address_other": "{{count}} without an address",
+      "home_network_one": "{{count}} in the home network",
+      "home_network_other": "{{count}} in the home network",
+      "browser_only_one": "{{count}} only from the browser",
+      "browser_only_other": "{{count}} only from the browser",
+      "waiting_one": "{{count}} already waiting",
+      "waiting_other": "{{count}} already waiting",
+      "read_only_one": "{{count}} read only",
+      "read_only_other": "{{count}} read only",
+      "gone_one": "{{count}} no longer there",
+      "gone_other": "{{count}} no longer there",
+      "no_right_one": "{{count}} without the right",
+      "no_right_other": "{{count}} without the right"
+    },
+    "bar": {
+      "label": "Re-archive",
+      "running": "Re-archiving: {{done}} of {{total}}",
+      "short": "Re-archiving: {{done}} of {{total}}",
+      "paused": "Paused: storage full ({{done}} of {{total}})",
+      "done": "Done: {{made}} new, {{failed}} failed",
+      "skippedPart_one": ", {{count}} skipped",
+      "skippedPart_other": ", {{count}} skipped",
+      "cancelled": "Cancelled: {{made}} new",
+      "restored": "Interrupted by a restore: {{made}} new",
+      "account": "Ended: {{made}} new",
+      "cancel": "Cancel",
+      "retry": "Try the failed ones again",
+      "retryShort": "Try again",
+      "close": "Close"
+    },
+    "manage": {
+      "title": "Manage the archive",
+      "subtitle": "Re-archive entries, for example after switching on the PDF and HTML copies.",
+      "all": "Re-archive all entries …",
+      "jobs": "Jobs",
+      "none": "No job is running.",
+      "by": "by {{name}}",
+      "formerAccount": "a former account",
+      "progress": "{{done}} of {{total}}",
+      "paused": "Paused: storage full",
+      "scope": {
+        "selection": "Selection",
+        "list": "List {{name}}",
+        "listHidden": "A list of an account",
+        "sublists": "with sublists",
+        "all": "All entries",
+        "retry": "Another try"
+      }
+    },
+    "queue": {
+      "title": "Queue",
+      "subtitle": "Archive copies running, waiting or failed.",
+      "running_one": "Running ({{count}})",
+      "running_other": "Running ({{count}})",
+      "waiting_one": "Waiting ({{count}})",
+      "waiting_other": "Waiting ({{count}})",
+      "failed_one": "Failed ({{count}})",
+      "failed_other": "Failed ({{count}})",
+      "empty": "None.",
+      "foreign": "Entry of another account",
+      "kind": {
+        "first": "First archive copy",
+        "manual": "Archive now",
+        "job": "Job"
+      },
+      "since": "since {{time}}",
+      "retrying": "{{reason}} Next try {{time}}",
+      "reason": "Reason: {{reason}}",
+      "retry": "Try again",
+      "retryAll": "Try all again",
+      "more": "More",
+      "checks_one": "Beside them {{count}} check for watchers and reachability is running.",
+      "checks_other": "Beside them {{count}} checks for watchers and reachability are running."
+    }
+  }
+}

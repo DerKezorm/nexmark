@@ -1,0 +1,39 @@
+{
+  "files": {
+    "backend/app/vendor/nexteilen/__init__.py": "sha256-CevU8PsAI9IGnlJGYRwhKx/79NOHkJXfPBeqETz7yq8=",
+    "backend/app/vendor/nexteilen/api.py": "sha256-cbcKVq3uj6j9CN8HSgFlNBhnZncqcKytrJT1ebTP+dc=",
+    "backend/app/vendor/nexteilen/config.py": "sha256-fcqEaJY3Htw9ioLCRYiHCbq4PH1cJVDHE6eGqNueoH4=",
+    "backend/app/vendor/nexteilen/errors.py": "sha256-8Snw4BgfWyQWWOZzsot6rfwxCIFeOdu6x09vQ/ytJ9Y=",
+    "backend/app/vendor/nexteilen/guest.py": "sha256-fdxCxYImEGgVcEY0FOCJixjgGxPhZQmKopEmWWIDBvM=",
+    "backend/app/vendor/nexteilen/handover.py": "sha256-SMY0UYj5OSZLYiCg5I/z0UJ5gkDDUwAqnjsqJ5EVfv4=",
+    "backend/app/vendor/nexteilen/levels.py": "sha256-MkVJi4YnbstRIVN71RgZFEKMiL8icyBGLCqpQ4hEexs=",
+    "backend/app/vendor/nexteilen/model.py": "sha256-7NqSLpLE7LgI+HGQ9VLDx6tLKNv/7mi8CuDfudXoc/E=",
+    "backend/app/vendor/nexteilen/notice.py": "sha256-ElFNaaFmq1wicHRPHmCI+vJwL7Ec+vF/Wm2uqZBh/fc=",
+    "backend/app/vendor/nexteilen/rules.py": "sha256-ySupq1Ctzy5Ax9tKlZshWnjGiMc0G9s5n4lnwWt/tak=",
+    "backend/app/vendor/nexteilen/shared.py": "sha256-VWWRbhGjTumw7Nqiyy9GaQninH4a6tShWa6MKFWp308=",
+    "backend/app/vendor/nexteilen/words.py": "sha256-wcygRwW5biHtv+bViic5o1WS1nzUcKH532QcYS4xoc4=",
+    "backend/tests/nexteilen/conftest.py": "sha256-O/CN89b89KB/VYx92RhVmd34bFw9eC3XXSO/j5TqGDI=",
+    "backend/tests/nexteilen/teilen_contract.py": "sha256-iOybNpnGZemDZdLR0O4X3h2EdQDOK8gpCHSYFo96Wsk=",
+    "backend/tests/nexteilen/test_nexteilen_guest.py": "sha256-FmKUWlIGiZff+TKTXquIjg+L9ih9/YHkE5msIC3+vjc=",
+    "backend/tests/nexteilen/test_nexteilen_handover.py": "sha256-s/2LaNNJgiDIUKJoZ7M/U5TL/cd6BjPUXYUGQYGzYPk=",
+    "backend/tests/nexteilen/test_nexteilen_mail.py": "sha256-qayiHxOBcErDOmUdV99PqPlqDOZNTOVU+y7tK1aRKDE=",
+    "backend/tests/nexteilen/test_nexteilen_routes.py": "sha256-SC5toXFjbKB6cvotA9erbeKQGBLdQ5PgU6uA8oBGnRQ=",
+    "backend/tests/nexteilen/test_nexteilen_vendored.py": "sha256-5eXvPQT6PJkBYu3qkAJBDW/K+5VOMz2OHGtRWl/nYY0=",
+    "backend/tests/nexteilen/test_nexteilen_words.py": "sha256-X8CVZLEZPGEkanJNC6B6mRISdh9yIHrWTcdSQ28gZBM=",
+    "frontend/src/vendor/nexteilen/HandoverQuestion.tsx": "sha256-dgK9umaBIueLpI4LcVQjFiw+nPJjK1QOWTYPrgZ0NPY=",
+    "frontend/src/vendor/nexteilen/ShareDialog.tsx": "sha256-g7PEzsndwBb8hiM1P3HppG2RA4I/JVLPCo4GYGrc2nw=",
+    "frontend/src/vendor/nexteilen/ShareMailRow.tsx": "sha256-RtceHonFCpN6Br1oOsfSxgFmi89SVB1WzFkiqojsEpI=",
+    "frontend/src/vendor/nexteilen/index.ts": "sha256-0ULAce+S0tAbH+PTKqTxTSUit6aQ1UtdvaM5WHdEglg=",
+    "frontend/src/vendor/nexteilen/teilen.de.json": "sha256-GVy8zNvxl+g/UEob/nBcjzc9AGMh6qt3Zbcl2fN9brA=",
+    "frontend/src/vendor/nexteilen/teilen.en.json": "sha256-RM1jyucJcG848eQEmEONsbA21frwMlmhqwdRSacZhx4=",
+    "frontend/src/vendor/nexteilen/teilen.fr.json": "sha256-nnagykloLYzztC2GmudBUcJBKA88h+KtAro+9SeJ+Ms=",
+    "frontend/src/vendor/nexteilen/teilen.it.json": "sha256-/bRTI9188kFC2Uc/zHf/RmBmsKmrwgqw/BxUrmIEGEs=",
+    "frontend/src/vendor/nexteilen/teilen.ts": "sha256-C+6WZnufSYdBJZkv83l/bylh7uNUBQ/9u6R8/RxNbp8="
+  },
+  "module": "teilen",
+  "requires": {
+    "fastapi": ">=0.121.0"
+  },
+  "vendor_path": "backend/app/vendor/nexteilen",
+  "version": "0.2.0"
+}

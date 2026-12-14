@@ -1,0 +1,1336 @@
+[
+ {
+  "line": "",
+  "tokens": []
+ },
+ {
+  "line": "ferienhaus",
+  "tokens": [
+   {
+    "kind": "word",
+    "value": "ferienhaus",
+    "neg": false,
+    "start": 0,
+    "end": 10,
+    "key": "",
+    "word": "",
+    "norm": "",
+    "problem": ""
+   }
+  ]
+ },
+ {
+  "line": "Ferienhaus  am See",
+  "tokens": [
+   {
+    "kind": "word",
+    "value": "Ferienhaus",
+    "neg": false,
+    "start": 0,
+    "end": 10,
+    "key": "",
+    "word": "",
+    "norm": "",
+    "problem": ""
+   },
+   {
+    "kind": "word",
+    "value": "am",
+    "neg": false,
+    "start": 12,
+    "end": 14,
+    "key": "",
+    "word": "",
+    "norm": "",
+    "problem": ""
+   },
+   {
+    "kind": "word",
+    "value": "See",
+    "neg": false,
+    "start": 15,
+    "end": 18,
+    "key": "",
+    "word": "",
+    "norm": "",
+    "problem": ""
+   }
+  ]
+ },
+ {
+  "line": "\"zwei Wörter\" rest",
+  "tokens": [
+   {
+    "kind": "phrase",
+    "value": "zwei Wörter",
+    "neg": false,
+    "start": 0,
+    "end": 13,
+    "key": "",
+    "word": "",
+    "norm": "",
+    "problem": ""
+   },
+   {
+    "kind": "word",
+    "value": "rest",
+    "neg": false,
+    "start": 14,
+    "end": 18,
+    "key": "",
+    "word": "",
+    "norm": "",
+    "problem": ""
+   }
+  ]
+ },
+ {
+  "line": "-wort -\"zwei wörter\" -tag:alt",
+  "tokens": [
+   {
+    "kind": "word",
+    "value": "wort",
+    "neg": true,
+    "start": 0,
+    "end": 5,
+    "key": "",
+    "word": "",
+    "norm": "",
+    "problem": ""
+   },
+   {
+    "kind": "phrase",
+    "value": "zwei wörter",
+    "neg": true,
+    "start": 6,
+    "end": 20,
+    "key": "",
+    "word": "",
+    "norm": "",
+    "problem": ""
+   },
+   {
+    "kind": "op",
+    "value": "alt",
+    "neg": true,
+    "start": 21,
+    "end": 29,
+    "key": "tag",
+    "word": "tag",
+    "norm": "",
+    "problem": ""
+   }
+  ]
+ },
+ {
+  "line": "tag:reise liste:Reise list:Trip site:example.com",
+  "tokens": [
+   {
+    "kind": "op",
+    "value": "reise",
+    "neg": false,
+    "start": 0,
+    "end": 9,
+    "key": "tag",
+    "word": "tag",
+    "norm": "",
+    "problem": ""
+   },
+   {
+    "kind": "op",
+    "value": "Reise",
+    "neg": false,
+    "start": 10,
+    "end": 21,
+    "key": "list",
+    "word": "liste",
+    "norm": "",
+    "problem": ""
+   },
+   {
+    "kind": "op",
+    "value": "Trip",
+    "neg": false,
+    "start": 22,
+    "end": 31,
+    "key": "list",
+    "word": "list",
+    "norm": "",
+    "problem": ""
+   },
+   {
+    "kind": "op",
+    "value": "example.com",
+    "neg": false,
+    "start": 32,
+    "end": 48,
+    "key": "site",
+    "word": "site",
+    "norm": "",
+    "problem": ""
+   }
+  ]
+ },
+ {
+  "line": "liste:\"Reise 2027\" tag:\"zu lesen\"",
+  "tokens": [
+   {
+    "kind": "op",
+    "value": "Reise 2027",
+    "neg": false,
+    "start": 0,
+    "end": 18,
+    "key": "list",
+    "word": "liste",
+    "norm": "",
+    "problem": ""
+   },
+   {
+    "kind": "op",
+    "value": "zu lesen",
+    "neg": false,
+    "start": 19,
+    "end": 33,
+    "key": "tag",
+    "word": "tag",
+    "norm": "",
+    "problem": ""
+   }
+  ]
+ },
+ {
+  "line": "ist:tot is:dead ist:angeheftet is:pinned ist:ungelesen is:unread ist:beobachtet is:watched",
+  "tokens": [
+   {
+    "kind": "op",
+    "value": "tot",
+    "neg": false,
+    "start": 0,
+    "end": 7,
+    "key": "is",
+    "word": "ist",
+    "norm": "dead",
+    "problem": ""
+   },
+   {
+    "kind": "op",
+    "value": "dead",
+    "neg": false,
+    "start": 8,
+    "end": 15,
+    "key": "is",
+    "word": "is",
+    "norm": "dead",
+    "problem": ""
+   },
+   {
+    "kind": "op",
+    "value": "angeheftet",
+    "neg": false,
+    "start": 16,
+    "end": 30,
+    "key": "is",
+    "word": "ist",
+    "norm": "pinned",
+    "problem": ""
+   },
+   {
+    "kind": "op",
+    "value": "pinned",
+    "neg": false,
+    "start": 31,
+    "end": 40,
+    "key": "is",
+    "word": "is",
+    "norm": "pinned",
+    "problem": ""
+   },
+   {
+    "kind": "op",
+    "value": "ungelesen",
+    "neg": false,
+    "start": 41,
+    "end": 54,
+    "key": "is",
+    "word": "ist",
+    "norm": "unread",
+    "problem": ""
+   },
+   {
+    "kind": "op",
+    "value": "unread",
+    "neg": false,
+    "start": 55,
+    "end": 64,
+    "key": "is",
+    "word": "is",
+    "norm": "unread",
+    "problem": ""
+   },
+   {
+    "kind": "op",
+    "value": "beobachtet",
+    "neg": false,
+    "start": 65,
+    "end": 79,
+    "key": "is",
+    "word": "ist",
+    "norm": "watched",
+    "problem": ""
+   },
+   {
+    "kind": "op",
+    "value": "watched",
+    "neg": false,
+    "start": 80,
+    "end": 90,
+    "key": "is",
+    "word": "is",
+    "norm": "watched",
+    "problem": ""
+   }
+  ]
+ },
+ {
+  "line": "ist:geändert ist:geaendert is:changed ist:datei is:file",
+  "tokens": [
+   {
+    "kind": "op",
+    "value": "geändert",
+    "neg": false,
+    "start": 0,
+    "end": 12,
+    "key": "is",
+    "word": "ist",
+    "norm": "changed",
+    "problem": ""
+   },
+   {
+    "kind": "op",
+    "value": "geaendert",
+    "neg": false,
+    "start": 13,
+    "end": 26,
+    "key": "is",
+    "word": "ist",
+    "norm": "changed",
+    "problem": ""
+   },
+   {
+    "kind": "op",
+    "value": "changed",
+    "neg": false,
+    "start": 27,
+    "end": 37,
+    "key": "is",
+    "word": "is",
+    "norm": "changed",
+    "problem": ""
+   },
+   {
+    "kind": "op",
+    "value": "datei",
+    "neg": false,
+    "start": 38,
+    "end": 47,
+    "key": "is",
+    "word": "ist",
+    "norm": "file",
+    "problem": ""
+   },
+   {
+    "kind": "op",
+    "value": "file",
+    "neg": false,
+    "start": 48,
+    "end": 55,
+    "key": "is",
+    "word": "is",
+    "norm": "file",
+    "problem": ""
+   }
+  ]
+ },
+ {
+  "line": "hat:preis has:price hat:notiz has:note hat:markierung has:highlight hat:tag has:tag",
+  "tokens": [
+   {
+    "kind": "op",
+    "value": "preis",
+    "neg": false,
+    "start": 0,
+    "end": 9,
+    "key": "has",
+    "word": "hat",
+    "norm": "price",
+    "problem": ""
+   },
+   {
+    "kind": "op",
+    "value": "price",
+    "neg": false,
+    "start": 10,
+    "end": 19,
+    "key": "has",
+    "word": "has",
+    "norm": "price",
+    "problem": ""
+   },
+   {
+    "kind": "op",
+    "value": "notiz",
+    "neg": false,
+    "start": 20,
+    "end": 29,
+    "key": "has",
+    "word": "hat",
+    "norm": "note",
+    "problem": ""
+   },
+   {
+    "kind": "op",
+    "value": "note",
+    "neg": false,
+    "start": 30,
+    "end": 38,
+    "key": "has",
+    "word": "has",
+    "norm": "note",
+    "problem": ""
+   },
+   {
+    "kind": "op",
+    "value": "markierung",
+    "neg": false,
+    "start": 39,
+    "end": 53,
+    "key": "has",
+    "word": "hat",
+    "norm": "highlight",
+    "problem": ""
+   },
+   {
+    "kind": "op",
+    "value": "highlight",
+    "neg": false,
+    "start": 54,
+    "end": 67,
+    "key": "has",
+    "word": "has",
+    "norm": "highlight",
+    "problem": ""
+   },
+   {
+    "kind": "op",
+    "value": "tag",
+    "neg": false,
+    "start": 68,
+    "end": 75,
+    "key": "has",
+    "word": "hat",
+    "norm": "tag",
+    "problem": ""
+   },
+   {
+    "kind": "op",
+    "value": "tag",
+    "neg": false,
+    "start": 76,
+    "end": 83,
+    "key": "has",
+    "word": "has",
+    "norm": "tag",
+    "problem": ""
+   }
+  ]
+ },
+ {
+  "line": "vor:2026-12-13 nach:13.12.2026 before:2026-12 after:2026 nach:1.2.2026",
+  "tokens": [
+   {
+    "kind": "op",
+    "value": "2026-12-13",
+    "neg": false,
+    "start": 0,
+    "end": 14,
+    "key": "before",
+    "word": "vor",
+    "norm": "2026-12-13",
+    "problem": ""
+   },
+   {
+    "kind": "op",
+    "value": "13.12.2026",
+    "neg": false,
+    "start": 15,
+    "end": 30,
+    "key": "after",
+    "word": "nach",
+    "norm": "2026-12-13",
+    "problem": ""
+   },
+   {
+    "kind": "op",
+    "value": "2026-12",
+    "neg": false,
+    "start": 31,
+    "end": 45,
+    "key": "before",
+    "word": "before",
+    "norm": "2026-12-01",
+    "problem": ""
+   },
+   {
+    "kind": "op",
+    "value": "2026",
+    "neg": false,
+    "start": 46,
+    "end": 56,
+    "key": "after",
+    "word": "after",
+    "norm": "2026-01-01",
+    "problem": ""
+   },
+   {
+    "kind": "op",
+    "value": "1.2.2026",
+    "neg": false,
+    "start": 57,
+    "end": 70,
+    "key": "after",
+    "word": "nach",
+    "norm": "2026-02-01",
+    "problem": ""
+   }
+  ]
+ },
+ {
+  "line": "nach:2026-02-30 vor:morgen nach:13/12/2026 vor:2026-13",
+  "tokens": [
+   {
+    "kind": "op",
+    "value": "2026-02-30",
+    "neg": false,
+    "start": 0,
+    "end": 15,
+    "key": "after",
+    "word": "nach",
+    "norm": "",
+    "problem": "date"
+   },
+   {
+    "kind": "op",
+    "value": "morgen",
+    "neg": false,
+    "start": 16,
+    "end": 26,
+    "key": "before",
+    "word": "vor",
+    "norm": "",
+    "problem": "date"
+   },
+   {
+    "kind": "op",
+    "value": "13/12/2026",
+    "neg": false,
+    "start": 27,
+    "end": 42,
+    "key": "after",
+    "word": "nach",
+    "norm": "",
+    "problem": "date"
+   },
+   {
+    "kind": "op",
+    "value": "2026-13",
+    "neg": false,
+    "start": 43,
+    "end": 54,
+    "key": "before",
+    "word": "vor",
+    "norm": "",
+    "problem": "date"
+   }
+  ]
+ },
+ {
+  "line": "ist:blau hat:farbe tag: liste: site:",
+  "tokens": [
+   {
+    "kind": "op",
+    "value": "blau",
+    "neg": false,
+    "start": 0,
+    "end": 8,
+    "key": "is",
+    "word": "ist",
+    "norm": "",
+    "problem": "value"
+   },
+   {
+    "kind": "op",
+    "value": "farbe",
+    "neg": false,
+    "start": 9,
+    "end": 18,
+    "key": "has",
+    "word": "hat",
+    "norm": "",
+    "problem": "value"
+   },
+   {
+    "kind": "op",
+    "value": "",
+    "neg": false,
+    "start": 19,
+    "end": 23,
+    "key": "tag",
+    "word": "tag",
+    "norm": "",
+    "problem": "value"
+   },
+   {
+    "kind": "op",
+    "value": "",
+    "neg": false,
+    "start": 24,
+    "end": 30,
+    "key": "list",
+    "word": "liste",
+    "norm": "",
+    "problem": "value"
+   },
+   {
+    "kind": "op",
+    "value": "",
+    "neg": false,
+    "start": 31,
+    "end": 36,
+    "key": "site",
+    "word": "site",
+    "norm": "",
+    "problem": "value"
+   }
+  ]
+ },
+ {
+  "line": "https://example.com uhr:zeit 10:30 :x",
+  "tokens": [
+   {
+    "kind": "word",
+    "value": "https://example.com",
+    "neg": false,
+    "start": 0,
+    "end": 19,
+    "key": "",
+    "word": "",
+    "norm": "",
+    "problem": ""
+   },
+   {
+    "kind": "word",
+    "value": "uhr:zeit",
+    "neg": false,
+    "start": 20,
+    "end": 28,
+    "key": "",
+    "word": "",
+    "norm": "",
+    "problem": ""
+   },
+   {
+    "kind": "word",
+    "value": "10:30",
+    "neg": false,
+    "start": 29,
+    "end": 34,
+    "key": "",
+    "word": "",
+    "norm": "",
+    "problem": ""
+   },
+   {
+    "kind": "word",
+    "value": ":x",
+    "neg": false,
+    "start": 35,
+    "end": 37,
+    "key": "",
+    "word": "",
+    "norm": "",
+    "problem": ""
+   }
+  ]
+ },
+ {
+  "line": "unendlich \"offen bis zum Ende",
+  "tokens": [
+   {
+    "kind": "word",
+    "value": "unendlich",
+    "neg": false,
+    "start": 0,
+    "end": 9,
+    "key": "",
+    "word": "",
+    "norm": "",
+    "problem": ""
+   },
+   {
+    "kind": "phrase",
+    "value": "offen bis zum Ende",
+    "neg": false,
+    "start": 10,
+    "end": 29,
+    "key": "",
+    "word": "",
+    "norm": "",
+    "problem": ""
+   }
+  ]
+ },
+ {
+  "line": "liste:\"Reise ohne Ende",
+  "tokens": [
+   {
+    "kind": "op",
+    "value": "Reise ohne Ende",
+    "neg": false,
+    "start": 0,
+    "end": 22,
+    "key": "list",
+    "word": "liste",
+    "norm": "",
+    "problem": ""
+   }
+  ]
+ },
+ {
+  "line": "- - x -",
+  "tokens": [
+   {
+    "kind": "word",
+    "value": "x",
+    "neg": false,
+    "start": 4,
+    "end": 5,
+    "key": "",
+    "word": "",
+    "norm": "",
+    "problem": ""
+   }
+  ]
+ },
+ {
+  "line": "TAG:Reise IST:TOT Liste:Haus",
+  "tokens": [
+   {
+    "kind": "op",
+    "value": "Reise",
+    "neg": false,
+    "start": 0,
+    "end": 9,
+    "key": "tag",
+    "word": "tag",
+    "norm": "",
+    "problem": ""
+   },
+   {
+    "kind": "op",
+    "value": "TOT",
+    "neg": false,
+    "start": 10,
+    "end": 17,
+    "key": "is",
+    "word": "ist",
+    "norm": "dead",
+    "problem": ""
+   },
+   {
+    "kind": "op",
+    "value": "Haus",
+    "neg": false,
+    "start": 18,
+    "end": 28,
+    "key": "list",
+    "word": "liste",
+    "norm": "",
+    "problem": ""
+   }
+  ]
+ },
+ {
+  "line": "-ist:tot -site:shop.example.com",
+  "tokens": [
+   {
+    "kind": "op",
+    "value": "tot",
+    "neg": true,
+    "start": 0,
+    "end": 8,
+    "key": "is",
+    "word": "ist",
+    "norm": "dead",
+    "problem": ""
+   },
+   {
+    "kind": "op",
+    "value": "shop.example.com",
+    "neg": true,
+    "start": 9,
+    "end": 31,
+    "key": "site",
+    "word": "site",
+    "norm": "",
+    "problem": ""
+   }
+  ]
+ },
+ {
+  "line": "ä-ö ü:ß tag:Größe",
+  "tokens": [
+   {
+    "kind": "word",
+    "value": "ä-ö",
+    "neg": false,
+    "start": 0,
+    "end": 3,
+    "key": "",
+    "word": "",
+    "norm": "",
+    "problem": ""
+   },
+   {
+    "kind": "word",
+    "value": "ü:ß",
+    "neg": false,
+    "start": 4,
+    "end": 7,
+    "key": "",
+    "word": "",
+    "norm": "",
+    "problem": ""
+   },
+   {
+    "kind": "op",
+    "value": "Größe",
+    "neg": false,
+    "start": 8,
+    "end": 17,
+    "key": "tag",
+    "word": "tag",
+    "norm": "",
+    "problem": ""
+   }
+  ]
+ },
+ {
+  "line": "a\"b c",
+  "tokens": [
+   {
+    "kind": "word",
+    "value": "a\"b",
+    "neg": false,
+    "start": 0,
+    "end": 3,
+    "key": "",
+    "word": "",
+    "norm": "",
+    "problem": ""
+   },
+   {
+    "kind": "word",
+    "value": "c",
+    "neg": false,
+    "start": 4,
+    "end": 5,
+    "key": "",
+    "word": "",
+    "norm": "",
+    "problem": ""
+   }
+  ]
+ },
+ {
+  "line": "tag:t0 tag:t1 tag:t2 tag:t3 tag:t4 tag:t5 tag:t6 tag:t7 tag:t8 tag:t9 tag:t10 tag:t11 tag:t12 tag:t13 tag:t14 tag:t15 tag:t16 tag:t17 tag:t18 tag:t19 tag:t20 tag:t21 tag:t22 tag:t23 tag:t24",
+  "tokens": [
+   {
+    "kind": "op",
+    "value": "t0",
+    "neg": false,
+    "start": 0,
+    "end": 6,
+    "key": "tag",
+    "word": "tag",
+    "norm": "",
+    "problem": ""
+   },
+   {
+    "kind": "op",
+    "value": "t1",
+    "neg": false,
+    "start": 7,
+    "end": 13,
+    "key": "tag",
+    "word": "tag",
+    "norm": "",
+    "problem": ""
+   },
+   {
+    "kind": "op",
+    "value": "t2",
+    "neg": false,
+    "start": 14,
+    "end": 20,
+    "key": "tag",
+    "word": "tag",
+    "norm": "",
+    "problem": ""
+   },
+   {
+    "kind": "op",
+    "value": "t3",
+    "neg": false,
+    "start": 21,
+    "end": 27,
+    "key": "tag",
+    "word": "tag",
+    "norm": "",
+    "problem": ""
+   },
+   {
+    "kind": "op",
+    "value": "t4",
+    "neg": false,
+    "start": 28,
+    "end": 34,
+    "key": "tag",
+    "word": "tag",
+    "norm": "",
+    "problem": ""
+   },
+   {
+    "kind": "op",
+    "value": "t5",
+    "neg": false,
+    "start": 35,
+    "end": 41,
+    "key": "tag",
+    "word": "tag",
+    "norm": "",
+    "problem": ""
+   },
+   {
+    "kind": "op",
+    "value": "t6",
+    "neg": false,
+    "start": 42,
+    "end": 48,
+    "key": "tag",
+    "word": "tag",
+    "norm": "",
+    "problem": ""
+   },
+   {
+    "kind": "op",
+    "value": "t7",
+    "neg": false,
+    "start": 49,
+    "end": 55,
+    "key": "tag",
+    "word": "tag",
+    "norm": "",
+    "problem": ""
+   },
+   {
+    "kind": "op",
+    "value": "t8",
+    "neg": false,
+    "start": 56,
+    "end": 62,
+    "key": "tag",
+    "word": "tag",
+    "norm": "",
+    "problem": ""
+   },
+   {
+    "kind": "op",
+    "value": "t9",
+    "neg": false,
+    "start": 63,
+    "end": 69,
+    "key": "tag",
+    "word": "tag",
+    "norm": "",
+    "problem": ""
+   },
+   {
+    "kind": "op",
+    "value": "t10",
+    "neg": false,
+    "start": 70,
+    "end": 77,
+    "key": "tag",
+    "word": "tag",
+    "norm": "",
+    "problem": ""
+   },
+   {
+    "kind": "op",
+    "value": "t11",
+    "neg": false,
+    "start": 78,
+    "end": 85,
+    "key": "tag",
+    "word": "tag",
+    "norm": "",
+    "problem": ""
+   },
+   {
+    "kind": "op",
+    "value": "t12",
+    "neg": false,
+    "start": 86,
+    "end": 93,
+    "key": "tag",
+    "word": "tag",
+    "norm": "",
+    "problem": ""
+   },
+   {
+    "kind": "op",
+    "value": "t13",
+    "neg": false,
+    "start": 94,
+    "end": 101,
+    "key": "tag",
+    "word": "tag",
+    "norm": "",
+    "problem": ""
+   },
+   {
+    "kind": "op",
+    "value": "t14",
+    "neg": false,
+    "start": 102,
+    "end": 109,
+    "key": "tag",
+    "word": "tag",
+    "norm": "",
+    "problem": ""
+   },
+   {
+    "kind": "op",
+    "value": "t15",
+    "neg": false,
+    "start": 110,
+    "end": 117,
+    "key": "tag",
+    "word": "tag",
+    "norm": "",
+    "problem": ""
+   },
+   {
+    "kind": "op",
+    "value": "t16",
+    "neg": false,
+    "start": 118,
+    "end": 125,
+    "key": "tag",
+    "word": "tag",
+    "norm": "",
+    "problem": ""
+   },
+   {
+    "kind": "op",
+    "value": "t17",
+    "neg": false,
+    "start": 126,
+    "end": 133,
+    "key": "tag",
+    "word": "tag",
+    "norm": "",
+    "problem": ""
+   },
+   {
+    "kind": "op",
+    "value": "t18",
+    "neg": false,
+    "start": 134,
+    "end": 141,
+    "key": "tag",
+    "word": "tag",
+    "norm": "",
+    "problem": ""
+   },
+   {
+    "kind": "op",
+    "value": "t19",
+    "neg": false,
+    "start": 142,
+    "end": 149,
+    "key": "tag",
+    "word": "tag",
+    "norm": "",
+    "problem": ""
+   }
+  ]
+ },
+ {
+  "line": "w0 w1 w2 w3 w4 w5 w6 w7 w8 w9 w10 w11 w12 w13 w14 w15 w16 w17 w18 w19 w20 w21 w22 w23 w24",
+  "tokens": [
+   {
+    "kind": "word",
+    "value": "w0",
+    "neg": false,
+    "start": 0,
+    "end": 2,
+    "key": "",
+    "word": "",
+    "norm": "",
+    "problem": ""
+   },
+   {
+    "kind": "word",
+    "value": "w1",
+    "neg": false,
+    "start": 3,
+    "end": 5,
+    "key": "",
+    "word": "",
+    "norm": "",
+    "problem": ""
+   },
+   {
+    "kind": "word",
+    "value": "w2",
+    "neg": false,
+    "start": 6,
+    "end": 8,
+    "key": "",
+    "word": "",
+    "norm": "",
+    "problem": ""
+   },
+   {
+    "kind": "word",
+    "value": "w3",
+    "neg": false,
+    "start": 9,
+    "end": 11,
+    "key": "",
+    "word": "",
+    "norm": "",
+    "problem": ""
+   },
+   {
+    "kind": "word",
+    "value": "w4",
+    "neg": false,
+    "start": 12,
+    "end": 14,
+    "key": "",
+    "word": "",
+    "norm": "",
+    "problem": ""
+   },
+   {
+    "kind": "word",
+    "value": "w5",
+    "neg": false,
+    "start": 15,
+    "end": 17,
+    "key": "",
+    "word": "",
+    "norm": "",
+    "problem": ""
+   },
+   {
+    "kind": "word",
+    "value": "w6",
+    "neg": false,
+    "start": 18,
+    "end": 20,
+    "key": "",
+    "word": "",
+    "norm": "",
+    "problem": ""
+   },
+   {
+    "kind": "word",
+    "value": "w7",
+    "neg": false,
+    "start": 21,
+    "end": 23,
+    "key": "",
+    "word": "",
+    "norm": "",
+    "problem": ""
+   },
+   {
+    "kind": "word",
+    "value": "w8",
+    "neg": false,
+    "start": 24,
+    "end": 26,
+    "key": "",
+    "word": "",
+    "norm": "",
+    "problem": ""
+   },
+   {
+    "kind": "word",
+    "value": "w9",
+    "neg": false,
+    "start": 27,
+    "end": 29,
+    "key": "",
+    "word": "",
+    "norm": "",
+    "problem": ""
+   },
+   {
+    "kind": "word",
+    "value": "w10",
+    "neg": false,
+    "start": 30,
+    "end": 33,
+    "key": "",
+    "word": "",
+    "norm": "",
+    "problem": ""
+   },
+   {
+    "kind": "word",
+    "value": "w11",
+    "neg": false,
+    "start": 34,
+    "end": 37,
+    "key": "",
+    "word": "",
+    "norm": "",
+    "problem": ""
+   },
+   {
+    "kind": "word",
+    "value": "w12",
+    "neg": false,
+    "start": 38,
+    "end": 41,
+    "key": "",
+    "word": "",
+    "norm": "",
+    "problem": ""
+   },
+   {
+    "kind": "word",
+    "value": "w13",
+    "neg": false,
+    "start": 42,
+    "end": 45,
+    "key": "",
+    "word": "",
+    "norm": "",
+    "problem": ""
+   },
+   {
+    "kind": "word",
+    "value": "w14",
+    "neg": false,
+    "start": 46,
+    "end": 49,
+    "key": "",
+    "word": "",
+    "norm": "",
+    "problem": ""
+   },
+   {
+    "kind": "word",
+    "value": "w15",
+    "neg": false,
+    "start": 50,
+    "end": 53,
+    "key": "",
+    "word": "",
+    "norm": "",
+    "problem": ""
+   },
+   {
+    "kind": "word",
+    "value": "w16",
+    "neg": false,
+    "start": 54,
+    "end": 57,
+    "key": "",
+    "word": "",
+    "norm": "",
+    "problem": ""
+   },
+   {
+    "kind": "word",
+    "value": "w17",
+    "neg": false,
+    "start": 58,
+    "end": 61,
+    "key": "",
+    "word": "",
+    "norm": "",
+    "problem": ""
+   },
+   {
+    "kind": "word",
+    "value": "w18",
+    "neg": false,
+    "start": 62,
+    "end": 65,
+    "key": "",
+    "word": "",
+    "norm": "",
+    "problem": ""
+   },
+   {
+    "kind": "word",
+    "value": "w19",
+    "neg": false,
+    "start": 66,
+    "end": 69,
+    "key": "",
+    "word": "",
+    "norm": "",
+    "problem": ""
+   }
+  ]
+ },
+ {
+  "line": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+  "tokens": [
+   {
+    "kind": "word",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "neg": false,
+    "start": 0,
+    "end": 500,
+    "key": "",
+    "word": "",
+    "norm": "",
+    "problem": ""
+   }
+  ]
+ },
+ {
+  "line": "tag:yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+  "tokens": [
+   {
+    "kind": "op",
+    "value": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+    "neg": false,
+    "start": 0,
+    "end": 500,
+    "key": "tag",
+    "word": "tag",
+    "norm": "",
+    "problem": ""
+   }
+  ]
+ }
+]

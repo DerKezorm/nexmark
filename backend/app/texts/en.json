@@ -1,0 +1,142 @@
+{
+  "units": [
+    "B",
+    "KB",
+    "MB",
+    "GB",
+    "TB"
+  ],
+  "full": {
+    "subject": "The storage of nexmark is full",
+    "text": "Only {free} are left on the disk of nexmark. So nexmark makes no new versions of pages, but it keeps checking and reports changes and dead pages as usual.",
+    "hint": "Make room on the disk or keep less under Settings › Server › Checks and keeping. Once there is room again, nexmark archives on its own.",
+    "action": "Open the settings",
+    "footer": "You get this mail because you run nexmark. It comes once until there is room again."
+  },
+  "notify": {
+    "sentence": {
+      "changed_one": "{count} paragraph changed",
+      "changed_other": "{count} paragraphs changed",
+      "added": "{count} new",
+      "removed": "{count} gone",
+      "areaPrefix": "Area “{area}”: {text}",
+      "inArea": "{text}, in the area “{area}”",
+      "file_changed": "File changed",
+      "price_down": "Price fell from {old} to {new} ({percent})",
+      "price_up": "Price rose from {old} to {new} ({percent})",
+      "price_below": "Price fell below {target}: now {new}",
+      "word_appears": "“{word}” is on the page now",
+      "word_gone": "“{word}” is no longer on the page",
+      "area_missing": "Area not found, no change reported",
+      "change": "Change found",
+      "deadStatus_one": "Page dead: answers with {status} for {count} day",
+      "deadStatus_other": "Page dead: answers with {status} for {count} days",
+      "deadStatusToday": "Page dead: answers with {status}",
+      "deadSilent_one": "Page dead: no answer for {count} day",
+      "deadSilent_other": "Page dead: no answer for {count} days",
+      "deadSilentToday": "Page dead: no answer",
+      "back_one": "Reachable again after {count} day down",
+      "back_other": "Reachable again after {count} days down",
+      "backShort": "Reachable again after a short outage"
+    },
+    "one": {
+      "subject": "{title}: {sentence}",
+      "where": "List “{list}” · {time}",
+      "view": "See the change",
+      "open": "Open the page",
+      "reasonList": "You get this mail because “{list}” reports {what} at once.",
+      "reasonEntry": "You get this mail because you chose notices of your own at once for “{title}”.",
+      "what": {
+        "price": "price changes",
+        "word": "words found",
+        "dead": "dead pages",
+        "any": "every change"
+      }
+    },
+    "bundle": {
+      "title_one": "{count} change",
+      "title_other": "{count} changes",
+      "overnight_one": "{count} change overnight",
+      "overnight_other": "{count} changes overnight",
+      "dead": "{title} (page dead)",
+      "lead": "Several changes at once, so in one notice:",
+      "reason": "You get this mail because your lists report changes at once. From 5 in an hour and after the quiet hours they come together.",
+      "more": "and {count} more"
+    },
+    "digest": {
+      "weeklySubject": "Your week at nexmark: {changes}, {dead}",
+      "dailySubject": "Your day at nexmark: {changes}, {dead}",
+      "changes_one": "{count} change",
+      "changes_other": "{count} changes",
+      "dead_one": "{count} dead page",
+      "dead_other": "{count} dead pages",
+      "newEntries_one": "{count} new entry",
+      "newEntries_other": "{count} new entries",
+      "list": "{list} ({count})",
+      "row": "{title} · {sentence} · {day}",
+      "fromOthers_one": "{count} new entry by {name}",
+      "fromOthers_other": "{count} new entries by {name}",
+      "all": "All changes in nexmark",
+      "weeklyNoRepeat": "What was reported at once this week is not repeated here.",
+      "dailyNoRepeat": "What was reported at once today is not repeated here.",
+      "days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "mentions_one": "{count} mention",
+      "mentions_other": "{count} mentions",
+      "mentionRow": "{name} on “{title}”: {comment}"
+    },
+    "footer": {
+      "stopEntry": "Unsubscribe from this entry",
+      "listSettings": "Change the list's notices",
+      "stopAll": "Turn off all mails from nexmark",
+      "stopWeekly": "Unsubscribe from the weekly letter",
+      "stopDaily": "Turn off the daily summary by mail",
+      "settings": "Set up notices",
+      "line": "This mail comes from nexmark."
+    },
+    "probe": {
+      "subject": "Test from nexmark",
+      "text": "This is how notices from nexmark reach you. You sent this test under Settings › Notifications."
+    },
+    "inbox": "Inbox",
+    "mention": {
+      "subject": "{name} mentioned you on “{title}”",
+      "where": "List “{list}” · {time}",
+      "view": "View comment",
+      "open": "Open page",
+      "former": "A former account",
+      "reason": "You get this mail because someone mentioned you in a comment. When follows your notifications for “{list}”."
+    }
+  },
+  "export": {
+    "subject": "Your export from nexmark is ready",
+    "text": "Your export ({size}) is ready to download under Settings › Import and export › Finished exports.",
+    "until": "Ready until {until}. After that nexmark deletes it.",
+    "action": "Open finished exports",
+    "footer": "You get this mail because you created a large export.",
+    "inbox": "Inbox",
+    "columns": [
+      "List",
+      "Title",
+      "Link",
+      "Tags",
+      "Last price",
+      "Note",
+      "Highlights"
+    ]
+  },
+  "mcp": {
+    "subject": "A program is waiting for your yes",
+    "asks": "{key} would like to do in nexmark: {what}.",
+    "where": "You allow or decline in the bar at the top of nexmark, on the request's page or under Settings › My account › Connections › AI tools (MCP). Without an answer it runs out after 24 hours, and nothing happens.",
+    "action": "See the request",
+    "footer": "You get this mail because a program with your MCP key would like to do something that is set to “Ask”."
+  }
+}
