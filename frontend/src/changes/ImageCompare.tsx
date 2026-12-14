@@ -55,7 +55,7 @@ function Frame({ frame, name }: { frame: { box: Box; size: [number, number] } | 
 }
 
 function Picture({ entryId, brief, label, frame, name }: { entryId: number; brief: Brief; label: string; frame: { box: Box; size: [number, number] } | null; name: string }) {
-  const { t } = useTranslation()
+  const { t, i18n } = useTranslation()
   return (
     <figure className="m-0 flex min-w-0 flex-1 flex-col gap-1" data-testid="compare-picture">
       <figcaption className="text-xs text-mist-500">
@@ -74,7 +74,7 @@ function Picture({ entryId, brief, label, frame, name }: { entryId: number; brie
       )}
       {brief.shot_cut && (
         <p className="m-0 text-xs text-warn-500" data-testid="compare-cut">
-          {t('archive.shotCut', { most: SHOT_MOST.toLocaleString() })}
+          {t('archive.shotCut', { most: SHOT_MOST.toLocaleString(i18n.language) })}
         </p>
       )}
     </figure>
@@ -145,7 +145,7 @@ export function ImageCompare({ entryId, comparison, area }: { entryId: number; c
           />
           {(before.shot_cut || after.shot_cut) && (
             <p className="m-0 text-xs text-warn-500" data-testid="compare-cut">
-              {t('archive.shotCut', { most: SHOT_MOST.toLocaleString() })}
+              {t('archive.shotCut', { most: SHOT_MOST.toLocaleString(i18n.language) })}
             </p>
           )}
           {(before.reason === 'browser' || after.reason === 'browser') && (

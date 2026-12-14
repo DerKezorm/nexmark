@@ -37,6 +37,8 @@ export default defineConfig({
     css: false,
     exclude: ['node_modules/**', 'dist/**'],
     maxWorkers: 2,
+    // Times in the tests are written in the time zone of the person who wrote them; pin it so CI (UTC) agrees.
+    env: { TZ: 'Europe/Berlin' },
   },
   server: {
     // Fixed port: if it is taken, Vite aborts instead of silently falling back to another one.

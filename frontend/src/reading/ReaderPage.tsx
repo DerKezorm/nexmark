@@ -141,7 +141,7 @@ function Article({ view, flash }: { view: ReaderView; flash: number | null }) {
 
 /** The note of a highlight, up to 2,000 characters (AC-5). */
 function NoteDialog({ mark, onClose, onSave }: { mark: Highlight; onClose: () => void; onSave: (note: string) => Promise<boolean> }) {
-  const { t } = useTranslation()
+  const { t, i18n } = useTranslation()
   const [text, setText] = useState(mark.note)
   const [busy, setBusy] = useState(false)
   const save = async () => {
@@ -166,7 +166,7 @@ function NoteDialog({ mark, onClose, onSave }: { mark: Highlight; onClose: () =>
             data-testid="reader-note-text"
           />
         </label>
-        <span className="text-xs text-mist-500">{t('reader.noteCount', { count: text.length, most: NOTE_MOST.toLocaleString() })}</span>
+        <span className="text-xs text-mist-500">{t('reader.noteCount', { count: text.length, most: NOTE_MOST.toLocaleString(i18n.language) })}</span>
         <div className="flex justify-end gap-2">
           <button type="button" className="nn-btn nn-btn-quiet" onClick={onClose}>
             {t('common.cancel')}

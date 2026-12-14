@@ -97,7 +97,7 @@ function failText(failure: unknown, t: (key: string) => string): string {
 
 /** The bar at the foot while the selection is on (AC-1, AC-10, EC-8). */
 export function SelectBar({ selection, entries, allIds }: { selection: Selection; entries: readonly Entry[]; allIds: () => Promise<AllIds> }) {
-  const { t } = useTranslation()
+  const { t, i18n } = useTranslation()
   const [open, setOpen] = useState<Open>(null)
   const [busy, setBusy] = useState(false)
   const [notice, setNotice] = useState<{ text: string; undo?: number[] } | null>(null)
@@ -234,7 +234,7 @@ export function SelectBar({ selection, entries, allIds }: { selection: Selection
       )}
       {limit && (
         <p className="m-0 text-[13px] text-mist-500" data-testid="bulk-limit">
-          {t('entries.select.limit', { most: BULK_MOST.toLocaleString() })}
+          {t('entries.select.limit', { most: BULK_MOST.toLocaleString(i18n.language) })}
         </p>
       )}
       {problem && (
