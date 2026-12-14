@@ -6,14 +6,16 @@
 # --- Stage 1: build the interface ------------------------------------------------------------------
 #
 # --platform=$BUILDPLATFORM: the image is built for amd64 and arm64. Without it this stage would run under
-# emulation too, and "npm ci" under emulated ARM is very slow. Only /build/dist moves on from here.
+# emulation too, and "npm ci" under emulated ARM is very slow. Only /build/frontend/dist moves on from here.
+# The folders sit as in the repository: the type check reads the extension's code through its test.
 FROM --platform=$BUILDPLATFORM node:22-alpine AS interface
 
-WORKDIR /build
+WORKDIR /build/frontend
 
 COPY frontend/package.json frontend/package-lock.json ./
 RUN npm ci
 
+COPY extension/ /build/extension/
 COPY frontend/ ./
 RUN npm run build
 
@@ -76,7 +78,7 @@ RUN python -m playwright install --with-deps --only-shell chromium \
     && chmod -R a+rX /opt/ms-playwright
 
 COPY backend/app ./app
-COPY --from=interface /build/dist ./static
+COPY --from=interface /build/frontend/dist ./static
 
 # The user nexmark runs as. The container starts as root and drops the rights in the entrypoint. The code and the
 # interface stay root's: whoever got to run something as nexmark could otherwise change what every browser loads.
