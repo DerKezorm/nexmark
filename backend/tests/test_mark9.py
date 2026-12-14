@@ -524,6 +524,8 @@ def test_note_writer_is_who_changed_the_note_last(client, account):
 
 
 @pytest.mark.timing
+# Building the index of 200,000 versions takes minutes on a slow machine; the limits that count are the 3 s below.
+@pytest.mark.timeout(900)
 def test_ec6_ten_thousand_entries_with_twenty_versions_each(client, account):
     """MARK-9 EC-6: 10,000 entries with 20 versions each: the search answers quickly and pages through."""
     made = _list(client)
