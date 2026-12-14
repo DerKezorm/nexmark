@@ -4,8 +4,7 @@ Collect links in lists and keep an eye on them. nexmark keeps a copy of each pag
 screenshot, and tells you when a page, a price or a word on it changes, or when the page is gone. Self-hosted, for a
 family or a small group, and without AI: every check is a plain comparison of the page.
 
-> **Early days.** Everything below is built and tested; there is no release yet, so keep a backup and open an issue
-> when something is wrong.
+> **Early days.** This is the first release. Keep a backup and open an issue when something is wrong.
 
 ![An entry: the screenshot of a tent in a shop, the price dropped from $349 to $279, the versions below, the watcher, note and tags on the right](docs/screenshots/entry.png)
 
@@ -89,8 +88,7 @@ services:
 ```
 
 Then `docker compose up -d`. Images for `linux/amd64` and `linux/arm64` go to the GitHub Container Registry and to
-Docker Hub (`derkezorm/nexmark`) with every release, one tag per release and `latest`. There is no release yet: until
-there is one, build the image from this repository (`build: .` instead of `image:`). The
+Docker Hub (`derkezorm/nexmark`) with every release, one tag per release and `latest`. The
 [docker-compose.yml](docker-compose.yml) in this repository has the same service with every option explained.
 
 Open `http://<your-host>:8720` and create the first account: it becomes the operator and needs the setup code from the

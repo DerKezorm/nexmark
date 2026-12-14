@@ -1,1 +1,44 @@
-{}
+{
+  "0.1.0": {
+    "lead": "Willkommen bei nexmark. Hier sammelst du Links in Listen, behältst von jeder Seite eine Kopie und erfährst, wenn sich eine Seite, ein Preis oder ein Wort darauf ändert oder die Seite verschwindet. Ohne KI, auf deinem eigenen Server.",
+    "sections": [
+      {
+        "title": "Listen und Einträge",
+        "where": "Seitenleiste › Listen",
+        "body": "Listen mit Farbe und Symbol, beliebig tief verschachtelt. Einträge mit Notiz, Tags, Stecknadel, eigenem Symbol und eigener Farbe, auch Dateien wie PDF oder Bild. Zeilen, Kacheln oder Mauerwerk, eigene Reihenfolge per Ziehen, mehrere Einträge auf einmal verschieben, taggen oder archivieren."
+      },
+      {
+        "title": "Eine Kopie jeder Seite",
+        "where": "Einen Eintrag öffnen › Fassungen",
+        "body": "Jede Fassung behält Text, ganzseitiges Bildschirmfoto, PDF und eine HTML-Datei. Ein ruhiger Lesemodus mit Markierungen und Notizen. Wie viele Fassungen bleiben, stellst du je Liste ein."
+      },
+      {
+        "title": "Wächter",
+        "where": "Einen Eintrag öffnen › Wächter",
+        "body": "Melden jede Änderung, einen fallenden oder steigenden Preis oder ein Wort, das erscheint oder verschwindet, auf der ganzen Seite oder in einem Bereich, den du im Bildschirmfoto anklickst. Tote Seiten fallen nach ein paar Fehlversuchen auf, nie wegen deiner eigenen Leitung."
+      },
+      {
+        "title": "Was sich geändert hat",
+        "where": "Seitenleiste › Letzte Änderungen",
+        "body": "Alle Änderungen aus allen Listen an einem Ort, jede Seite mit ihrem Verlauf und einem Vergleich als Text und als Bild. Meldungen kommen in der App, per Mail, über ntfy oder nexsift, sofort, täglich oder wöchentlich."
+      },
+      {
+        "title": "Suche",
+        "where": "Seitenleiste › Suche",
+        "body": "Durchsucht Titel, Notizen, Tags, Kommentare und den Text jeder gespeicherten Fassung. Mit tag:, liste:, site:, ist:, hat:, vor: und nach:, einem Minus zum Ausschließen und Anführungszeichen für Wortgruppen."
+      },
+      {
+        "title": "Browser-Erweiterung",
+        "where": "Einstellungen › Erweiterung und Lesezeichen",
+        "body": "Für Chrome, Edge und Firefox: Seite oder Link speichern, Liste per Tastatur wählen, alle Tabs eines Fensters speichern, einen Bereich zum Beobachten wählen und Seiten hinter einer Anmeldung so mitschicken, wie dein Browser sie zeigt."
+      }
+    ],
+    "smallTitle": "Außerdem",
+    "small": [
+      "Listen mit anderen Konten teilen, mit Stimmen und Kommentaren; Links für Gäste zu einer Liste oder einem einzelnen Eintrag, auf Wunsch mit Passwort.",
+      "Feeds (RSS und Atom) abonnieren, und jede geteilte Liste gibt es auch als Feed.",
+      "Import aus Browser-Lesezeichen, Linkwarden, Pocket, Wallabag und Omnivore; Export als Lesezeichen-HTML oder vollständiges ZIP.",
+      "Ein MCP-Server für KI-Assistenten, jeder Schlüssel mit eigenen Rechten und Listen."
+    ]
+  }
+}

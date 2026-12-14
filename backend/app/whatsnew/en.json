@@ -1,1 +1,44 @@
-{}
+{
+  "0.1.0": {
+    "lead": "Welcome to nexmark. Collect links in lists, keep a copy of every page and learn when a page, a price or a word on it changes, or when the page is gone. Without AI, on your own server.",
+    "sections": [
+      {
+        "title": "Lists and entries",
+        "where": "Sidebar › Lists",
+        "body": "Lists with a color and a symbol, nested as deep as you like. Entries with a note, tags, a pin, a symbol and a color of their own, files such as a PDF or a picture too. Rows, tiles or masonry, your own order by dragging, several entries moved, tagged or archived at once."
+      },
+      {
+        "title": "A copy of every page",
+        "where": "Open an entry › Versions",
+        "body": "Each version keeps the text, a full-page screenshot, a PDF and an HTML file. A quiet reading view with highlights and notes. How many versions stay is set per list."
+      },
+      {
+        "title": "Watchers",
+        "where": "Open an entry › Watcher",
+        "body": "They report any change, a price that falls or rises, or a word that appears or disappears, on the whole page or in an area you click in the screenshot. Pages that are gone are noticed after a few failures, never because of your own connection."
+      },
+      {
+        "title": "What changed",
+        "where": "Sidebar › Recent changes",
+        "body": "Every change from every list in one place, each page with its history and a comparison as text and as a picture. Notices come in the app, by mail, through ntfy or nexsift, at once, daily or weekly."
+      },
+      {
+        "title": "Search",
+        "where": "Sidebar › Search",
+        "body": "Searches titles, notes, tags, comments and the text of every saved version. With tag:, list:, site:, is:, has:, before: and after:, a minus to leave out and quotes for a phrase."
+      },
+      {
+        "title": "Browser extension",
+        "where": "Settings › Extension and bookmarks",
+        "body": "For Chrome, Edge and Firefox: save a page or a link, choose the list with the keyboard, save all tabs of a window, pick an area to watch and send pages behind a sign-in as your browser shows them."
+      }
+    ],
+    "smallTitle": "Also",
+    "small": [
+      "Share lists with other accounts, with votes and comments; links for guests to a list or a single entry, with a password if you like.",
+      "Subscribe to feeds (RSS and Atom), and every shared list is a feed too.",
+      "Import from browser bookmarks, Linkwarden, Pocket, Wallabag and Omnivore; export as bookmarks HTML or a complete ZIP.",
+      "An MCP server for AI assistants, each key with its own rights and lists."
+    ]
+  }
+}
